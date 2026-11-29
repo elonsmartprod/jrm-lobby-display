@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-11-28T20:08:26.739Z",
-  "commit": "c9300bd",
+  "generatedAt": "2026-11-29T01:19:15.869Z",
+  "commit": "17eb42f",
   "callouts": [
     {
       "byline": "“If you’re the smartest person in the room, you are in the wrong room”",
@@ -199,19 +199,19 @@
     }
   ],
   "metrics": {
-    "eventsYTD": 2426,
-    "events30": 236,
-    "guards30": 2164,
+    "eventsYTD": 2428,
+    "events30": 233,
+    "guards30": 2163,
     "citiesYTD": 125,
-    "upcoming30": 95,
-    "perDay": 7.307228915662651
+    "upcoming30": 93,
+    "perDay": 7.313253012048193
   },
   "heatPoints": [
     {
       "name": "Los Angeles",
       "lon": -118.24,
       "lat": 34.05,
-      "ev": 1316,
+      "ev": 1317,
       "w": 1,
       "hq": true
     },
@@ -220,7 +220,7 @@
       "lon": -115.14,
       "lat": 36.17,
       "ev": 119,
-      "w": 0.09042553191489362,
+      "w": 0.09035687167805619,
       "hq": false
     },
     {
@@ -228,7 +228,7 @@
       "lon": -86.78,
       "lat": 36.16,
       "ev": 119,
-      "w": 0.09042553191489362,
+      "w": 0.09035687167805619,
       "hq": false
     },
     {
@@ -236,7 +236,7 @@
       "lon": -74,
       "lat": 40.71,
       "ev": 270,
-      "w": 0.20516717325227962,
+      "w": 0.20501138952164008,
       "hq": false
     },
     {
@@ -244,7 +244,7 @@
       "lon": -96.8,
       "lat": 32.78,
       "ev": 147,
-      "w": 0.11170212765957446,
+      "w": 0.11161731207289294,
       "hq": false
     },
     {
@@ -252,7 +252,7 @@
       "lon": -111.89,
       "lat": 40.76,
       "ev": 50,
-      "w": 0.037993920972644375,
+      "w": 0.037965072133637055,
       "hq": false
     },
     {
@@ -260,7 +260,7 @@
       "lon": -98.5,
       "lat": 39,
       "ev": 155,
-      "w": 0.11778115501519756,
+      "w": 0.11769172361427487,
       "hq": true
     }
   ],
@@ -275,7 +275,7 @@
       "name": "CA",
       "lon": -119.12739697695777,
       "lat": 35.15379808917861,
-      "count": 205
+      "count": 206
     },
     {
       "name": "New York, NY",
@@ -311,7 +311,7 @@
       "name": "Beverly Hills, CA",
       "lon": -118.39936255103645,
       "lat": 34.06910797752578,
-      "count": 63
+      "count": 64
     },
     {
       "name": "Hollywood, CA",
@@ -1417,7 +1417,7 @@
       "name": "Chris Estrada",
       "office": "Los Angeles",
       "color": "#E8B44A",
-      "events30": 59,
+      "events30": 57,
       "career": 2548,
       "recent": [
         {
@@ -1438,7 +1438,7 @@
       "name": "Tony D’Gracia",
       "office": "New York",
       "color": "#E8B44A",
-      "events30": 33,
+      "events30": 32,
       "career": 501,
       "recent": [
         {
@@ -1459,9 +1459,13 @@
       "name": "Mathias Gibson",
       "office": "Northern California",
       "color": "#E8B44A",
-      "events30": 23,
+      "events30": 24,
       "career": 362,
       "recent": [
+        {
+          "name": "Emerald Driver x CD",
+          "meta": "NOV 29"
+        },
         {
           "name": "Amazon Blade Runner",
           "meta": "NOV 23"
@@ -1469,10 +1473,6 @@
         {
           "name": "11.23 Jack's",
           "meta": "NOV 23"
-        },
-        {
-          "name": "11.19 Jack's",
-          "meta": "NOV 19"
         }
       ]
     },
@@ -1480,9 +1480,13 @@
       "name": "Alejandra Ruezga",
       "office": "Los Angeles",
       "color": "#E8B44A",
-      "events30": 20,
+      "events30": 21,
       "career": 341,
       "recent": [
+        {
+          "name": "Private Event BH ",
+          "meta": "NOV 29"
+        },
         {
           "name": "Beverly Hilton Wedding ",
           "meta": "NOV 28"
@@ -1490,10 +1494,6 @@
         {
           "name": "Private Event BH ",
           "meta": "NOV 25"
-        },
-        {
-          "name": "TVA Peer Group Cinematographers Fall Fling",
-          "meta": "NOV 21"
         }
       ]
     },
@@ -1711,7 +1711,6 @@
     "<b>Warby Parker Cocktail Party NYC</b> · Warby Parker NYC",
     "<b>Black Chamber Event 3</b> · Salt Lake City ",
     "<b>Amazon The Greatest and Spider Noir CAA Happy Hour</b> · Fairmont Hotel Century City",
-    "<b>Amazon How to Rob a Bank AP</b> · AMC Americana",
     "<b>11.4.26 48 Wall St NY</b> · 48 Wall Street",
     "<b>2026 Latin Grammys - LARAS</b> · MGM Grand Garden Arena",
     "<b>11.12.26 48 Wall St NY</b> · 48 Wall Street",
@@ -1721,7 +1720,8 @@
     "<b>11.20 I Play Rocky Philly</b> · AMC Fashion District Philadelphia",
     "<b>Private Event BH </b> · Beverly Hills Hotel",
     "<b>UFC 334 CWI </b> · Madison Square Garden",
-    "<b>Amazon I Play Rocky AP</b> · The London West Hollywood at Beverly Hills"
+    "<b>Gordo y Flaca </b> · Bellagio Hotel ",
+    "<b>Armed Protos Best Buy Decatur</b> · Best Buy "
   ],
   "linkedin": [
     {
