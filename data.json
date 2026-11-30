@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-11-29T19:16:47.591Z",
-  "commit": "51794e7",
+  "generatedAt": "2026-11-30T01:26:57.833Z",
+  "commit": "6f45946",
   "callouts": [
     {
       "byline": "“If you’re the smartest person in the room, you are in the wrong room”",
@@ -199,19 +199,19 @@
     }
   ],
   "metrics": {
-    "eventsYTD": 2428,
-    "events30": 233,
-    "guards30": 2163,
+    "eventsYTD": 2429,
+    "events30": 229,
+    "guards30": 2100,
     "citiesYTD": 125,
-    "upcoming30": 93,
-    "perDay": 7.291291291291292
+    "upcoming30": 92,
+    "perDay": 7.2942942942942945
   },
   "heatPoints": [
     {
       "name": "Los Angeles",
       "lon": -118.24,
       "lat": 34.05,
-      "ev": 1317,
+      "ev": 1318,
       "w": 1,
       "hq": true
     },
@@ -220,7 +220,7 @@
       "lon": -115.14,
       "lat": 36.17,
       "ev": 119,
-      "w": 0.09035687167805619,
+      "w": 0.09028831562974203,
       "hq": false
     },
     {
@@ -228,7 +228,7 @@
       "lon": -86.78,
       "lat": 36.16,
       "ev": 119,
-      "w": 0.09035687167805619,
+      "w": 0.09028831562974203,
       "hq": false
     },
     {
@@ -236,7 +236,7 @@
       "lon": -74,
       "lat": 40.71,
       "ev": 270,
-      "w": 0.20501138952164008,
+      "w": 0.20485584218512898,
       "hq": false
     },
     {
@@ -244,7 +244,7 @@
       "lon": -96.8,
       "lat": 32.78,
       "ev": 147,
-      "w": 0.11161731207289294,
+      "w": 0.11153262518968134,
       "hq": false
     },
     {
@@ -252,7 +252,7 @@
       "lon": -111.89,
       "lat": 40.76,
       "ev": 50,
-      "w": 0.037965072133637055,
+      "w": 0.03793626707132018,
       "hq": false
     },
     {
@@ -260,7 +260,7 @@
       "lon": -98.5,
       "lat": 39,
       "ev": 155,
-      "w": 0.11769172361427487,
+      "w": 0.11760242792109256,
       "hq": true
     }
   ],
@@ -530,6 +530,12 @@
       "count": 3
     },
     {
+      "name": "Anaheim, CA",
+      "lon": -117.9196541,
+      "lat": 33.8001266,
+      "count": 3
+    },
+    {
       "name": "Woodland Hills, CA",
       "lon": -118.63578993594,
       "lat": 34.158020018066,
@@ -605,12 +611,6 @@
       "name": "MA",
       "lon": -71.1149614505275,
       "lat": 42.359147313630004,
-      "count": 2
-    },
-    {
-      "name": "Anaheim, CA",
-      "lon": -117.9196541,
-      "lat": 33.8001266,
       "count": 2
     },
     {
@@ -795,6 +795,13 @@
     }
   ],
   "todayPosts": [
+    {
+      "rem": "Mathias Gibson",
+      "venue": "Four Seasons-SF",
+      "client": "Emerald Americas LLC",
+      "job": "Emerald Driver x CD",
+      "city": ""
+    },
     {
       "rem": "Mivonta Fulwood",
       "venue": "TCL Chinese Theater",
@@ -1417,7 +1424,7 @@
       "name": "Chris Estrada",
       "office": "Los Angeles",
       "color": "#E8B44A",
-      "events30": 57,
+      "events30": 56,
       "career": 2548,
       "recent": [
         {
@@ -1459,7 +1466,7 @@
       "name": "Mathias Gibson",
       "office": "Northern California",
       "color": "#E8B44A",
-      "events30": 24,
+      "events30": 22,
       "career": 362,
       "recent": [
         {
