@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-11-30T01:26:57.833Z",
-  "commit": "6f45946",
+  "generatedAt": "2026-11-30T11:39:52.260Z",
+  "commit": "01fd756",
   "callouts": [
     {
       "byline": "“If you’re the smartest person in the room, you are in the wrong room”",
@@ -203,7 +203,7 @@
     "events30": 229,
     "guards30": 2100,
     "citiesYTD": 125,
-    "upcoming30": 92,
+    "upcoming30": 93,
     "perDay": 7.2942942942942945
   },
   "heatPoints": [
@@ -1509,7 +1509,7 @@
       "office": "National Ops",
       "color": "#E8B44A",
       "events30": 17,
-      "career": 548,
+      "career": 549,
       "recent": [
         {
           "name": "Swiss Holiday Market-SD",
