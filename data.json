@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-01T02:11:27.514Z",
-  "commit": "359a94f",
+  "generatedAt": "2026-12-01T19:22:30.171Z",
+  "commit": "9a89005",
   "callouts": [
     {
       "byline": "“If you’re the smartest person in the room, you are in the wrong room”",
@@ -199,19 +199,19 @@
     }
   ],
   "metrics": {
-    "eventsYTD": 2438,
-    "events30": 227,
-    "guards30": 2111,
+    "eventsYTD": 2439,
+    "events30": 228,
+    "guards30": 2116,
     "citiesYTD": 125,
-    "upcoming30": 89,
-    "perDay": 7.299401197604791
+    "upcoming30": 90,
+    "perDay": 7.280597014925373
   },
   "heatPoints": [
     {
       "name": "Los Angeles",
       "lon": -118.24,
       "lat": 34.05,
-      "ev": 1323,
+      "ev": 1324,
       "w": 1,
       "hq": true
     },
@@ -220,7 +220,7 @@
       "lon": -115.14,
       "lat": 36.17,
       "ev": 119,
-      "w": 0.08994708994708994,
+      "w": 0.08987915407854985,
       "hq": false
     },
     {
@@ -228,7 +228,7 @@
       "lon": -86.78,
       "lat": 36.16,
       "ev": 119,
-      "w": 0.08994708994708994,
+      "w": 0.08987915407854985,
       "hq": false
     },
     {
@@ -236,7 +236,7 @@
       "lon": -74,
       "lat": 40.71,
       "ev": 272,
-      "w": 0.20559334845049132,
+      "w": 0.2054380664652568,
       "hq": false
     },
     {
@@ -244,7 +244,7 @@
       "lon": -96.8,
       "lat": 32.78,
       "ev": 148,
-      "w": 0.11186696900982615,
+      "w": 0.11178247734138973,
       "hq": false
     },
     {
@@ -252,7 +252,7 @@
       "lon": -111.89,
       "lat": 40.76,
       "ev": 50,
-      "w": 0.03779289493575208,
+      "w": 0.0377643504531722,
       "hq": false
     },
     {
@@ -260,7 +260,7 @@
       "lon": -98.5,
       "lat": 39,
       "ev": 156,
-      "w": 0.11791383219954649,
+      "w": 0.11782477341389729,
       "hq": true
     }
   ],
@@ -269,7 +269,7 @@
       "name": "Los Angeles, CA",
       "lon": -118.10960113723912,
       "lat": 34.10535188975647,
-      "count": 649
+      "count": 650
     },
     {
       "name": "CA",
@@ -1424,19 +1424,19 @@
       "name": "Chris Estrada",
       "office": "Los Angeles",
       "color": "#E8B44A",
-      "events30": 56,
-      "career": 2550,
+      "events30": 57,
+      "career": 2552,
       "recent": [
+        {
+          "name": "Los Angeles Kings vs Vegas Golden Knights LA Live",
+          "meta": "DEC 01"
+        },
         {
           "name": "Los Angeles Kings vs Vegas Golden Knights",
           "meta": "DEC 01"
         },
         {
           "name": "Los Angeles Kings vs Anaheim Ducks LA Live",
-          "meta": "NOV 28"
-        },
-        {
-          "name": "Los Angeles Kings vs Anaheim Ducks",
           "meta": "NOV 28"
         }
       ]
@@ -1446,7 +1446,7 @@
       "office": "New York",
       "color": "#E8B44A",
       "events30": 33,
-      "career": 501,
+      "career": 502,
       "recent": [
         {
           "name": "12.1 48 Wall Stree",
