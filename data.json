@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-11-30T11:39:52.260Z",
-  "commit": "01fd756",
+  "generatedAt": "2026-12-01T02:11:27.514Z",
+  "commit": "359a94f",
   "callouts": [
     {
       "byline": "“If you’re the smartest person in the room, you are in the wrong room”",
@@ -199,19 +199,19 @@
     }
   ],
   "metrics": {
-    "eventsYTD": 2429,
-    "events30": 229,
-    "guards30": 2100,
+    "eventsYTD": 2438,
+    "events30": 227,
+    "guards30": 2111,
     "citiesYTD": 125,
-    "upcoming30": 93,
-    "perDay": 7.2942942942942945
+    "upcoming30": 89,
+    "perDay": 7.299401197604791
   },
   "heatPoints": [
     {
       "name": "Los Angeles",
       "lon": -118.24,
       "lat": 34.05,
-      "ev": 1318,
+      "ev": 1323,
       "w": 1,
       "hq": true
     },
@@ -220,7 +220,7 @@
       "lon": -115.14,
       "lat": 36.17,
       "ev": 119,
-      "w": 0.09028831562974203,
+      "w": 0.08994708994708994,
       "hq": false
     },
     {
@@ -228,23 +228,23 @@
       "lon": -86.78,
       "lat": 36.16,
       "ev": 119,
-      "w": 0.09028831562974203,
+      "w": 0.08994708994708994,
       "hq": false
     },
     {
       "name": "New York",
       "lon": -74,
       "lat": 40.71,
-      "ev": 270,
-      "w": 0.20485584218512898,
+      "ev": 272,
+      "w": 0.20559334845049132,
       "hq": false
     },
     {
       "name": "Texas",
       "lon": -96.8,
       "lat": 32.78,
-      "ev": 147,
-      "w": 0.11153262518968134,
+      "ev": 148,
+      "w": 0.11186696900982615,
       "hq": false
     },
     {
@@ -252,15 +252,15 @@
       "lon": -111.89,
       "lat": 40.76,
       "ev": 50,
-      "w": 0.03793626707132018,
+      "w": 0.03779289493575208,
       "hq": false
     },
     {
       "name": "National Ops",
       "lon": -98.5,
       "lat": 39,
-      "ev": 155,
-      "w": 0.11760242792109256,
+      "ev": 156,
+      "w": 0.11791383219954649,
       "hq": true
     }
   ],
@@ -269,31 +269,31 @@
       "name": "Los Angeles, CA",
       "lon": -118.10960113723912,
       "lat": 34.10535188975647,
-      "count": 648
+      "count": 649
     },
     {
       "name": "CA",
       "lon": -119.12739697695777,
       "lat": 35.15379808917861,
-      "count": 206
+      "count": 208
     },
     {
       "name": "New York, NY",
       "lon": -73.98876579512175,
       "lat": 40.745483127001584,
-      "count": 162
+      "count": 163
+    },
+    {
+      "name": "North Hollywood, CA",
+      "lon": -118.36944295148434,
+      "lat": 34.159013862523665,
+      "count": 111
     },
     {
       "name": "West Hollywood, CA",
       "lon": -118.37853106126049,
       "lat": 34.09040786705444,
       "count": 111
-    },
-    {
-      "name": "North Hollywood, CA",
-      "lon": -118.36944295148434,
-      "lat": 34.159013862523665,
-      "count": 110
     },
     {
       "name": "San Francisco, CA",
@@ -353,7 +353,7 @@
       "name": "Dallas, TX",
       "lon": -96.81287502993499,
       "lat": 32.81022255984226,
-      "count": 20
+      "count": 21
     },
     {
       "name": "Santa Monica, CA",
@@ -796,17 +796,24 @@
   ],
   "todayPosts": [
     {
+      "rem": "Tony D’Gracia",
+      "venue": "New York City",
+      "client": "Genuine Article",
+      "job": "DCC x NYC XMAS 2026",
+      "city": ""
+    },
+    {
+      "rem": "Miguel Ruezga",
+      "venue": "Anaheim Convention Center",
+      "client": "Nike",
+      "job": "Nike Hybrid Station",
+      "city": "Anaheim"
+    },
+    {
       "rem": "Mathias Gibson",
       "venue": "Four Seasons-SF",
       "client": "Emerald Americas LLC",
       "job": "Emerald Driver x CD",
-      "city": ""
-    },
-    {
-      "rem": "Mivonta Fulwood",
-      "venue": "TCL Chinese Theater",
-      "client": "WB Theatrical Innovations & Distribution ",
-      "job": "Dune Part 3 Event",
       "city": ""
     },
     {
@@ -878,13 +885,6 @@
       "client": "Apple",
       "job": "Apple Embbeded Mgr CU19",
       "city": "Culver City"
-    },
-    {
-      "rem": "Ryan McKillop",
-      "venue": "Mata Hari House ",
-      "client": "Mata Hari House",
-      "job": "MHH November ",
-      "city": "Dallas"
     },
     {
       "rem": "Jessica Hernandez",
@@ -1425,8 +1425,12 @@
       "office": "Los Angeles",
       "color": "#E8B44A",
       "events30": 56,
-      "career": 2548,
+      "career": 2550,
       "recent": [
+        {
+          "name": "Los Angeles Kings vs Vegas Golden Knights",
+          "meta": "DEC 01"
+        },
         {
           "name": "Los Angeles Kings vs Anaheim Ducks LA Live",
           "meta": "NOV 28"
@@ -1434,10 +1438,6 @@
         {
           "name": "Los Angeles Kings vs Anaheim Ducks",
           "meta": "NOV 28"
-        },
-        {
-          "name": "Los Angeles Lakers vs Utah Jazz",
-          "meta": "NOV 23"
         }
       ]
     },
@@ -1445,20 +1445,41 @@
       "name": "Tony D’Gracia",
       "office": "New York",
       "color": "#E8B44A",
-      "events30": 32,
+      "events30": 33,
       "career": 501,
       "recent": [
         {
+          "name": "12.1 48 Wall Stree",
+          "meta": "DEC 01"
+        },
+        {
+          "name": "DCC x NYC XMAS 2026",
+          "meta": "NOV 30"
+        },
+        {
           "name": "11.27 A24 Q&A",
           "meta": "NOV 27"
+        }
+      ]
+    },
+    {
+      "name": "Alejandra Ruezga",
+      "office": "Los Angeles",
+      "color": "#E8B44A",
+      "events30": 21,
+      "career": 341,
+      "recent": [
+        {
+          "name": "TVA Peer Group Sci Tech Mixer",
+          "meta": "DEC 01"
         },
         {
-          "name": "Nike NWSL Finals Watch Party - NYC",
-          "meta": "NOV 21"
+          "name": "Private Event BH ",
+          "meta": "NOV 29"
         },
         {
-          "name": "11.21.26 48 Wall St NY",
-          "meta": "NOV 21"
+          "name": "Beverly Hilton Wedding ",
+          "meta": "NOV 28"
         }
       ]
     },
@@ -1466,7 +1487,7 @@
       "name": "Mathias Gibson",
       "office": "Northern California",
       "color": "#E8B44A",
-      "events30": 22,
+      "events30": 20,
       "career": 362,
       "recent": [
         {
@@ -1484,33 +1505,16 @@
       ]
     },
     {
-      "name": "Alejandra Ruezga",
-      "office": "Los Angeles",
-      "color": "#E8B44A",
-      "events30": 21,
-      "career": 341,
-      "recent": [
-        {
-          "name": "Private Event BH ",
-          "meta": "NOV 29"
-        },
-        {
-          "name": "Beverly Hilton Wedding ",
-          "meta": "NOV 28"
-        },
-        {
-          "name": "Private Event BH ",
-          "meta": "NOV 25"
-        }
-      ]
-    },
-    {
       "name": "Sean McKillop",
       "office": "National Ops",
       "color": "#E8B44A",
-      "events30": 17,
-      "career": 549,
+      "events30": 16,
+      "career": 550,
       "recent": [
+        {
+          "name": "Spotify 2026 Wrapped DC",
+          "meta": "DEC 01"
+        },
         {
           "name": "Swiss Holiday Market-SD",
           "meta": "NOV 19"
@@ -1518,10 +1522,6 @@
         {
           "name": "JRM x OpenTable Off the Clock-OR",
           "meta": "NOV 19"
-        },
-        {
-          "name": "MCP Nairobi - 2026",
-          "meta": "NOV 17"
         }
       ]
     }
@@ -1535,15 +1535,6 @@
         "Other"
       ],
       "upcoming": false
-    },
-    {
-      "client": "Warner Brothers",
-      "title": "Warner Brothers Multi Day Event",
-      "venue": "Warner Bros Studios · Burbank",
-      "badges": [
-        "Other"
-      ],
-      "upcoming": true
     },
     {
       "client": "Paramount",
@@ -1616,6 +1607,15 @@
         "Awards Show"
       ],
       "upcoming": false
+    },
+    {
+      "client": "Warner Bros Discovery",
+      "title": "Warner Brothers Multi Day Event",
+      "venue": "Warner Bros Studios · Burbank",
+      "badges": [
+        "Other"
+      ],
+      "upcoming": true
     },
     {
       "client": "Paramount",
@@ -1711,7 +1711,6 @@
   "ticker": [
     "<b>Amazon Blade Runners AP</b> · The London West Hollywood at Beverly Hills",
     "<b>Amazon Madden Premiere</b> · Culver Theater",
-    "<b>HBO DTF St. Louis FYC Event</b> · Linwood Dunn Theater",
     "<b>AAS NY 11.10.26</b> · 24 E 64th St",
     "<b>Amazon I Play Rocky SAG LA Screening</b> · SAG-AFTRA",
     "<b>Council Event </b> · Houston Hilton Americas ",
@@ -1728,7 +1727,8 @@
     "<b>Private Event BH </b> · Beverly Hills Hotel",
     "<b>UFC 334 CWI </b> · Madison Square Garden",
     "<b>Gordo y Flaca </b> · Bellagio Hotel ",
-    "<b>Armed Protos Best Buy Decatur</b> · Best Buy "
+    "<b>Armed Protos Best Buy Decatur</b> · Best Buy ",
+    "<b>Amazon Bulero Press Junket</b> · The London West Hollywood at Beverly Hills"
   ],
   "linkedin": [
     {
