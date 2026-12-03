@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-02T16:10:26.504Z",
-  "commit": "cc3dea6",
+  "generatedAt": "2026-12-03T18:13:22.889Z",
+  "commit": "b653da6",
   "callouts": [
     {
       "byline": "“If you’re the smartest person in the room, you are in the wrong room”",
@@ -199,19 +199,19 @@
     }
   ],
   "metrics": {
-    "eventsYTD": 2452,
-    "events30": 232,
-    "guards30": 2056,
+    "eventsYTD": 2465,
+    "events30": 242,
+    "guards30": 2079,
     "citiesYTD": 125,
-    "upcoming30": 123,
-    "perDay": 7.2976190476190474
+    "upcoming30": 111,
+    "perDay": 7.314540059347181
   },
   "heatPoints": [
     {
       "name": "Los Angeles",
       "lon": -118.24,
       "lat": 34.05,
-      "ev": 1326,
+      "ev": 1330,
       "w": 1,
       "hq": true
     },
@@ -219,8 +219,8 @@
       "name": "JRM-Nevada",
       "lon": -115.14,
       "lat": 36.17,
-      "ev": 120,
-      "w": 0.09049773755656108,
+      "ev": 121,
+      "w": 0.09097744360902256,
       "hq": false
     },
     {
@@ -228,23 +228,23 @@
       "lon": -86.78,
       "lat": 36.16,
       "ev": 120,
-      "w": 0.09049773755656108,
+      "w": 0.09022556390977443,
       "hq": false
     },
     {
       "name": "New York",
       "lon": -74,
       "lat": 40.71,
-      "ev": 276,
-      "w": 0.2081447963800905,
+      "ev": 281,
+      "w": 0.21127819548872181,
       "hq": false
     },
     {
       "name": "Texas",
       "lon": -96.8,
       "lat": 32.78,
-      "ev": 148,
-      "w": 0.11161387631975868,
+      "ev": 149,
+      "w": 0.11203007518796992,
       "hq": false
     },
     {
@@ -252,15 +252,15 @@
       "lon": -111.89,
       "lat": 40.76,
       "ev": 50,
-      "w": 0.03770739064856712,
+      "w": 0.03759398496240601,
       "hq": false
     },
     {
       "name": "National Ops",
       "lon": -98.5,
       "lat": 39,
-      "ev": 157,
-      "w": 0.11840120663650075,
+      "ev": 158,
+      "w": 0.11879699248120301,
       "hq": true
     }
   ],
@@ -269,7 +269,7 @@
       "name": "Los Angeles, CA",
       "lon": -118.10960113723912,
       "lat": 34.10535188975647,
-      "count": 650
+      "count": 653
     },
     {
       "name": "CA",
@@ -281,12 +281,18 @@
       "name": "New York, NY",
       "lon": -73.98876579512175,
       "lat": 40.745483127001584,
-      "count": 167
+      "count": 169
     },
     {
       "name": "North Hollywood, CA",
       "lon": -118.36944295148434,
       "lat": 34.159013862523665,
+      "count": 113
+    },
+    {
+      "name": "San Francisco, CA",
+      "lon": -122.42224125590009,
+      "lat": 37.785273194149944,
       "count": 112
     },
     {
@@ -296,16 +302,10 @@
       "count": 111
     },
     {
-      "name": "San Francisco, CA",
-      "lon": -122.42224125590009,
-      "lat": 37.785273194149944,
-      "count": 111
-    },
-    {
       "name": "Las Vegas, NV",
       "lon": -115.16222541517563,
       "lat": 36.114472131987874,
-      "count": 101
+      "count": 102
     },
     {
       "name": "Beverly Hills, CA",
@@ -506,6 +506,12 @@
       "count": 3
     },
     {
+      "name": "DC",
+      "lon": -77.06325418489666,
+      "lat": 38.93279259175633,
+      "count": 3
+    },
+    {
       "name": "Pasadena, CA",
       "lon": -104.6818294011085,
       "lat": 36.2730293705965,
@@ -533,6 +539,12 @@
       "name": "Anaheim, CA",
       "lon": -117.9196541,
       "lat": 33.8001266,
+      "count": 3
+    },
+    {
+      "name": "NJ",
+      "lon": -74.52150423538266,
+      "lat": 40.45425749458334,
       "count": 3
     },
     {
@@ -584,12 +596,6 @@
       "count": 2
     },
     {
-      "name": "DC",
-      "lon": -77.0691547444865,
-      "lat": 38.947662518637,
-      "count": 2
-    },
-    {
       "name": "Oakland, CA",
       "lon": -122.2674687924605,
       "lat": 37.800773221927,
@@ -611,12 +617,6 @@
       "name": "MA",
       "lon": -71.1149614505275,
       "lat": 42.359147313630004,
-      "count": 2
-    },
-    {
-      "name": "NJ",
-      "lon": -74.517283219342,
-      "lat": 40.400550618842004,
       "count": 2
     },
     {
@@ -796,11 +796,32 @@
   ],
   "todayPosts": [
     {
-      "rem": "Miguel Ruezga",
-      "venue": "Multiple locations",
-      "client": "The Baker Group",
-      "job": "Wallis Annenberg Wildfire Crossing Ribbon Cutting Ceremony",
+      "rem": "Sean McKillop",
+      "venue": "The Moore",
+      "client": "Apple",
+      "job": "Apple Replay Miami 2026",
       "city": ""
+    },
+    {
+      "rem": "Jessica Hernandez",
+      "venue": "Las Vegas Convention Center",
+      "client": "Events TNT",
+      "job": "Pokemon 2026 LV ",
+      "city": "Las Vegas"
+    },
+    {
+      "rem": "Tony D’Gracia",
+      "venue": "Starrett-Lehigh",
+      "client": "F S DESIGN Group",
+      "job": "2026 Field & Supply",
+      "city": "New York"
+    },
+    {
+      "rem": "Tony D’Gracia",
+      "venue": "Starrett-Lehigh",
+      "client": "RXR",
+      "job": "RXR Holiday Party NYC",
+      "city": "New York"
     },
     {
       "rem": "Ryan McKillop",
@@ -808,13 +829,6 @@
       "client": "Mata Hari House",
       "job": "MHH December ",
       "city": "Dallas"
-    },
-    {
-      "rem": "Sean McKillop",
-      "venue": "Washington D.C.",
-      "client": "Unboxed Group",
-      "job": "Spotify 2026 Wrapped DC",
-      "city": "Washington DC"
     },
     {
       "rem": "Miguel Ruezga",
@@ -836,6 +850,13 @@
       "client": "Falcon Crest Alliance Inc",
       "job": "AWS Falcon Crest ",
       "city": "Inglewood"
+    },
+    {
+      "rem": "Ryan McKillop",
+      "venue": "LA Live",
+      "client": "AEG",
+      "job": "La Live Events 11.23-11.29",
+      "city": "Los Angeles"
     },
     {
       "rem": "Patrick J McKillop",
@@ -1432,19 +1453,19 @@
       "office": "Los Angeles",
       "color": "#E8B44A",
       "events30": 54,
-      "career": 2586,
+      "career": 2590,
       "recent": [
+        {
+          "name": "Los Angeles Kings vs Minnesota Wild LA Live",
+          "meta": "DEC 03"
+        },
+        {
+          "name": "Los Angeles Kings vs Minnesota Wild",
+          "meta": "DEC 03"
+        },
         {
           "name": "Los Angeles Kings vs Vegas Golden Knights LA Live",
           "meta": "DEC 01"
-        },
-        {
-          "name": "Los Angeles Kings vs Vegas Golden Knights",
-          "meta": "DEC 01"
-        },
-        {
-          "name": "Los Angeles Kings vs Anaheim Ducks LA Live",
-          "meta": "NOV 28"
         }
       ]
     },
@@ -1452,20 +1473,20 @@
       "name": "Tony D’Gracia",
       "office": "New York",
       "color": "#E8B44A",
-      "events30": 38,
-      "career": 502,
+      "events30": 42,
+      "career": 503,
       "recent": [
         {
-          "name": "12.2 48 Wall St",
-          "meta": "DEC 02"
+          "name": "HO26 NFL For Her Photoshootn NYC",
+          "meta": "DEC 03"
         },
         {
-          "name": "12.2 Cocktail Party x Care of Chan",
-          "meta": "DEC 02"
+          "name": "SP27 Prism – Azzi Fudd Photoshoot NYC",
+          "meta": "DEC 03"
         },
         {
-          "name": "2026 Field & Supply",
-          "meta": "DEC 02"
+          "name": "12.3 48 Wall St Event 1",
+          "meta": "DEC 03"
         }
       ]
     },
@@ -1473,20 +1494,20 @@
       "name": "Mathias Gibson",
       "office": "Northern California",
       "color": "#E8B44A",
-      "events30": 23,
-      "career": 373,
+      "events30": 24,
+      "career": 374,
       "recent": [
+        {
+          "name": "Jack's",
+          "meta": "DEC 03"
+        },
+        {
+          "name": "Infra Holiday Party ",
+          "meta": "DEC 03"
+        },
         {
           "name": "Jacks",
           "meta": "DEC 02"
-        },
-        {
-          "name": "Infra Founder",
-          "meta": "DEC 02"
-        },
-        {
-          "name": "Emerald Driver x CD",
-          "meta": "NOV 29"
         }
       ]
     },
@@ -1494,9 +1515,13 @@
       "name": "Alejandra Ruezga",
       "office": "Los Angeles",
       "color": "#E8B44A",
-      "events30": 21,
+      "events30": 22,
       "career": 342,
       "recent": [
+        {
+          "name": "TVA Inclusion Summit",
+          "meta": "DEC 03"
+        },
         {
           "name": "TVA Peer Group Event Insight to Impact",
           "meta": "DEC 02"
@@ -1504,31 +1529,27 @@
         {
           "name": "TVA Peer Group Sci Tech Mixer",
           "meta": "DEC 01"
-        },
-        {
-          "name": "Private Event BH ",
-          "meta": "NOV 29"
         }
       ]
     },
     {
-      "name": "Sean McKillop",
-      "office": "National Ops",
+      "name": "Jessica Hernandez",
+      "office": "JRM-Nevada",
       "color": "#E8B44A",
       "events30": 16,
-      "career": 551,
+      "career": 348,
       "recent": [
         {
-          "name": "Apple Replay Miami 2026",
+          "name": "UFC BJJ ",
+          "meta": "DEC 03"
+        },
+        {
+          "name": "Pokemon 2026 LV ",
           "meta": "DEC 02"
         },
         {
-          "name": "Spotify 2026 Wrapped DC",
-          "meta": "DEC 01"
-        },
-        {
-          "name": "Swiss Holiday Market-SD",
-          "meta": "NOV 19"
+          "name": "AWS Falcon Crest ",
+          "meta": "NOV 23"
         }
       ]
     }
@@ -1569,6 +1590,15 @@
         "Other"
       ],
       "upcoming": false
+    },
+    {
+      "client": "Gloria Molina Grand Park",
+      "title": "The Music Center - NYELA 2026",
+      "venue": "The Music Center · Los Angeles",
+      "badges": [
+        "Holiday Event"
+      ],
+      "upcoming": true
     },
     {
       "client": "Unknown",
@@ -1704,15 +1734,6 @@
         "Other"
       ],
       "upcoming": false
-    },
-    {
-      "client": "Gloria Molina Grand Park",
-      "title": "The Music Center - NYELA 2026",
-      "venue": "The Music Center · Los Angeles",
-      "badges": [
-        "Holiday Event"
-      ],
-      "upcoming": true
     }
   ],
   "ticker": [
