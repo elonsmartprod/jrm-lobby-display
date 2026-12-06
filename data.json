@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-05T19:17:23.733Z",
-  "commit": "0779158",
+  "generatedAt": "2026-12-06T01:01:51.971Z",
+  "commit": "57a8f63",
   "callouts": [
     {
       "byline": "“If you’re the smartest person in the room, you are in the wrong room”",
@@ -199,19 +199,19 @@
     }
   ],
   "metrics": {
-    "eventsYTD": 2483,
-    "events30": 233,
-    "guards30": 1810,
+    "eventsYTD": 2490,
+    "events30": 229,
+    "guards30": 1793,
     "citiesYTD": 125,
-    "upcoming30": 110,
-    "perDay": 7.32448377581121
+    "upcoming30": 104,
+    "perDay": 7.345132743362832
   },
   "heatPoints": [
     {
       "name": "Los Angeles",
       "lon": -118.24,
       "lat": 34.05,
-      "ev": 1337,
+      "ev": 1340,
       "w": 1,
       "hq": true
     },
@@ -220,7 +220,7 @@
       "lon": -115.14,
       "lat": 36.17,
       "ev": 123,
-      "w": 0.09199700822737472,
+      "w": 0.09179104477611941,
       "hq": false
     },
     {
@@ -228,7 +228,7 @@
       "lon": -86.78,
       "lat": 36.16,
       "ev": 120,
-      "w": 0.08975317875841436,
+      "w": 0.08955223880597014,
       "hq": false
     },
     {
@@ -236,15 +236,15 @@
       "lon": -74,
       "lat": 40.71,
       "ev": 285,
-      "w": 0.2131637995512341,
+      "w": 0.2126865671641791,
       "hq": false
     },
     {
       "name": "Texas",
       "lon": -96.8,
       "lat": 32.78,
-      "ev": 150,
-      "w": 0.11219147344801796,
+      "ev": 151,
+      "w": 0.1126865671641791,
       "hq": false
     },
     {
@@ -252,15 +252,15 @@
       "lon": -111.89,
       "lat": 40.76,
       "ev": 50,
-      "w": 0.037397157816005985,
+      "w": 0.03731343283582089,
       "hq": false
     },
     {
       "name": "National Ops",
       "lon": -98.5,
       "lat": 39,
-      "ev": 160,
-      "w": 0.11967090501121914,
+      "ev": 161,
+      "w": 0.12014925373134329,
       "hq": true
     }
   ],
@@ -275,7 +275,7 @@
       "name": "CA",
       "lon": -119.14529793639598,
       "lat": 35.16481766688941,
-      "count": 212
+      "count": 213
     },
     {
       "name": "New York, NY",
@@ -287,13 +287,13 @@
       "name": "North Hollywood, CA",
       "lon": -118.36944295148434,
       "lat": 34.159013862523665,
-      "count": 114
+      "count": 115
     },
     {
       "name": "San Francisco, CA",
       "lon": -122.42224125590009,
       "lat": 37.785273194149944,
-      "count": 113
+      "count": 115
     },
     {
       "name": "West Hollywood, CA",
@@ -317,7 +317,7 @@
       "name": "Hollywood, CA",
       "lon": -118.33211157488566,
       "lat": 34.09791585225384,
-      "count": 59
+      "count": 60
     },
     {
       "name": "Culver City, CA",
@@ -801,6 +801,13 @@
   ],
   "todayPosts": [
     {
+      "rem": "Alejandra Ruezga",
+      "venue": "860 S Los Angeles St, 11th Floor, Los Angeles CA 90014",
+      "client": "Pickwick Vintage",
+      "job": "A Current Affair",
+      "city": ""
+    },
+    {
       "rem": "Jessica Hernandez",
       "venue": "Las Vegas Convention Center",
       "client": "Events TNT",
@@ -812,13 +819,6 @@
       "venue": "Starrett-Lehigh",
       "client": "F S DESIGN Group",
       "job": "2026 Field & Supply",
-      "city": "New York"
-    },
-    {
-      "rem": "Tony D’Gracia",
-      "venue": "Starrett-Lehigh",
-      "client": "RXR",
-      "job": "RXR Holiday Party NYC",
       "city": "New York"
     },
     {
@@ -836,11 +836,11 @@
       "city": "Anaheim"
     },
     {
-      "rem": "Mathias Gibson",
-      "venue": "Four Seasons-SF",
-      "client": "Emerald Americas LLC",
-      "job": "Emerald Driver x CD",
-      "city": ""
+      "rem": "Jessica Hernandez",
+      "venue": "The Forum",
+      "client": "Falcon Crest Alliance Inc",
+      "job": "AWS Falcon Crest ",
+      "city": "Inglewood"
     },
     {
       "rem": "Ryan McKillop",
@@ -848,13 +848,6 @@
       "client": "AEG",
       "job": "La Live Events 11.23-11.29",
       "city": "Los Angeles"
-    },
-    {
-      "rem": "Patrick J McKillop",
-      "venue": "Salt Lake City ",
-      "client": "Protos Security",
-      "job": "Protos Petco ",
-      "city": "Salt Lake City"
     },
     {
       "rem": "Andy Sanders",
@@ -1443,19 +1436,19 @@
       "name": "Chris Estrada",
       "office": "Los Angeles",
       "color": "#E8B44A",
-      "events30": 53,
+      "events30": 52,
       "career": 2592,
       "recent": [
         {
+          "name": "Amazon Man on The Run ",
+          "meta": "DEC 06"
+        },
+        {
+          "name": "Amazon Pray Hail Mary DGA ",
+          "meta": "DEC 06"
+        },
+        {
           "name": "Amazon Project Hail Mary ",
-          "meta": "DEC 05"
-        },
-        {
-          "name": "Los Angeles Kings vs Utah Mammoth",
-          "meta": "DEC 05"
-        },
-        {
-          "name": "Los Angeles Kings vs Utah Mammoth LA Live",
           "meta": "DEC 05"
         }
       ]
@@ -1489,16 +1482,16 @@
       "career": 375,
       "recent": [
         {
+          "name": "12.9 Acronym",
+          "meta": "DEC 06"
+        },
+        {
+          "name": "I Play Rocky",
+          "meta": "DEC 06"
+        },
+        {
           "name": "NG Everest  SF",
           "meta": "DEC 04"
-        },
-        {
-          "name": "Jack's",
-          "meta": "DEC 04"
-        },
-        {
-          "name": "Jack's",
-          "meta": "DEC 03"
         }
       ]
     },
@@ -1506,9 +1499,13 @@
       "name": "Alejandra Ruezga",
       "office": "Los Angeles",
       "color": "#E8B44A",
-      "events30": 21,
+      "events30": 22,
       "career": 343,
       "recent": [
+        {
+          "name": "TVA The Hunger Games Sunrise on the Reaping Screening",
+          "meta": "DEC 06"
+        },
         {
           "name": "A Current Affair",
           "meta": "DEC 05"
@@ -1516,10 +1513,6 @@
         {
           "name": "TVA Ebenezer Screening",
           "meta": "DEC 05"
-        },
-        {
-          "name": "TVA Inclusion Summit",
-          "meta": "DEC 03"
         }
       ]
     },
@@ -1527,9 +1520,13 @@
       "name": "Sean McKillop",
       "office": "National Ops",
       "color": "#E8B44A",
-      "events30": 18,
+      "events30": 19,
       "career": 551,
       "recent": [
+        {
+          "name": "Fulwell Soldier Field Chicago",
+          "meta": "DEC 06"
+        },
         {
           "name": "Fulwell Wicker Park Chicago",
           "meta": "DEC 05"
@@ -1537,10 +1534,6 @@
         {
           "name": "Map360 x Miami 12.4",
           "meta": "DEC 04"
-        },
-        {
-          "name": "12.3 Eater Dinner DC",
-          "meta": "DEC 03"
         }
       ]
     }
@@ -1728,16 +1721,13 @@
     }
   ],
   "ticker": [
-    "<b>Amazon Blade Runners AP</b> · The London West Hollywood at Beverly Hills",
     "<b>AAS NY 11.10.26</b> · 24 E 64th St",
     "<b>Amazon I Play Rocky SAG LA Screening</b> · SAG-AFTRA",
-    "<b>Council Event </b> · Houston Hilton Americas ",
     "<b>Warby Parker Cocktail Party NYC</b> · Warby Parker NYC",
     "<b>Black Chamber Event 3</b> · Salt Lake City ",
     "<b>Armed Protos Rainbow</b> · Best Buy Rainbow",
     "<b>Amazon The Greatest and Spider Noir CAA Happy Hour</b> · Fairmont Hotel Century City",
     "<b>12.2 48 Wall St</b> · 48 Wall Street",
-    "<b>2026 Latin Grammys - LARAS</b> · MGM Grand Garden Arena",
     "<b>11.12.26 48 Wall St NY</b> · 48 Wall Street",
     "<b>Dev Rev Reception</b> · The Mint San Francisco",
     "<b>Test Job for Training</b> · Crypto.com Arena",
@@ -1747,7 +1737,10 @@
     "<b>Gordo y Flaca </b> · Bellagio Hotel ",
     "<b>A Current Affair</b> · 860 S Los Angeles St, 11th Floor, Los Angeles CA 90014",
     "<b>Amazon Bulero Press Junket</b> · The London West Hollywood at Beverly Hills",
-    "<b>Jack&#39;s</b> · Jack&#39;s Restaurant"
+    "<b>Jack&#39;s</b> · Jack&#39;s Restaurant",
+    "<b>Amazon DGA</b> · DGA Theater Complex",
+    "<b>KCA&#39;s Sloomoo Parties</b> · Sloomoo Institute - Los Angeles",
+    "<b>Amazon I Play Rocky Tastemaker</b> · The Ross House "
   ],
   "linkedin": [
     {
