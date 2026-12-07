@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-07T00:17:18.422Z",
-  "commit": "d69085b",
+  "generatedAt": "2026-12-07T08:35:03.166Z",
+  "commit": "4cc6e54",
   "callouts": [
     {
       "byline": "“If you’re the smartest person in the room, you are in the wrong room”",
@@ -203,7 +203,7 @@
     "events30": 228,
     "guards30": 1771,
     "citiesYTD": 125,
-    "upcoming30": 95,
+    "upcoming30": 96,
     "perDay": 7.355882352941176
   },
   "heatPoints": [
@@ -1458,7 +1458,7 @@
       "office": "New York",
       "color": "#E8B44A",
       "events30": 42,
-      "career": 504,
+      "career": 505,
       "recent": [
         {
           "name": "12.7 48 Wall St",
