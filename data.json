@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-07T08:35:03.166Z",
-  "commit": "4cc6e54",
+  "generatedAt": "2026-12-07T22:55:24.902Z",
+  "commit": "95459f3",
   "callouts": [
     {
       "byline": "“If you’re the smartest person in the room, you are in the wrong room”",
@@ -199,12 +199,12 @@
     }
   ],
   "metrics": {
-    "eventsYTD": 2501,
-    "events30": 228,
-    "guards30": 1771,
+    "eventsYTD": 2502,
+    "events30": 229,
+    "guards30": 1773,
     "citiesYTD": 125,
     "upcoming30": 96,
-    "perDay": 7.355882352941176
+    "perDay": 7.3372434017595305
   },
   "heatPoints": [
     {
@@ -654,7 +654,7 @@
   ],
   "fixedAccounts": [
     {
-      "name": "*New*",
+      "name": "Amazon Fulfillment Center SAZ1",
       "office": "Arizona",
       "since": 2026
     },
@@ -806,6 +806,13 @@
       "client": "ACRONYM LLC",
       "job": "12.9 Acronym",
       "city": "San Francisco"
+    },
+    {
+      "rem": "Mathias Gibson",
+      "venue": "Personal Residence",
+      "client": "Blake Paris",
+      "job": "Atherton RST Coverage",
+      "city": ""
     },
     {
       "rem": "Jessica Hernandez",
@@ -1458,7 +1465,7 @@
       "office": "New York",
       "color": "#E8B44A",
       "events30": 42,
-      "career": 505,
+      "career": 506,
       "recent": [
         {
           "name": "12.7 48 Wall St",
@@ -1478,8 +1485,8 @@
       "name": "Mathias Gibson",
       "office": "Northern California",
       "color": "#E8B44A",
-      "events30": 24,
-      "career": 375,
+      "events30": 25,
+      "career": 376,
       "recent": [
         {
           "name": "Jack's",
@@ -1574,15 +1581,6 @@
         "Other"
       ],
       "upcoming": false
-    },
-    {
-      "client": "Gloria Molina Grand Park",
-      "title": "The Music Center - NYELA 2026",
-      "venue": "The Music Center · Los Angeles",
-      "badges": [
-        "Holiday Event"
-      ],
-      "upcoming": true
     },
     {
       "client": "Unknown",
@@ -1718,6 +1716,15 @@
         "Convention"
       ],
       "upcoming": false
+    },
+    {
+      "client": "Delta Center",
+      "title": "Delta Center Renovations",
+      "venue": "Delta Center · Salt Lake City",
+      "badges": [
+        "Other"
+      ],
+      "upcoming": false
     }
   ],
   "ticker": [
@@ -1740,7 +1747,7 @@
     "<b>Jack&#39;s</b> · Jack&#39;s Restaurant",
     "<b>Amazon DGA</b> · DGA Theater Complex",
     "<b>KCA&#39;s Sloomoo Parties</b> · Sloomoo Institute - Los Angeles",
-    "<b>Protos AZ Amazon guard 2</b> · *New*"
+    "<b>Protos AZ Amazon guard 2</b> · Amazon Fulfillment Center SAZ1"
   ],
   "linkedin": [
     {
