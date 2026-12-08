@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-07T22:55:24.902Z",
-  "commit": "95459f3",
+  "generatedAt": "2026-12-08T08:14:29.450Z",
+  "commit": "921516f",
   "callouts": [
     {
       "byline": "“If you’re the smartest person in the room, you are in the wrong room”",
@@ -199,19 +199,19 @@
     }
   ],
   "metrics": {
-    "eventsYTD": 2502,
-    "events30": 229,
-    "guards30": 1773,
+    "eventsYTD": 2510,
+    "events30": 231,
+    "guards30": 1789,
     "citiesYTD": 125,
-    "upcoming30": 96,
-    "perDay": 7.3372434017595305
+    "upcoming30": 91,
+    "perDay": 7.360703812316715
   },
   "heatPoints": [
     {
       "name": "Los Angeles",
       "lon": -118.24,
       "lat": 34.05,
-      "ev": 1344,
+      "ev": 1348,
       "w": 1,
       "hq": true
     },
@@ -220,7 +220,7 @@
       "lon": -115.14,
       "lat": 36.17,
       "ev": 123,
-      "w": 0.09151785714285714,
+      "w": 0.09124629080118694,
       "hq": false
     },
     {
@@ -228,15 +228,15 @@
       "lon": -86.78,
       "lat": 36.16,
       "ev": 120,
-      "w": 0.08928571428571429,
+      "w": 0.08902077151335312,
       "hq": false
     },
     {
       "name": "New York",
       "lon": -74,
       "lat": 40.71,
-      "ev": 286,
-      "w": 0.21279761904761904,
+      "ev": 288,
+      "w": 0.21364985163204747,
       "hq": false
     },
     {
@@ -244,7 +244,7 @@
       "lon": -96.8,
       "lat": 32.78,
       "ev": 151,
-      "w": 0.11235119047619048,
+      "w": 0.11201780415430267,
       "hq": false
     },
     {
@@ -252,7 +252,7 @@
       "lon": -111.89,
       "lat": 40.76,
       "ev": 50,
-      "w": 0.03720238095238095,
+      "w": 0.037091988130563795,
       "hq": false
     },
     {
@@ -260,7 +260,7 @@
       "lon": -98.5,
       "lat": 39,
       "ev": 161,
-      "w": 0.11979166666666667,
+      "w": 0.11943620178041543,
       "hq": true
     }
   ],
@@ -269,25 +269,25 @@
       "name": "Los Angeles, CA",
       "lon": -118.11069842078884,
       "lat": 34.104931588361204,
-      "count": 656
+      "count": 657
     },
     {
       "name": "CA",
-      "lon": -119.14529793639598,
-      "lat": 35.16481766688941,
-      "count": 214
+      "lon": -119.16670485260042,
+      "lat": 35.180804527411084,
+      "count": 216
     },
     {
       "name": "New York, NY",
       "lon": -73.98876579512175,
       "lat": 40.745483127001584,
-      "count": 171
+      "count": 172
     },
     {
       "name": "San Francisco, CA",
       "lon": -122.42224125590009,
       "lat": 37.785273194149944,
-      "count": 116
+      "count": 117
     },
     {
       "name": "North Hollywood, CA",
@@ -317,7 +317,7 @@
       "name": "Hollywood, CA",
       "lon": -118.33211157488566,
       "lat": 34.09791585225384,
-      "count": 60
+      "count": 61
     },
     {
       "name": "Culver City, CA",
@@ -327,9 +327,9 @@
     },
     {
       "name": "NY",
-      "lon": -74.03221572994076,
-      "lat": 40.772185676131656,
-      "count": 38
+      "lon": -74.02857990192437,
+      "lat": 40.7680494466662,
+      "count": 41
     },
     {
       "name": "Hollywood Hills, CA",
@@ -368,6 +368,12 @@
       "count": 16
     },
     {
+      "name": "AZ",
+      "lon": -112.811312407034,
+      "lat": 33.586001029778004,
+      "count": 15
+    },
+    {
       "name": "UT",
       "lon": -111.8780083356106,
       "lat": 40.67293991997084,
@@ -390,12 +396,6 @@
       "lon": -87.65043818176079,
       "lat": 41.8908769600975,
       "count": 12
-    },
-    {
-      "name": "AZ",
-      "lon": -112.88598081000968,
-      "lat": 33.6029944992401,
-      "count": 11
     },
     {
       "name": "TN",
@@ -494,6 +494,12 @@
       "count": 4
     },
     {
+      "name": "Woodland Hills, CA",
+      "lon": -118.63578993594,
+      "lat": 34.158020018066,
+      "count": 4
+    },
+    {
       "name": "Denver, CO",
       "lon": -104.970397377045,
       "lat": 39.708691521729,
@@ -545,12 +551,6 @@
       "name": "NJ",
       "lon": -74.52150423538266,
       "lat": 40.45425749458334,
-      "count": 3
-    },
-    {
-      "name": "Woodland Hills, CA",
-      "lon": -118.63578993594,
-      "lat": 34.158020018066,
       "count": 3
     },
     {
@@ -801,6 +801,34 @@
   ],
   "todayPosts": [
     {
+      "rem": "Kyle Crowther",
+      "venue": "Amazon Fulfillment Center SAZ1",
+      "client": "Protos Security",
+      "job": "Protos AZ Amazon Lead ",
+      "city": ""
+    },
+    {
+      "rem": "Kyle Crowther",
+      "venue": "Amazon Fulfillment Center SAZ1",
+      "client": "Protos Security",
+      "job": "Protos AZ Amazon guard 2",
+      "city": ""
+    },
+    {
+      "rem": "Kyle Crowther",
+      "venue": "Amazon Fulfillment Center SAZ1",
+      "client": "Protos Security",
+      "job": "Protos AZ Amazon guard 3 ",
+      "city": ""
+    },
+    {
+      "rem": "Kyle Crowther",
+      "venue": "Amazon Fulfillment Center SAZ1",
+      "client": "Protos Security",
+      "job": "Protos AZ Amazon guard 4",
+      "city": ""
+    },
+    {
       "rem": "Mathias Gibson",
       "venue": "Palace of Fine Arts San Francisco",
       "client": "ACRONYM LLC",
@@ -815,39 +843,11 @@
       "city": ""
     },
     {
-      "rem": "Jessica Hernandez",
-      "venue": "Las Vegas Convention Center",
-      "client": "Events TNT",
-      "job": "Pokemon 2026 LV ",
-      "city": "Las Vegas"
-    },
-    {
-      "rem": "Tony D’Gracia",
-      "venue": "Starrett-Lehigh",
-      "client": "F S DESIGN Group",
-      "job": "2026 Field & Supply",
-      "city": "New York"
-    },
-    {
       "rem": "Ryan McKillop",
       "venue": "Mata Hari House ",
       "client": "Mata Hari House",
       "job": "MHH December ",
       "city": "Dallas"
-    },
-    {
-      "rem": "Miguel Ruezga",
-      "venue": "Anaheim Convention Center",
-      "client": "Nike",
-      "job": "Nike Hybrid Station",
-      "city": "Anaheim"
-    },
-    {
-      "rem": "Jessica Hernandez",
-      "venue": "The Forum",
-      "client": "Falcon Crest Alliance Inc",
-      "job": "AWS Falcon Crest ",
-      "city": "Inglewood"
     },
     {
       "rem": "Ryan McKillop",
@@ -925,6 +925,13 @@
       "client": "Amazon Studios",
       "job": "EMEA Amazon Embedded Mgr ",
       "city": "London"
+    },
+    {
+      "rem": "Patrick J McKillop",
+      "venue": "Lowe's Protos",
+      "client": "Protos Security",
+      "job": "Protos Lowes Ogden ",
+      "city": "Orem"
     },
     {
       "rem": "Jessica Hernandez",
@@ -1443,20 +1450,20 @@
       "name": "Chris Estrada",
       "office": "Los Angeles",
       "color": "#E8B44A",
-      "events30": 52,
-      "career": 2592,
+      "events30": 55,
+      "career": 2593,
       "recent": [
         {
-          "name": "Amazon Project Hail Mary LACMA",
-          "meta": "DEC 07"
+          "name": "Amazon Project Hail Mary PGA ",
+          "meta": "DEC 08"
         },
         {
-          "name": "Golden Globes Nominations 2027",
-          "meta": "DEC 07"
+          "name": "Amazon I Play Rocky MPTF",
+          "meta": "DEC 08"
         },
         {
-          "name": "Amazon Man on The Run ",
-          "meta": "DEC 06"
+          "name": "Wheatpasting Brand Activation",
+          "meta": "DEC 08"
         }
       ]
     },
@@ -1464,20 +1471,20 @@
       "name": "Tony D’Gracia",
       "office": "New York",
       "color": "#E8B44A",
-      "events30": 42,
+      "events30": 43,
       "career": 506,
       "recent": [
         {
+          "name": "Flight School Championship Celebrations ",
+          "meta": "DEC 08"
+        },
+        {
+          "name": "12.8 48 Wall St",
+          "meta": "DEC 08"
+        },
+        {
           "name": "12.7 48 Wall St",
           "meta": "DEC 07"
-        },
-        {
-          "name": "Wallabout Wonderland Holiday Market",
-          "meta": "DEC 05"
-        },
-        {
-          "name": "Nike Sha'Carri Hoodie Drop ",
-          "meta": "DEC 05"
         }
       ]
     },
@@ -1485,20 +1492,20 @@
       "name": "Mathias Gibson",
       "office": "Northern California",
       "color": "#E8B44A",
-      "events30": 25,
-      "career": 376,
+      "events30": 26,
+      "career": 377,
       "recent": [
+        {
+          "name": "Emerald Driver x CD",
+          "meta": "DEC 08"
+        },
+        {
+          "name": "Jack's",
+          "meta": "DEC 08"
+        },
         {
           "name": "Jack's",
           "meta": "DEC 07"
-        },
-        {
-          "name": "Doyle Coverage",
-          "meta": "DEC 07"
-        },
-        {
-          "name": "12.9 Acronym",
-          "meta": "DEC 06"
         }
       ]
     },
@@ -1506,7 +1513,7 @@
       "name": "Alejandra Ruezga",
       "office": "Los Angeles",
       "color": "#E8B44A",
-      "events30": 19,
+      "events30": 18,
       "career": 343,
       "recent": [
         {
@@ -1527,7 +1534,7 @@
       "name": "Sean McKillop",
       "office": "National Ops",
       "color": "#E8B44A",
-      "events30": 18,
+      "events30": 17,
       "career": 551,
       "recent": [
         {
