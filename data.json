@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-09T21:06:34.221Z",
-  "commit": "e65ed17",
+  "generatedAt": "2026-12-10T09:42:55.317Z",
+  "commit": "b965355",
   "callouts": [
     {
       "byline": "“If you’re the smartest person in the room, you are in the wrong room”",
@@ -199,19 +199,19 @@
     }
   ],
   "metrics": {
-    "eventsYTD": 2521,
-    "events30": 231,
-    "guards30": 1792,
+    "eventsYTD": 2538,
+    "events30": 239,
+    "guards30": 1893,
     "citiesYTD": 126,
-    "upcoming30": 85,
-    "perDay": 7.349854227405248
+    "upcoming30": 71,
+    "perDay": 7.399416909620991
   },
   "heatPoints": [
     {
       "name": "Los Angeles",
       "lon": -118.24,
       "lat": 34.05,
-      "ev": 1354,
+      "ev": 1363,
       "w": 1,
       "hq": true
     },
@@ -219,24 +219,24 @@
       "name": "JRM-Nevada",
       "lon": -115.14,
       "lat": 36.17,
-      "ev": 123,
-      "w": 0.09084194977843427,
+      "ev": 124,
+      "w": 0.09097578870139399,
       "hq": false
     },
     {
       "name": "Tennessee",
       "lon": -86.78,
       "lat": 36.16,
-      "ev": 120,
-      "w": 0.08862629246676514,
+      "ev": 121,
+      "w": 0.08877476155539252,
       "hq": false
     },
     {
       "name": "New York",
       "lon": -74,
       "lat": 40.71,
-      "ev": 291,
-      "w": 0.21491875923190545,
+      "ev": 294,
+      "w": 0.2157006603081438,
       "hq": false
     },
     {
@@ -244,7 +244,7 @@
       "lon": -96.8,
       "lat": 32.78,
       "ev": 152,
-      "w": 0.11225997045790251,
+      "w": 0.11151870873074102,
       "hq": false
     },
     {
@@ -252,7 +252,7 @@
       "lon": -111.89,
       "lat": 40.76,
       "ev": 50,
-      "w": 0.03692762186115214,
+      "w": 0.036683785766691124,
       "hq": false
     },
     {
@@ -260,7 +260,7 @@
       "lon": -98.5,
       "lat": 39,
       "ev": 161,
-      "w": 0.1189069423929099,
+      "w": 0.11812179016874541,
       "hq": true
     }
   ],
@@ -269,25 +269,25 @@
       "name": "Los Angeles, CA",
       "lon": -118.11069842078884,
       "lat": 34.104931588361204,
-      "count": 660
+      "count": 663
     },
     {
       "name": "CA",
-      "lon": -119.1647004143936,
-      "lat": 35.17385851653047,
-      "count": 217
+      "lon": -119.15808819522375,
+      "lat": 35.16589192989138,
+      "count": 220
     },
     {
       "name": "New York, NY",
       "lon": -73.98876579512175,
       "lat": 40.745483127001584,
-      "count": 174
+      "count": 176
     },
     {
       "name": "San Francisco, CA",
       "lon": -122.42224125590009,
       "lat": 37.785273194149944,
-      "count": 118
+      "count": 120
     },
     {
       "name": "North Hollywood, CA",
@@ -305,31 +305,31 @@
       "name": "Las Vegas, NV",
       "lon": -115.16222541517563,
       "lat": 36.114472131987874,
-      "count": 102
+      "count": 103
     },
     {
       "name": "Beverly Hills, CA",
-      "lon": -118.39936255103645,
-      "lat": 34.06910797752578,
-      "count": 65
+      "lon": -118.39942955430068,
+      "lat": 34.0690255723574,
+      "count": 66
     },
     {
       "name": "Hollywood, CA",
       "lon": -118.33211157488566,
       "lat": 34.09791585225384,
-      "count": 61
+      "count": 62
     },
     {
       "name": "Culver City, CA",
       "lon": -118.39045209121825,
       "lat": 34.0242194781745,
-      "count": 41
+      "count": 42
     },
     {
       "name": "NY",
-      "lon": -74.02857990192437,
-      "lat": 40.7680494466662,
-      "count": 41
+      "lon": -74.02769694846369,
+      "lat": 40.766998958998535,
+      "count": 42
     },
     {
       "name": "Hollywood Hills, CA",
@@ -801,17 +801,17 @@
   ],
   "todayPosts": [
     {
+      "rem": "Tony D’Gracia",
+      "venue": "MetLife Stadium",
+      "client": "Persistent Systems, LLC",
+      "job": "Persistent Systems Metlife Coverage",
+      "city": ""
+    },
+    {
       "rem": "Chris Estrada",
       "venue": "TBD",
       "client": "Eyesight Fashion & Luxury",
       "job": "Wheatpasting Brand Activation",
-      "city": ""
-    },
-    {
-      "rem": "Tony D’Gracia",
-      "venue": "Gauchos Gym",
-      "client": "Nike",
-      "job": "Flight School Championship Celebrations ",
       "city": ""
     },
     {
@@ -1471,20 +1471,20 @@
       "name": "Chris Estrada",
       "office": "Los Angeles",
       "color": "#E8B44A",
-      "events30": 57,
+      "events30": 60,
       "career": 2593,
       "recent": [
         {
-          "name": "Los Angeles Kings vs San Jose Sharks LA Live",
-          "meta": "DEC 09"
+          "name": "Chatgpt for small business ",
+          "meta": "DEC 10"
         },
         {
-          "name": "Amazon Project Hail Mary Vidiots ",
-          "meta": "DEC 09"
+          "name": "Los Angeles Lakers vs Utah Jazz",
+          "meta": "DEC 10"
         },
         {
-          "name": "Amazon I Play Rocky  Malibu Film Society ",
-          "meta": "DEC 09"
+          "name": "Amazon Project Hail Mary Malibu Film ",
+          "meta": "DEC 10"
         }
       ]
     },
@@ -1492,20 +1492,20 @@
       "name": "Tony D’Gracia",
       "office": "New York",
       "color": "#E8B44A",
-      "events30": 44,
+      "events30": 45,
       "career": 506,
       "recent": [
         {
-          "name": "Persistent Systems Metlife Coverage",
-          "meta": "DEC 09"
+          "name": "12.10 48 Wall St Event 2",
+          "meta": "DEC 10"
         },
         {
-          "name": "12.9 48 Wall St",
-          "meta": "DEC 09"
+          "name": "12.10 48 Wall St Event 1",
+          "meta": "DEC 10"
         },
         {
-          "name": "12.9 60 Pine St",
-          "meta": "DEC 09"
+          "name": "12.10 Care of Chan NYC",
+          "meta": "DEC 10"
         }
       ]
     },
@@ -1513,20 +1513,20 @@
       "name": "Mathias Gibson",
       "office": "Northern California",
       "color": "#E8B44A",
-      "events30": 26,
-      "career": 377,
+      "events30": 27,
+      "career": 379,
       "recent": [
         {
+          "name": "ETR Holiday Party",
+          "meta": "DEC 10"
+        },
+        {
           "name": "Jack's",
+          "meta": "DEC 10"
+        },
+        {
+          "name": "Cosign Awards",
           "meta": "DEC 09"
-        },
-        {
-          "name": "Emerald Driver x CD",
-          "meta": "DEC 08"
-        },
-        {
-          "name": "Jack's",
-          "meta": "DEC 08"
         }
       ]
     },
@@ -1534,7 +1534,7 @@
       "name": "Alejandra Ruezga",
       "office": "Los Angeles",
       "color": "#E8B44A",
-      "events30": 19,
+      "events30": 18,
       "career": 343,
       "recent": [
         {
@@ -1552,23 +1552,23 @@
       ]
     },
     {
-      "name": "Sean McKillop",
-      "office": "National Ops",
+      "name": "Miguel Ruezga",
+      "office": "Los Angeles",
       "color": "#E8B44A",
-      "events30": 16,
-      "career": 551,
+      "events30": 15,
+      "career": 101,
       "recent": [
         {
-          "name": "Fulwell Soldier Field Chicago",
-          "meta": "DEC 06"
+          "name": "The Game Awards Guest Service ",
+          "meta": "DEC 10"
         },
         {
-          "name": "Fulwell Wicker Park Chicago",
-          "meta": "DEC 05"
+          "name": "The Game Awards 2026",
+          "meta": "DEC 10"
         },
         {
-          "name": "Map360 x Miami 12.4",
-          "meta": "DEC 04"
+          "name": "Gymnasium Production EP",
+          "meta": "DEC 07"
         }
       ]
     }
@@ -1756,15 +1756,14 @@
     }
   ],
   "ticker": [
-    "<b>AAS NY 11.10.26</b> · 24 E 64th St",
-    "<b>Amazon I Play Rocky SAG LA Screening</b> · SAG-AFTRA",
-    "<b>Warby Parker Cocktail Party NYC</b> · Warby Parker NYC",
     "<b>Black Chamber Event 3</b> · Salt Lake City ",
     "<b>Armed Protos Rainbow</b> · Best Buy Rainbow",
     "<b>Amazon The Greatest and Spider Noir CAA Happy Hour</b> · Fairmont Hotel Century City",
     "<b>12.2 48 Wall St</b> · 48 Wall Street",
+    "<b>Chatgpt for small business </b> · Give Hope Studios",
     "<b>11.12.26 48 Wall St NY</b> · 48 Wall Street",
     "<b>Dev Rev Reception</b> · The Mint San Francisco",
+    "<b>12.10 48 Wall St Event 2</b> · 48 Wall Street",
     "<b>11.20 I Play Rocky Philly</b> · AMC Fashion District Philadelphia",
     "<b>Private Event BH </b> · Beverly Hills Hotel",
     "<b>UFC 334 CWI </b> · Madison Square Garden",
@@ -1775,7 +1774,8 @@
     "<b>Jack&#39;s</b> · Jack&#39;s Restaurant",
     "<b>Amazon DGA</b> · DGA Theater Complex",
     "<b>KCA&#39;s Sloomoo Parties</b> · Sloomoo Institute - Los Angeles",
-    "<b>Protos AZ Amazon guard 2</b> · Amazon Fulfillment Center SAZ1"
+    "<b>Protos AZ Amazon guard 2</b> · Amazon Fulfillment Center SAZ1",
+    "<b>Amazon I Play Rocky Tastemaker</b> · The Ross House "
   ],
   "linkedin": [
     {
