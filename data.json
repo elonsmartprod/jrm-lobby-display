@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-11T03:32:59.902Z",
-  "commit": "34d9358",
+  "generatedAt": "2026-12-11T20:57:04.020Z",
+  "commit": "cfcdd53",
   "callouts": [
     {
       "byline": "“If you’re the smartest person in the room, you are in the wrong room”",
@@ -201,10 +201,10 @@
   "metrics": {
     "eventsYTD": 2544,
     "events30": 240,
-    "guards30": 1972,
+    "guards30": 1967,
     "citiesYTD": 126,
-    "upcoming30": 66,
-    "perDay": 7.395348837209302
+    "upcoming30": 70,
+    "perDay": 7.373913043478261
   },
   "heatPoints": [
     {
@@ -219,16 +219,16 @@
       "name": "JRM-Nevada",
       "lon": -115.14,
       "lat": 36.17,
-      "ev": 124,
-      "w": 0.09097578870139399,
+      "ev": 125,
+      "w": 0.09170946441672781,
       "hq": false
     },
     {
       "name": "Tennessee",
       "lon": -86.78,
       "lat": 36.16,
-      "ev": 121,
-      "w": 0.08877476155539252,
+      "ev": 120,
+      "w": 0.0880410858400587,
       "hq": false
     },
     {
@@ -273,9 +273,9 @@
     },
     {
       "name": "CA",
-      "lon": -119.18025529611216,
+      "lon": -119.1802552961122,
       "lat": 35.183900057205264,
-      "count": 221
+      "count": 220
     },
     {
       "name": "New York, NY",
@@ -305,7 +305,7 @@
       "name": "Las Vegas, NV",
       "lon": -115.16222541517563,
       "lat": 36.114472131987874,
-      "count": 103
+      "count": 104
     },
     {
       "name": "Beverly Hills, CA",
@@ -341,7 +341,7 @@
       "name": "NV",
       "lon": -115.17524410855185,
       "lat": 36.13855482514557,
-      "count": 24
+      "count": 23
     },
     {
       "name": "Nashville, TN",
@@ -854,6 +854,13 @@
       "venue": "Amazon Fulfillment Center SAZ1",
       "client": "Protos Security",
       "job": "Protos AZ Amazon guard 4",
+      "city": ""
+    },
+    {
+      "rem": "Jessica Hernandez",
+      "venue": "Trump Hotel ",
+      "client": "Rex Group",
+      "job": "UFC 335 Hotel",
       "city": ""
     },
     {
@@ -1478,7 +1485,7 @@
       "name": "Chris Estrada",
       "office": "Los Angeles",
       "color": "#E8B44A",
-      "events30": 59,
+      "events30": 58,
       "career": 2593,
       "recent": [
         {
@@ -1542,7 +1549,7 @@
       "office": "Los Angeles",
       "color": "#E8B44A",
       "events30": 18,
-      "career": 345,
+      "career": 347,
       "recent": [
         {
           "name": "TVA All Academy Mixer Jingle Mingle",
@@ -1779,10 +1786,10 @@
     "<b>A Current Affair</b> · 860 S Los Angeles St, 11th Floor, Los Angeles CA 90014",
     "<b>Amazon Bulero Press Junket</b> · The London West Hollywood at Beverly Hills",
     "<b>Jack&#39;s</b> · Jack&#39;s Restaurant",
-    "<b>Amazon DGA</b> · DGA Theater Complex",
     "<b>KCA&#39;s Sloomoo Parties</b> · Sloomoo Institute - Los Angeles",
     "<b>Protos AZ Amazon guard 2</b> · Amazon Fulfillment Center SAZ1",
-    "<b>Amazon I Play Rocky Tastemaker</b> · The Ross House "
+    "<b>Amazon I Play Rocky Tastemaker</b> · The Ross House ",
+    "<b>LA Events 11.30-12.6</b> · LA Live"
   ],
   "linkedin": [
     {
