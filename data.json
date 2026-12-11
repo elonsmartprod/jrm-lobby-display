@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-10T09:42:55.317Z",
-  "commit": "b965355",
+  "generatedAt": "2026-12-11T03:32:59.902Z",
+  "commit": "34d9358",
   "callouts": [
     {
       "byline": "“If you’re the smartest person in the room, you are in the wrong room”",
@@ -199,12 +199,12 @@
     }
   ],
   "metrics": {
-    "eventsYTD": 2538,
-    "events30": 239,
-    "guards30": 1893,
+    "eventsYTD": 2544,
+    "events30": 240,
+    "guards30": 1972,
     "citiesYTD": 126,
-    "upcoming30": 71,
-    "perDay": 7.399416909620991
+    "upcoming30": 66,
+    "perDay": 7.395348837209302
   },
   "heatPoints": [
     {
@@ -235,16 +235,16 @@
       "name": "New York",
       "lon": -74,
       "lat": 40.71,
-      "ev": 294,
-      "w": 0.2157006603081438,
+      "ev": 297,
+      "w": 0.21790168745414526,
       "hq": false
     },
     {
       "name": "Texas",
       "lon": -96.8,
       "lat": 32.78,
-      "ev": 152,
-      "w": 0.11151870873074102,
+      "ev": 153,
+      "w": 0.11225238444607484,
       "hq": false
     },
     {
@@ -269,25 +269,25 @@
       "name": "Los Angeles, CA",
       "lon": -118.11069842078884,
       "lat": 34.104931588361204,
-      "count": 663
+      "count": 662
     },
     {
       "name": "CA",
-      "lon": -119.15808819522375,
-      "lat": 35.16589192989138,
-      "count": 220
+      "lon": -119.18025529611216,
+      "lat": 35.183900057205264,
+      "count": 221
     },
     {
       "name": "New York, NY",
       "lon": -73.98876579512175,
       "lat": 40.745483127001584,
-      "count": 176
+      "count": 177
     },
     {
       "name": "San Francisco, CA",
       "lon": -122.42224125590009,
       "lat": 37.785273194149944,
-      "count": 120
+      "count": 121
     },
     {
       "name": "North Hollywood, CA",
@@ -320,15 +320,15 @@
       "count": 62
     },
     {
+      "name": "NY",
+      "lon": -74.02596921653881,
+      "lat": 40.764418948083346,
+      "count": 44
+    },
+    {
       "name": "Culver City, CA",
       "lon": -118.39045209121825,
       "lat": 34.0242194781745,
-      "count": 42
-    },
-    {
-      "name": "NY",
-      "lon": -74.02769694846369,
-      "lat": 40.766998958998535,
       "count": 42
     },
     {
@@ -359,7 +359,7 @@
       "name": "Santa Monica, CA",
       "lon": -118.4854448929786,
       "lat": 34.01745831092539,
-      "count": 18
+      "count": 19
     },
     {
       "name": "Salt Lake City, UT",
@@ -801,6 +801,20 @@
   ],
   "todayPosts": [
     {
+      "rem": "Seanie Wolf",
+      "venue": "The Aster",
+      "client": "Gina Wade Creative",
+      "job": "Gina Wade - WERWULF Junket ",
+      "city": "Hollywood"
+    },
+    {
+      "rem": "Mathias Gibson",
+      "venue": "The Mint San Francisco",
+      "client": "Escape The Routine",
+      "job": "ETR Holiday Party",
+      "city": "San Francisco"
+    },
+    {
       "rem": "Tony D’Gracia",
       "venue": "MetLife Stadium",
       "client": "Persistent Systems, LLC",
@@ -841,13 +855,6 @@
       "client": "Protos Security",
       "job": "Protos AZ Amazon guard 4",
       "city": ""
-    },
-    {
-      "rem": "Mathias Gibson",
-      "venue": "Palace of Fine Arts San Francisco",
-      "client": "ACRONYM LLC",
-      "job": "12.9 Acronym",
-      "city": "San Francisco"
     },
     {
       "rem": "Mathias Gibson",
@@ -1471,19 +1478,19 @@
       "name": "Chris Estrada",
       "office": "Los Angeles",
       "color": "#E8B44A",
-      "events30": 60,
+      "events30": 59,
       "career": 2593,
       "recent": [
         {
+          "name": "Brent Faiyaz",
+          "meta": "DEC 11"
+        },
+        {
+          "name": "Amazon I Play Rocky American Cinematheque",
+          "meta": "DEC 11"
+        },
+        {
           "name": "Chatgpt for small business ",
-          "meta": "DEC 10"
-        },
-        {
-          "name": "Los Angeles Lakers vs Utah Jazz",
-          "meta": "DEC 10"
-        },
-        {
-          "name": "Amazon Project Hail Mary Malibu Film ",
           "meta": "DEC 10"
         }
       ]
@@ -1493,19 +1500,19 @@
       "office": "New York",
       "color": "#E8B44A",
       "events30": 45,
-      "career": 506,
+      "career": 507,
       "recent": [
         {
-          "name": "12.10 48 Wall St Event 2",
-          "meta": "DEC 10"
+          "name": "12.11 48 Wall St",
+          "meta": "DEC 11"
         },
         {
-          "name": "12.10 48 Wall St Event 1",
-          "meta": "DEC 10"
+          "name": "HO26 Gyakusou in NYC Activation",
+          "meta": "DEC 11"
         },
         {
-          "name": "12.10 Care of Chan NYC",
-          "meta": "DEC 10"
+          "name": "12/11 Duggal Holiday Party NYC",
+          "meta": "DEC 11"
         }
       ]
     },
@@ -1513,20 +1520,20 @@
       "name": "Mathias Gibson",
       "office": "Northern California",
       "color": "#E8B44A",
-      "events30": 27,
+      "events30": 29,
       "career": 379,
       "recent": [
         {
+          "name": "OAI Holiday Party ",
+          "meta": "DEC 11"
+        },
+        {
+          "name": "Verkada Holiday Party ",
+          "meta": "DEC 11"
+        },
+        {
           "name": "ETR Holiday Party",
           "meta": "DEC 10"
-        },
-        {
-          "name": "Jack's",
-          "meta": "DEC 10"
-        },
-        {
-          "name": "Cosign Awards",
-          "meta": "DEC 09"
         }
       ]
     },
@@ -1535,7 +1542,7 @@
       "office": "Los Angeles",
       "color": "#E8B44A",
       "events30": 18,
-      "career": 343,
+      "career": 345,
       "recent": [
         {
           "name": "TVA All Academy Mixer Jingle Mingle",
@@ -1756,6 +1763,7 @@
     }
   ],
   "ticker": [
+    "<b>12.11 48 Wall St</b> · 48 Wall Street",
     "<b>Black Chamber Event 3</b> · Salt Lake City ",
     "<b>Armed Protos Rainbow</b> · Best Buy Rainbow",
     "<b>Amazon The Greatest and Spider Noir CAA Happy Hour</b> · Fairmont Hotel Century City",
@@ -1768,7 +1776,6 @@
     "<b>Private Event BH </b> · Beverly Hills Hotel",
     "<b>UFC 334 CWI </b> · Madison Square Garden",
     "<b>Amazon Project Hail Mary LACMA</b> · Culver Theater",
-    "<b>Gordo y Flaca </b> · Bellagio Hotel ",
     "<b>A Current Affair</b> · 860 S Los Angeles St, 11th Floor, Los Angeles CA 90014",
     "<b>Amazon Bulero Press Junket</b> · The London West Hollywood at Beverly Hills",
     "<b>Jack&#39;s</b> · Jack&#39;s Restaurant",
