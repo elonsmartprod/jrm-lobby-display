@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-12T11:10:44.195Z",
-  "commit": "7c4ca7f",
+  "generatedAt": "2026-12-13T02:58:04.372Z",
+  "commit": "c0a771e",
   "callouts": [
     {
       "byline": "“If you’re the smartest person in the room, you are in the wrong room”",
@@ -199,19 +199,19 @@
     }
   ],
   "metrics": {
-    "eventsYTD": 2556,
-    "events30": 237,
-    "guards30": 1926,
+    "eventsYTD": 2559,
+    "events30": 227,
+    "guards30": 1915,
     "citiesYTD": 126,
-    "upcoming30": 60,
-    "perDay": 7.408695652173913
+    "upcoming30": 58,
+    "perDay": 7.395953757225434
   },
   "heatPoints": [
     {
       "name": "Los Angeles",
       "lon": -118.24,
       "lat": 34.05,
-      "ev": 1372,
+      "ev": 1374,
       "w": 1,
       "hq": true
     },
@@ -220,7 +220,7 @@
       "lon": -115.14,
       "lat": 36.17,
       "ev": 127,
-      "w": 0.09256559766763849,
+      "w": 0.09243085880640466,
       "hq": false
     },
     {
@@ -228,7 +228,7 @@
       "lon": -86.78,
       "lat": 36.16,
       "ev": 120,
-      "w": 0.08746355685131195,
+      "w": 0.08733624454148471,
       "hq": false
     },
     {
@@ -236,7 +236,7 @@
       "lon": -74,
       "lat": 40.71,
       "ev": 297,
-      "w": 0.2164723032069971,
+      "w": 0.21615720524017468,
       "hq": false
     },
     {
@@ -244,7 +244,7 @@
       "lon": -96.8,
       "lat": 32.78,
       "ev": 153,
-      "w": 0.11151603498542274,
+      "w": 0.11135371179039301,
       "hq": false
     },
     {
@@ -252,15 +252,15 @@
       "lon": -111.89,
       "lat": 40.76,
       "ev": 50,
-      "w": 0.03644314868804665,
+      "w": 0.036390101892285295,
       "hq": false
     },
     {
       "name": "National Ops",
       "lon": -98.5,
       "lat": 39,
-      "ev": 162,
-      "w": 0.11807580174927114,
+      "ev": 163,
+      "w": 0.11863173216885008,
       "hq": true
     }
   ],
@@ -275,7 +275,7 @@
       "name": "CA",
       "lon": -119.17456669589139,
       "lat": 35.176502659303104,
-      "count": 221
+      "count": 222
     },
     {
       "name": "New York, NY",
@@ -293,7 +293,7 @@
       "name": "North Hollywood, CA",
       "lon": -118.36944295148434,
       "lat": 34.159013862523665,
-      "count": 117
+      "count": 118
     },
     {
       "name": "West Hollywood, CA",
@@ -801,18 +801,18 @@
   ],
   "todayPosts": [
     {
-      "rem": "Tony D’Gracia",
-      "venue": "MetLife Stadium",
-      "client": "Persistent Systems, LLC",
-      "job": "Persistent Systems Metlife Coverage",
-      "city": ""
+      "rem": "Mivonta Fulwood",
+      "venue": "Warner Bros Studios",
+      "client": "Warner Bros Discovery",
+      "job": "Warner Brothers GGH",
+      "city": "Burbank"
     },
     {
-      "rem": "Chris Estrada",
-      "venue": "TBD",
-      "client": "Eyesight Fashion & Luxury",
-      "job": "Wheatpasting Brand Activation",
-      "city": ""
+      "rem": "Miguel Ruezga",
+      "venue": "El Segundo",
+      "client": "City of El Segundo",
+      "job": "Candy Cane Lane 2026",
+      "city": "El Segundo"
     },
     {
       "rem": "Kyle Crowther",
@@ -840,13 +840,6 @@
       "venue": "Amazon Fulfillment Center SAZ1",
       "client": "Protos Security",
       "job": "Protos AZ Amazon guard 4",
-      "city": ""
-    },
-    {
-      "rem": "Jessica Hernandez",
-      "venue": "Trump Hotel ",
-      "client": "Rex Group",
-      "job": "UFC 335 Hotel",
       "city": ""
     },
     {
@@ -1471,19 +1464,19 @@
       "name": "Chris Estrada",
       "office": "Los Angeles",
       "color": "#E8B44A",
-      "events30": 56,
+      "events30": 53,
       "career": 2593,
       "recent": [
+        {
+          "name": "Amazon Blade Runner WME Screening",
+          "meta": "DEC 13"
+        },
         {
           "name": "Art of Elysium Heaven ",
           "meta": "DEC 12"
         },
         {
           "name": "Los Angeles Kings vs Vancouver Canucks",
-          "meta": "DEC 12"
-        },
-        {
-          "name": "Los Angeles Kings vs Vancouver Canucks LA Live",
           "meta": "DEC 12"
         }
       ]
@@ -1492,7 +1485,7 @@
       "name": "Tony D’Gracia",
       "office": "New York",
       "color": "#E8B44A",
-      "events30": 41,
+      "events30": 39,
       "career": 507,
       "recent": [
         {
@@ -1534,19 +1527,19 @@
       "name": "Alejandra Ruezga",
       "office": "Los Angeles",
       "color": "#E8B44A",
-      "events30": 21,
+      "events30": 22,
       "career": 347,
       "recent": [
+        {
+          "name": "TVA Behemoth Screening",
+          "meta": "DEC 13"
+        },
         {
           "name": "TVA I Play Rocky Screening",
           "meta": "DEC 12"
         },
         {
           "name": "December Pickwick Vintage",
-          "meta": "DEC 12"
-        },
-        {
-          "name": "Beverly Hilton Wedding ",
           "meta": "DEC 12"
         }
       ]
@@ -1555,7 +1548,7 @@
       "name": "Miguel Ruezga",
       "office": "Los Angeles",
       "color": "#E8B44A",
-      "events30": 16,
+      "events30": 15,
       "career": 101,
       "recent": [
         {
@@ -1758,7 +1751,6 @@
   "ticker": [
     "<b>12.11 48 Wall St</b> · 48 Wall Street",
     "<b>AEG Sam Barber</b> · Theater at Virgin Hotel-JRM NV",
-    "<b>Black Chamber Event 3</b> · Salt Lake City ",
     "<b>Armed Protos Rainbow</b> · Best Buy Rainbow",
     "<b>Amazon The Greatest and Spider Noir CAA Happy Hour</b> · Fairmont Hotel Century City",
     "<b>12.2 48 Wall St</b> · 48 Wall Street",
@@ -1768,14 +1760,15 @@
     "<b>12.10 48 Wall St Event 2</b> · 48 Wall Street",
     "<b>11.20 I Play Rocky Philly</b> · AMC Fashion District Philadelphia",
     "<b>Private Event BH </b> · Beverly Hills Hotel",
-    "<b>UFC 334 CWI </b> · Madison Square Garden",
     "<b>Amazon Project Hail Mary LACMA</b> · Culver Theater",
     "<b>UFC 335</b> · T mobile Arena",
     "<b>A Current Affair</b> · 860 S Los Angeles St, 11th Floor, Los Angeles CA 90014",
-    "<b>Amazon Bulero Press Junket</b> · The London West Hollywood at Beverly Hills",
     "<b>Jack&#39;s</b> · Jack&#39;s Restaurant",
-    "<b>KCA&#39;s Sloomoo Parties</b> · Sloomoo Institute - Los Angeles",
-    "<b>Protos AZ Amazon guard 2</b> · Amazon Fulfillment Center SAZ1"
+    "<b>Protos AZ Amazon guard 2</b> · Amazon Fulfillment Center SAZ1",
+    "<b>Amazon I Play Rocky Tastemaker</b> · The Ross House ",
+    "<b>LA Events 11.30-12.6</b> · LA Live",
+    "<b>Los Angeles Kings vs Vancouver Canucks</b> · Crypto.com Arena",
+    "<b>NG Everest  SF</b> · Alamo Draft House"
   ],
   "linkedin": [
     {
