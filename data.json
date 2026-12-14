@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-13T17:50:30.471Z",
-  "commit": "4b65437",
+  "generatedAt": "2026-12-14T07:58:19.752Z",
+  "commit": "4153bf5",
   "callouts": [
     {
       "byline": "“If you’re the smartest person in the room, you are in the wrong room”",
@@ -199,19 +199,19 @@
     }
   ],
   "metrics": {
-    "eventsYTD": 2559,
-    "events30": 227,
-    "guards30": 1915,
+    "eventsYTD": 2567,
+    "events30": 219,
+    "guards30": 1892,
     "citiesYTD": 126,
-    "upcoming30": 58,
-    "perDay": 7.3746397694524495
+    "upcoming30": 53,
+    "perDay": 7.3976945244956775
   },
   "heatPoints": [
     {
       "name": "Los Angeles",
       "lon": -118.24,
       "lat": 34.05,
-      "ev": 1374,
+      "ev": 1377,
       "w": 1,
       "hq": true
     },
@@ -220,15 +220,15 @@
       "lon": -115.14,
       "lat": 36.17,
       "ev": 127,
-      "w": 0.09243085880640466,
+      "w": 0.09222948438634714,
       "hq": false
     },
     {
       "name": "Tennessee",
       "lon": -86.78,
       "lat": 36.16,
-      "ev": 120,
-      "w": 0.08733624454148471,
+      "ev": 121,
+      "w": 0.0878721859114016,
       "hq": false
     },
     {
@@ -236,15 +236,15 @@
       "lon": -74,
       "lat": 40.71,
       "ev": 297,
-      "w": 0.21615720524017468,
+      "w": 0.21568627450980393,
       "hq": false
     },
     {
       "name": "Texas",
       "lon": -96.8,
       "lat": 32.78,
-      "ev": 153,
-      "w": 0.11135371179039301,
+      "ev": 154,
+      "w": 0.11183732752360204,
       "hq": false
     },
     {
@@ -252,15 +252,15 @@
       "lon": -111.89,
       "lat": 40.76,
       "ev": 50,
-      "w": 0.036390101892285295,
+      "w": 0.03631082062454612,
       "hq": false
     },
     {
       "name": "National Ops",
       "lon": -98.5,
       "lat": 39,
-      "ev": 163,
-      "w": 0.11863173216885008,
+      "ev": 164,
+      "w": 0.11909949164851126,
       "hq": true
     }
   ],
@@ -269,7 +269,7 @@
       "name": "Los Angeles, CA",
       "lon": -118.11069842078884,
       "lat": 34.104931588361204,
-      "count": 665
+      "count": 668
     },
     {
       "name": "CA",
@@ -287,7 +287,7 @@
       "name": "San Francisco, CA",
       "lon": -122.42224125590009,
       "lat": 37.785273194149944,
-      "count": 121
+      "count": 122
     },
     {
       "name": "North Hollywood, CA",
@@ -800,6 +800,13 @@
     }
   ],
   "todayPosts": [
+    {
+      "rem": "Kyle Crowther",
+      "venue": "Trump National Doral Miami",
+      "client": "Ardian Group",
+      "job": "G20 Summit 12.13",
+      "city": ""
+    },
     {
       "rem": "Mivonta Fulwood",
       "venue": "Warner Bros Studios",
@@ -1464,20 +1471,20 @@
       "name": "Chris Estrada",
       "office": "Los Angeles",
       "color": "#E8B44A",
-      "events30": 53,
+      "events30": 49,
       "career": 2593,
       "recent": [
         {
-          "name": "Amazon Blade Runner WME Screening",
-          "meta": "DEC 13"
+          "name": "Amazon Carrie SAG Screening",
+          "meta": "DEC 14"
         },
         {
-          "name": "Art of Elysium Heaven ",
-          "meta": "DEC 12"
+          "name": "Los Angeles Lakers vs New Orleans Pelicans",
+          "meta": "DEC 14"
         },
         {
-          "name": "Los Angeles Kings vs Vancouver Canucks",
-          "meta": "DEC 12"
+          "name": "Los Angeles Lakers vs New Orleans Pelicans LA Live",
+          "meta": "DEC 14"
         }
       ]
     },
@@ -1485,7 +1492,7 @@
       "name": "Tony D’Gracia",
       "office": "New York",
       "color": "#E8B44A",
-      "events30": 39,
+      "events30": 36,
       "career": 507,
       "recent": [
         {
@@ -1506,20 +1513,20 @@
       "name": "Mathias Gibson",
       "office": "Northern California",
       "color": "#E8B44A",
-      "events30": 27,
+      "events30": 29,
       "career": 379,
       "recent": [
         {
+          "name": "Paramount Screening Oakland",
+          "meta": "DEC 14"
+        },
+        {
+          "name": "Jack's",
+          "meta": "DEC 14"
+        },
+        {
           "name": "OAI Holiday Party ",
           "meta": "DEC 11"
-        },
-        {
-          "name": "Verkada Holiday Party ",
-          "meta": "DEC 11"
-        },
-        {
-          "name": "ETR Holiday Party",
-          "meta": "DEC 10"
         }
       ]
     },
@@ -1527,7 +1534,7 @@
       "name": "Alejandra Ruezga",
       "office": "Los Angeles",
       "color": "#E8B44A",
-      "events30": 22,
+      "events30": 21,
       "career": 347,
       "recent": [
         {
@@ -1751,6 +1758,7 @@
   "ticker": [
     "<b>12.11 48 Wall St</b> · 48 Wall Street",
     "<b>AEG Sam Barber</b> · Theater at Virgin Hotel-JRM NV",
+    "<b>Amazon Carrie SAG Screening</b> · Meryl Streep Center for Performing Arts",
     "<b>Armed Protos Rainbow</b> · Best Buy Rainbow",
     "<b>Amazon The Greatest and Spider Noir CAA Happy Hour</b> · Fairmont Hotel Century City",
     "<b>12.2 48 Wall St</b> · 48 Wall Street",
@@ -1767,8 +1775,7 @@
     "<b>Protos AZ Amazon guard 2</b> · Amazon Fulfillment Center SAZ1",
     "<b>Amazon I Play Rocky Tastemaker</b> · The Ross House ",
     "<b>LA Events 11.30-12.6</b> · LA Live",
-    "<b>Los Angeles Kings vs Vancouver Canucks</b> · Crypto.com Arena",
-    "<b>NG Everest  SF</b> · Alamo Draft House"
+    "<b>Los Angeles Kings vs Vancouver Canucks</b> · Crypto.com Arena"
   ],
   "linkedin": [
     {
