@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-16T01:16:29.282Z",
-  "commit": "b225543",
+  "generatedAt": "2026-12-16T12:32:50.900Z",
+  "commit": "26ca5aa",
   "callouts": [
     {
       "byline": "“If you’re the smartest person in the room, you are in the wrong room”",
@@ -203,8 +203,8 @@
     "events30": 220,
     "guards30": 1868,
     "citiesYTD": 126,
-    "upcoming30": 52,
-    "perDay": 7.3982808022922635
+    "upcoming30": 53,
+    "perDay": 7.377142857142857
   },
   "heatPoints": [
     {
@@ -878,6 +878,13 @@
       "city": "Los Angeles"
     },
     {
+      "rem": "Patrick J McKillop",
+      "venue": "Salt Lake City ",
+      "client": "Protos Security",
+      "job": "Protos Petco ",
+      "city": "Salt Lake City"
+    },
+    {
       "rem": "Andy Sanders",
       "venue": "*New*",
       "client": "McK Group LLC",
@@ -1500,7 +1507,7 @@
       "office": "New York",
       "color": "#E8B44A",
       "events30": 40,
-      "career": 507,
+      "career": 508,
       "recent": [
         {
           "name": "12.16 25 Broad St NY",
