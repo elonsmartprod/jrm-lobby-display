@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-15T05:13:37.208Z",
-  "commit": "68898c9",
+  "generatedAt": "2026-12-16T01:16:29.282Z",
+  "commit": "b225543",
   "callouts": [
     {
       "byline": "“If you’re the smartest person in the room, you are in the wrong room”",
@@ -199,19 +199,19 @@
     }
   ],
   "metrics": {
-    "eventsYTD": 2577,
-    "events30": 224,
-    "guards30": 1920,
+    "eventsYTD": 2582,
+    "events30": 220,
+    "guards30": 1868,
     "citiesYTD": 126,
-    "upcoming30": 55,
-    "perDay": 7.405172413793103
+    "upcoming30": 52,
+    "perDay": 7.3982808022922635
   },
   "heatPoints": [
     {
       "name": "Los Angeles",
       "lon": -118.24,
       "lat": 34.05,
-      "ev": 1383,
+      "ev": 1384,
       "w": 1,
       "hq": true
     },
@@ -220,7 +220,7 @@
       "lon": -115.14,
       "lat": 36.17,
       "ev": 129,
-      "w": 0.09327548806941431,
+      "w": 0.09320809248554913,
       "hq": false
     },
     {
@@ -228,15 +228,15 @@
       "lon": -86.78,
       "lat": 36.16,
       "ev": 121,
-      "w": 0.08749096167751265,
+      "w": 0.08742774566473989,
       "hq": false
     },
     {
       "name": "New York",
       "lon": -74,
       "lat": 40.71,
-      "ev": 298,
-      "w": 0.21547360809833696,
+      "ev": 302,
+      "w": 0.21820809248554912,
       "hq": false
     },
     {
@@ -244,7 +244,7 @@
       "lon": -96.8,
       "lat": 32.78,
       "ev": 154,
-      "w": 0.11135213304410702,
+      "w": 0.11127167630057803,
       "hq": false
     },
     {
@@ -252,7 +252,7 @@
       "lon": -111.89,
       "lat": 40.76,
       "ev": 50,
-      "w": 0.036153289949385395,
+      "w": 0.036127167630057806,
       "hq": false
     },
     {
@@ -260,7 +260,7 @@
       "lon": -98.5,
       "lat": 39,
       "ev": 164,
-      "w": 0.11858279103398409,
+      "w": 0.11849710982658959,
       "hq": true
     }
   ],
@@ -273,15 +273,15 @@
     },
     {
       "name": "CA",
-      "lon": -119.17456669589139,
-      "lat": 35.176502659303104,
-      "count": 223
+      "lon": -119.19563366739513,
+      "lat": 35.19445539759512,
+      "count": 224
     },
     {
       "name": "New York, NY",
       "lon": -73.98876579512175,
       "lat": 40.745483127001584,
-      "count": 178
+      "count": 181
     },
     {
       "name": "San Francisco, CA",
@@ -321,9 +321,9 @@
     },
     {
       "name": "NY",
-      "lon": -74.02596921653881,
-      "lat": 40.764418948083346,
-      "count": 44
+      "lon": -74.02563376877075,
+      "lat": 40.76309308801806,
+      "count": 45
     },
     {
       "name": "Culver City, CA",
@@ -339,9 +339,9 @@
     },
     {
       "name": "NV",
-      "lon": -115.17524410855185,
-      "lat": 36.13855482514557,
-      "count": 23
+      "lon": -115.17490851710403,
+      "lat": 36.138063686476315,
+      "count": 24
     },
     {
       "name": "Nashville, TN",
@@ -374,16 +374,16 @@
       "count": 15
     },
     {
+      "name": "Century City, CA",
+      "lon": -118.41705353333333,
+      "lat": 34.0562655,
+      "count": 14
+    },
+    {
       "name": "UT",
       "lon": -111.8780083356106,
       "lat": 40.67293991997084,
       "count": 14
-    },
-    {
-      "name": "Century City, CA",
-      "lon": -118.41705353333333,
-      "lat": 34.0562655,
-      "count": 13
     },
     {
       "name": "Brooklyn, NY",
@@ -404,6 +404,12 @@
       "count": 11
     },
     {
+      "name": "FL",
+      "lon": -80.87341999108062,
+      "lat": 26.47966823730246,
+      "count": 11
+    },
+    {
       "name": "Houston, TX",
       "lon": -95.36001309999999,
       "lat": 29.751439433333335,
@@ -413,12 +419,6 @@
       "name": "Miami, FL",
       "lon": -80.15913806977244,
       "lat": 25.800135794700115,
-      "count": 9
-    },
-    {
-      "name": "FL",
-      "lon": -80.9944298534221,
-      "lat": 26.62341748938756,
       "count": 9
     },
     {
@@ -800,6 +800,13 @@
     }
   ],
   "todayPosts": [
+    {
+      "rem": "Mathias Gibson",
+      "venue": "Palace of Fine Arts San Francisco",
+      "client": "SE Productions",
+      "job": "Sumo & Sushi SF",
+      "city": "San Francisco"
+    },
     {
       "rem": "Kyle Crowther",
       "venue": "Trump National Doral Miami",
@@ -1471,9 +1478,13 @@
       "name": "Chris Estrada",
       "office": "Los Angeles",
       "color": "#E8B44A",
-      "events30": 55,
-      "career": 2603,
+      "events30": 52,
+      "career": 2605,
       "recent": [
+        {
+          "name": "Amazon Thomas Crown Affair",
+          "meta": "DEC 16"
+        },
         {
           "name": "Amazon Project Hail Mary WGA",
           "meta": "DEC 15"
@@ -1481,10 +1492,6 @@
         {
           "name": "Amazon PHM Rocky Fan Activation",
           "meta": "DEC 15"
-        },
-        {
-          "name": "Amazon Carrie SAG Screening",
-          "meta": "DEC 14"
         }
       ]
     },
@@ -1492,20 +1499,20 @@
       "name": "Tony D’Gracia",
       "office": "New York",
       "color": "#E8B44A",
-      "events30": 37,
+      "events30": 40,
       "career": 507,
       "recent": [
         {
-          "name": "12.15 48 Wall St",
-          "meta": "DEC 15"
+          "name": "12.16 25 Broad St NY",
+          "meta": "DEC 16"
         },
         {
-          "name": "12.11 48 Wall St",
-          "meta": "DEC 11"
+          "name": "12.16 48 Wall St Event 2",
+          "meta": "DEC 16"
         },
         {
-          "name": "HO26 Gyakusou in NYC Activation",
-          "meta": "DEC 11"
+          "name": "12.16 48 Wall St Event 1",
+          "meta": "DEC 16"
         }
       ]
     },
@@ -1513,7 +1520,7 @@
       "name": "Mathias Gibson",
       "office": "Northern California",
       "color": "#E8B44A",
-      "events30": 29,
+      "events30": 28,
       "career": 380,
       "recent": [
         {
@@ -1555,7 +1562,7 @@
       "name": "Miguel Ruezga",
       "office": "Los Angeles",
       "color": "#E8B44A",
-      "events30": 15,
+      "events30": 14,
       "career": 101,
       "recent": [
         {
@@ -1760,7 +1767,6 @@
     "<b>AEG Sam Barber</b> · Theater at Virgin Hotel-JRM NV",
     "<b>Amazon Carrie SAG Screening</b> · Meryl Streep Center for Performing Arts",
     "<b>Armed Protos Rainbow</b> · Best Buy Rainbow",
-    "<b>Amazon The Greatest and Spider Noir CAA Happy Hour</b> · Fairmont Hotel Century City",
     "<b>12.2 48 Wall St</b> · 48 Wall Street",
     "<b>Art of Elysium Heaven </b> · Chaplin Recording Studios ",
     "<b>Chatgpt for small business </b> · Give Hope Studios",
@@ -1775,7 +1781,8 @@
     "<b>Amazon Project Hail Mary FYC Screening Q&amp;A</b> · Riviera Theater",
     "<b>Protos AZ Amazon guard 2</b> · Amazon Fulfillment Center SAZ1",
     "<b>Amazon I Play Rocky Tastemaker</b> · The Ross House ",
-    "<b>LA Events 11.30-12.6</b> · LA Live"
+    "<b>LA Events 11.30-12.6</b> · LA Live",
+    "<b>Los Angeles Kings vs Vancouver Canucks</b> · Crypto.com Arena"
   ],
   "linkedin": [
     {
