@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-16T12:32:50.900Z",
-  "commit": "26ca5aa",
+  "generatedAt": "2026-12-16T21:46:26.047Z",
+  "commit": "cff5141",
   "callouts": [
     {
       "byline": "“If you’re the smartest person in the room, you are in the wrong room”",
@@ -199,19 +199,19 @@
     }
   ],
   "metrics": {
-    "eventsYTD": 2582,
-    "events30": 220,
-    "guards30": 1868,
+    "eventsYTD": 2581,
+    "events30": 219,
+    "guards30": 1864,
     "citiesYTD": 126,
-    "upcoming30": 53,
-    "perDay": 7.377142857142857
+    "upcoming30": 55,
+    "perDay": 7.3742857142857146
   },
   "heatPoints": [
     {
       "name": "Los Angeles",
       "lon": -118.24,
       "lat": 34.05,
-      "ev": 1384,
+      "ev": 1383,
       "w": 1,
       "hq": true
     },
@@ -220,7 +220,7 @@
       "lon": -115.14,
       "lat": 36.17,
       "ev": 129,
-      "w": 0.09320809248554913,
+      "w": 0.09327548806941431,
       "hq": false
     },
     {
@@ -228,7 +228,7 @@
       "lon": -86.78,
       "lat": 36.16,
       "ev": 121,
-      "w": 0.08742774566473989,
+      "w": 0.08749096167751265,
       "hq": false
     },
     {
@@ -236,7 +236,7 @@
       "lon": -74,
       "lat": 40.71,
       "ev": 302,
-      "w": 0.21820809248554912,
+      "w": 0.21836587129428778,
       "hq": false
     },
     {
@@ -244,7 +244,7 @@
       "lon": -96.8,
       "lat": 32.78,
       "ev": 154,
-      "w": 0.11127167630057803,
+      "w": 0.11135213304410702,
       "hq": false
     },
     {
@@ -252,7 +252,7 @@
       "lon": -111.89,
       "lat": 40.76,
       "ev": 50,
-      "w": 0.036127167630057806,
+      "w": 0.036153289949385395,
       "hq": false
     },
     {
@@ -260,7 +260,7 @@
       "lon": -98.5,
       "lat": 39,
       "ev": 164,
-      "w": 0.11849710982658959,
+      "w": 0.11858279103398409,
       "hq": true
     }
   ],
@@ -269,7 +269,7 @@
       "name": "Los Angeles, CA",
       "lon": -118.11069842078884,
       "lat": 34.104931588361204,
-      "count": 670
+      "count": 669
     },
     {
       "name": "CA",
@@ -899,7 +899,7 @@
       "city": "Los Angeles"
     },
     {
-      "rem": "Sean McKillop",
+      "rem": "Kyle Crowther",
       "venue": "Liberty Station-SD",
       "client": "Swiss Xmas INC",
       "job": "Swiss Holiday Market-SD",
@@ -920,7 +920,7 @@
       "city": "Los Angeles"
     },
     {
-      "rem": "Sean McKillop",
+      "rem": "Kyle Crowther",
       "venue": "Santa Monica Pier",
       "client": "Swiss Xmas INC",
       "job": "Swiss Holiday Market-Santa Monica",
@@ -1485,7 +1485,7 @@
       "name": "Chris Estrada",
       "office": "Los Angeles",
       "color": "#E8B44A",
-      "events30": 52,
+      "events30": 51,
       "career": 2605,
       "recent": [
         {
@@ -1507,7 +1507,7 @@
       "office": "New York",
       "color": "#E8B44A",
       "events30": 40,
-      "career": 508,
+      "career": 510,
       "recent": [
         {
           "name": "12.16 25 Broad St NY",
