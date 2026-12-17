@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-17T09:55:36.547Z",
-  "commit": "9cf2d8b",
+  "generatedAt": "2026-12-17T16:38:32.561Z",
+  "commit": "9d343ac",
   "callouts": [
     {
       "byline": "“If you’re the smartest person in the room, you are in the wrong room”",
@@ -203,8 +203,8 @@
     "events30": 217,
     "guards30": 1838,
     "citiesYTD": 126,
-    "upcoming30": 48,
-    "perDay": 7.397142857142857
+    "upcoming30": 49,
+    "perDay": 7.3760683760683765
   },
   "heatPoints": [
     {
@@ -1727,6 +1727,15 @@
     },
     {
       "client": "Dick Clark Productions",
+      "title": "84th Golden Globes 2027",
+      "venue": "Beverly Hilton Hotel · Beverly Hills",
+      "badges": [
+        "Awards Show"
+      ],
+      "upcoming": true
+    },
+    {
+      "client": "Dick Clark Productions",
       "title": "Golden Globes 2026",
       "venue": "Beverly Hilton Hotel · Beverly Hills",
       "badges": [
@@ -1749,15 +1758,6 @@
       "venue": "Los Angeles Convention Center · Los Angeles",
       "badges": [
         "Convention"
-      ],
-      "upcoming": false
-    },
-    {
-      "client": "Delta Center",
-      "title": "Delta Center Renovations",
-      "venue": "Delta Center · Salt Lake City",
-      "badges": [
-        "Other"
       ],
       "upcoming": false
     }
