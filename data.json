@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-17T16:38:32.561Z",
-  "commit": "9d343ac",
+  "generatedAt": "2026-12-17T21:16:06.267Z",
+  "commit": "d1f9471",
   "callouts": [
     {
       "byline": "“If you’re the smartest person in the room, you are in the wrong room”",
@@ -199,12 +199,12 @@
     }
   ],
   "metrics": {
-    "eventsYTD": 2589,
-    "events30": 217,
-    "guards30": 1838,
+    "eventsYTD": 2588,
+    "events30": 216,
+    "guards30": 1837,
     "citiesYTD": 126,
-    "upcoming30": 49,
-    "perDay": 7.3760683760683765
+    "upcoming30": 50,
+    "perDay": 7.373219373219373
   },
   "heatPoints": [
     {
@@ -235,8 +235,8 @@
       "name": "New York",
       "lon": -74,
       "lat": 40.71,
-      "ev": 304,
-      "w": 0.21886249100071994,
+      "ev": 303,
+      "w": 0.21814254859611232,
       "hq": false
     },
     {
@@ -281,7 +281,7 @@
       "name": "New York, NY",
       "lon": -73.98876579512175,
       "lat": 40.745483127001584,
-      "count": 182
+      "count": 181
     },
     {
       "name": "San Francisco, CA",
@@ -1499,7 +1499,7 @@
       "name": "Tony D’Gracia",
       "office": "New York",
       "color": "#E8B44A",
-      "events30": 42,
+      "events30": 41,
       "career": 510,
       "recent": [
         {
