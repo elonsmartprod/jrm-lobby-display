@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-16T21:46:26.047Z",
-  "commit": "cff5141",
+  "generatedAt": "2026-12-17T02:28:51.964Z",
+  "commit": "d27eeba",
   "callouts": [
     {
       "byline": "“If you’re the smartest person in the room, you are in the wrong room”",
@@ -199,19 +199,19 @@
     }
   ],
   "metrics": {
-    "eventsYTD": 2581,
+    "eventsYTD": 2591,
     "events30": 219,
-    "guards30": 1864,
+    "guards30": 1848,
     "citiesYTD": 126,
-    "upcoming30": 55,
-    "perDay": 7.3742857142857146
+    "upcoming30": 48,
+    "perDay": 7.402857142857143
   },
   "heatPoints": [
     {
       "name": "Los Angeles",
       "lon": -118.24,
       "lat": 34.05,
-      "ev": 1383,
+      "ev": 1391,
       "w": 1,
       "hq": true
     },
@@ -220,7 +220,7 @@
       "lon": -115.14,
       "lat": 36.17,
       "ev": 129,
-      "w": 0.09327548806941431,
+      "w": 0.0927390366642703,
       "hq": false
     },
     {
@@ -228,15 +228,15 @@
       "lon": -86.78,
       "lat": 36.16,
       "ev": 121,
-      "w": 0.08749096167751265,
+      "w": 0.08698777857656362,
       "hq": false
     },
     {
       "name": "New York",
       "lon": -74,
       "lat": 40.71,
-      "ev": 302,
-      "w": 0.21836587129428778,
+      "ev": 304,
+      "w": 0.21854780733285406,
       "hq": false
     },
     {
@@ -244,7 +244,7 @@
       "lon": -96.8,
       "lat": 32.78,
       "ev": 154,
-      "w": 0.11135213304410702,
+      "w": 0.11071171818835371,
       "hq": false
     },
     {
@@ -252,7 +252,7 @@
       "lon": -111.89,
       "lat": 40.76,
       "ev": 50,
-      "w": 0.036153289949385395,
+      "w": 0.035945363048166784,
       "hq": false
     },
     {
@@ -260,7 +260,7 @@
       "lon": -98.5,
       "lat": 39,
       "ev": 164,
-      "w": 0.11858279103398409,
+      "w": 0.11790079079798706,
       "hq": true
     }
   ],
@@ -269,7 +269,7 @@
       "name": "Los Angeles, CA",
       "lon": -118.11069842078884,
       "lat": 34.104931588361204,
-      "count": 669
+      "count": 672
     },
     {
       "name": "CA",
@@ -281,7 +281,7 @@
       "name": "New York, NY",
       "lon": -73.98876579512175,
       "lat": 40.745483127001584,
-      "count": 181
+      "count": 182
     },
     {
       "name": "San Francisco, CA",
@@ -311,7 +311,7 @@
       "name": "Beverly Hills, CA",
       "lon": -118.39942955430068,
       "lat": 34.0690255723574,
-      "count": 67
+      "count": 68
     },
     {
       "name": "Hollywood, CA",
@@ -323,13 +323,13 @@
       "name": "NY",
       "lon": -74.02563376877075,
       "lat": 40.76309308801806,
-      "count": 45
+      "count": 46
     },
     {
       "name": "Culver City, CA",
       "lon": -118.39045209121825,
       "lat": 34.0242194781745,
-      "count": 42
+      "count": 43
     },
     {
       "name": "Hollywood Hills, CA",
@@ -359,7 +359,7 @@
       "name": "Santa Monica, CA",
       "lon": -118.4854448929786,
       "lat": 34.01745831092539,
-      "count": 19
+      "count": 21
     },
     {
       "name": "Salt Lake City, UT",
@@ -806,13 +806,6 @@
       "client": "SE Productions",
       "job": "Sumo & Sushi SF",
       "city": "San Francisco"
-    },
-    {
-      "rem": "Kyle Crowther",
-      "venue": "Trump National Doral Miami",
-      "client": "Ardian Group",
-      "job": "G20 Summit 12.13",
-      "city": ""
     },
     {
       "rem": "Mivonta Fulwood",
@@ -1485,20 +1478,20 @@
       "name": "Chris Estrada",
       "office": "Los Angeles",
       "color": "#E8B44A",
-      "events30": 51,
-      "career": 2605,
+      "events30": 55,
+      "career": 2606,
       "recent": [
         {
-          "name": "Amazon Thomas Crown Affair",
-          "meta": "DEC 16"
+          "name": "Amazon Project Hail Mary SAG Nom Com ",
+          "meta": "DEC 17"
         },
         {
-          "name": "Amazon Project Hail Mary WGA",
-          "meta": "DEC 15"
+          "name": "Disney on Ice",
+          "meta": "DEC 17"
         },
         {
-          "name": "Amazon PHM Rocky Fan Activation",
-          "meta": "DEC 15"
+          "name": "GG Golden Eve",
+          "meta": "DEC 17"
         }
       ]
     },
@@ -1506,19 +1499,19 @@
       "name": "Tony D’Gracia",
       "office": "New York",
       "color": "#E8B44A",
-      "events30": 40,
+      "events30": 42,
       "career": 510,
       "recent": [
         {
+          "name": "12.17 48 Wall St",
+          "meta": "DEC 17"
+        },
+        {
+          "name": "12.17 25 Broad St NY",
+          "meta": "DEC 17"
+        },
+        {
           "name": "12.16 25 Broad St NY",
-          "meta": "DEC 16"
-        },
-        {
-          "name": "12.16 48 Wall St Event 2",
-          "meta": "DEC 16"
-        },
-        {
-          "name": "12.16 48 Wall St Event 1",
           "meta": "DEC 16"
         }
       ]
@@ -1527,8 +1520,8 @@
       "name": "Mathias Gibson",
       "office": "Northern California",
       "color": "#E8B44A",
-      "events30": 28,
-      "career": 380,
+      "events30": 26,
+      "career": 381,
       "recent": [
         {
           "name": "Sumo & Sushi SF",
@@ -1548,7 +1541,7 @@
       "name": "Alejandra Ruezga",
       "office": "Los Angeles",
       "color": "#E8B44A",
-      "events30": 20,
+      "events30": 18,
       "career": 347,
       "recent": [
         {
@@ -1777,19 +1770,19 @@
     "<b>12.2 48 Wall St</b> · 48 Wall Street",
     "<b>Art of Elysium Heaven </b> · Chaplin Recording Studios ",
     "<b>Chatgpt for small business </b> · Give Hope Studios",
-    "<b>Dev Rev Reception</b> · The Mint San Francisco",
     "<b>12.10 48 Wall St Event 2</b> · 48 Wall Street",
     "<b>11.20 I Play Rocky Philly</b> · AMC Fashion District Philadelphia",
     "<b>Private Event BH </b> · Beverly Hills Hotel",
+    "<b>Amazon Project Hail Mary SAG Nom Com </b> · TBD",
     "<b>Amazon Project Hail Mary LACMA</b> · Culver Theater",
+    "<b>Disney on Ice</b> · Crypto.com Arena",
     "<b>UFC 335</b> · T mobile Arena",
     "<b>A Current Affair</b> · 860 S Los Angeles St, 11th Floor, Los Angeles CA 90014",
+    "<b>GG Golden Eve</b> · Beverly Hilton Hotel",
     "<b>Jack&#39;s</b> · Jack&#39;s Restaurant",
     "<b>Amazon Project Hail Mary FYC Screening Q&amp;A</b> · Riviera Theater",
     "<b>Protos AZ Amazon guard 2</b> · Amazon Fulfillment Center SAZ1",
-    "<b>Amazon I Play Rocky Tastemaker</b> · The Ross House ",
-    "<b>LA Events 11.30-12.6</b> · LA Live",
-    "<b>Los Angeles Kings vs Vancouver Canucks</b> · Crypto.com Arena"
+    "<b>Amazon I Play Rocky Tastemaker</b> · The Ross House "
   ],
   "linkedin": [
     {
