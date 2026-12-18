@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-18T18:57:55.398Z",
-  "commit": "4f1284f",
+  "generatedAt": "2026-12-18T22:50:27.082Z",
+  "commit": "78896db",
   "callouts": [
     {
       "byline": "“If you’re the smartest person in the room, you are in the wrong room”",
@@ -203,7 +203,7 @@
     "events30": 215,
     "guards30": 1845,
     "citiesYTD": 126,
-    "upcoming30": 45,
+    "upcoming30": 47,
     "perDay": 7.372159090909091
   },
   "heatPoints": [
@@ -1500,7 +1500,7 @@
       "office": "New York",
       "color": "#E8B44A",
       "events30": 42,
-      "career": 510,
+      "career": 511,
       "recent": [
         {
           "name": "12.18 48 Wall St",
@@ -1521,7 +1521,7 @@
       "office": "Northern California",
       "color": "#E8B44A",
       "events30": 25,
-      "career": 381,
+      "career": 382,
       "recent": [
         {
           "name": "Sumo & Sushi SF",
