@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-17T21:16:06.267Z",
-  "commit": "d1f9471",
+  "generatedAt": "2026-12-18T00:46:08.898Z",
+  "commit": "5467245",
   "callouts": [
     {
       "byline": "“If you’re the smartest person in the room, you are in the wrong room”",
@@ -199,19 +199,19 @@
     }
   ],
   "metrics": {
-    "eventsYTD": 2588,
-    "events30": 216,
-    "guards30": 1837,
+    "eventsYTD": 2595,
+    "events30": 215,
+    "guards30": 1845,
     "citiesYTD": 126,
-    "upcoming30": 50,
-    "perDay": 7.373219373219373
+    "upcoming30": 44,
+    "perDay": 7.3931623931623935
   },
   "heatPoints": [
     {
       "name": "Los Angeles",
       "lon": -118.24,
       "lat": 34.05,
-      "ev": 1389,
+      "ev": 1394,
       "w": 1,
       "hq": true
     },
@@ -219,8 +219,8 @@
       "name": "JRM-Nevada",
       "lon": -115.14,
       "lat": 36.17,
-      "ev": 129,
-      "w": 0.09287257019438445,
+      "ev": 130,
+      "w": 0.09325681492109039,
       "hq": false
     },
     {
@@ -228,15 +228,15 @@
       "lon": -86.78,
       "lat": 36.16,
       "ev": 121,
-      "w": 0.0871130309575234,
+      "w": 0.08680057388809183,
       "hq": false
     },
     {
       "name": "New York",
       "lon": -74,
       "lat": 40.71,
-      "ev": 303,
-      "w": 0.21814254859611232,
+      "ev": 304,
+      "w": 0.21807747489239598,
       "hq": false
     },
     {
@@ -244,7 +244,7 @@
       "lon": -96.8,
       "lat": 32.78,
       "ev": 154,
-      "w": 0.11087113030957524,
+      "w": 0.11047345767575323,
       "hq": false
     },
     {
@@ -252,7 +252,7 @@
       "lon": -111.89,
       "lat": 40.76,
       "ev": 50,
-      "w": 0.03599712023038157,
+      "w": 0.035868005738880916,
       "hq": false
     },
     {
@@ -260,7 +260,7 @@
       "lon": -98.5,
       "lat": 39,
       "ev": 164,
-      "w": 0.11807055435565154,
+      "w": 0.11764705882352941,
       "hq": true
     }
   ],
@@ -269,19 +269,19 @@
       "name": "Los Angeles, CA",
       "lon": -118.11069842078884,
       "lat": 34.104931588361204,
-      "count": 670
+      "count": 672
     },
     {
       "name": "CA",
       "lon": -119.19563366739513,
       "lat": 35.19445539759512,
-      "count": 224
+      "count": 225
     },
     {
       "name": "New York, NY",
       "lon": -73.98876579512175,
       "lat": 40.745483127001584,
-      "count": 181
+      "count": 182
     },
     {
       "name": "San Francisco, CA",
@@ -299,7 +299,7 @@
       "name": "West Hollywood, CA",
       "lon": -118.37853106126049,
       "lat": 34.09040786705444,
-      "count": 113
+      "count": 114
     },
     {
       "name": "Las Vegas, NV",
@@ -440,6 +440,12 @@
       "count": 6
     },
     {
+      "name": "Long Beach, CA",
+      "lon": -118.19101813187,
+      "lat": 33.76556901741066,
+      "count": 6
+    },
+    {
       "name": "TX",
       "lon": -99.81219499032966,
       "lat": 30.733153450250338,
@@ -449,12 +455,6 @@
       "name": "Thermal, CA",
       "lon": -116.2023098,
       "lat": 33.6485353,
-      "count": 5
-    },
-    {
-      "name": "Long Beach, CA",
-      "lon": -118.19101813187,
-      "lat": 33.76556901741066,
       "count": 5
     },
     {
@@ -1478,20 +1478,20 @@
       "name": "Chris Estrada",
       "office": "Los Angeles",
       "color": "#E8B44A",
-      "events30": 53,
+      "events30": 55,
       "career": 2606,
       "recent": [
         {
-          "name": "Amazon Project Hail Mary SAG Nom Com ",
-          "meta": "DEC 17"
+          "name": "Amazon Al Michaels Documentary ",
+          "meta": "DEC 18"
         },
         {
-          "name": "Disney on Ice",
-          "meta": "DEC 17"
+          "name": "Disney on Ice LA Live",
+          "meta": "DEC 18"
         },
         {
-          "name": "GG Golden Eve",
-          "meta": "DEC 17"
+          "name": "Amazon YMx3 Screening and Dinner",
+          "meta": "DEC 18"
         }
       ]
     },
@@ -1499,9 +1499,13 @@
       "name": "Tony D’Gracia",
       "office": "New York",
       "color": "#E8B44A",
-      "events30": 41,
+      "events30": 42,
       "career": 510,
       "recent": [
+        {
+          "name": "12.18 48 Wall St",
+          "meta": "DEC 18"
+        },
         {
           "name": "12.17 48 Wall St",
           "meta": "DEC 17"
@@ -1509,10 +1513,6 @@
         {
           "name": "12.17 25 Broad St NY",
           "meta": "DEC 17"
-        },
-        {
-          "name": "12.16 25 Broad St NY",
-          "meta": "DEC 16"
         }
       ]
     },
@@ -1520,7 +1520,7 @@
       "name": "Mathias Gibson",
       "office": "Northern California",
       "color": "#E8B44A",
-      "events30": 26,
+      "events30": 25,
       "career": 381,
       "recent": [
         {
