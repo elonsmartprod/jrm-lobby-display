@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-18T22:50:27.082Z",
-  "commit": "78896db",
+  "generatedAt": "2026-12-19T02:14:49.962Z",
+  "commit": "bd2a91b",
   "callouts": [
     {
       "byline": "“If you’re the smartest person in the room, you are in the wrong room”",
@@ -199,19 +199,19 @@
     }
   ],
   "metrics": {
-    "eventsYTD": 2595,
-    "events30": 215,
-    "guards30": 1845,
+    "eventsYTD": 2600,
+    "events30": 211,
+    "guards30": 1862,
     "citiesYTD": 126,
-    "upcoming30": 47,
-    "perDay": 7.372159090909091
+    "upcoming30": 42,
+    "perDay": 7.386363636363637
   },
   "heatPoints": [
     {
       "name": "Los Angeles",
       "lon": -118.24,
       "lat": 34.05,
-      "ev": 1394,
+      "ev": 1398,
       "w": 1,
       "hq": true
     },
@@ -220,7 +220,7 @@
       "lon": -115.14,
       "lat": 36.17,
       "ev": 130,
-      "w": 0.09325681492109039,
+      "w": 0.09298998569384835,
       "hq": false
     },
     {
@@ -228,7 +228,7 @@
       "lon": -86.78,
       "lat": 36.16,
       "ev": 121,
-      "w": 0.08680057388809183,
+      "w": 0.08655221745350501,
       "hq": false
     },
     {
@@ -236,7 +236,7 @@
       "lon": -74,
       "lat": 40.71,
       "ev": 304,
-      "w": 0.21807747489239598,
+      "w": 0.21745350500715308,
       "hq": false
     },
     {
@@ -244,7 +244,7 @@
       "lon": -96.8,
       "lat": 32.78,
       "ev": 154,
-      "w": 0.11047345767575323,
+      "w": 0.11015736766809728,
       "hq": false
     },
     {
@@ -252,15 +252,15 @@
       "lon": -111.89,
       "lat": 40.76,
       "ev": 50,
-      "w": 0.035868005738880916,
+      "w": 0.0357653791130186,
       "hq": false
     },
     {
       "name": "National Ops",
       "lon": -98.5,
       "lat": 39,
-      "ev": 164,
-      "w": 0.11764705882352941,
+      "ev": 165,
+      "w": 0.11802575107296137,
       "hq": true
     }
   ],
@@ -269,7 +269,7 @@
       "name": "Los Angeles, CA",
       "lon": -118.11069842078884,
       "lat": 34.104931588361204,
-      "count": 672
+      "count": 674
     },
     {
       "name": "CA",
@@ -299,7 +299,7 @@
       "name": "West Hollywood, CA",
       "lon": -118.37853106126049,
       "lat": 34.09040786705444,
-      "count": 114
+      "count": 115
     },
     {
       "name": "Las Vegas, NV",
@@ -470,6 +470,12 @@
       "count": 5
     },
     {
+      "name": "Atlanta, GA",
+      "lon": -84.36799646666667,
+      "lat": 33.79154066666666,
+      "count": 5
+    },
+    {
       "name": "IL",
       "lon": -87.69935947204,
       "lat": 41.930248245970596,
@@ -479,12 +485,6 @@
       "name": "Inglewood, CA",
       "lon": -118.34024435,
       "lat": 33.955612900000006,
-      "count": 4
-    },
-    {
-      "name": "Atlanta, GA",
-      "lon": -84.36799646666667,
-      "lat": 33.79154066666666,
       "count": 4
     },
     {
@@ -871,13 +871,6 @@
       "city": "Los Angeles"
     },
     {
-      "rem": "Patrick J McKillop",
-      "venue": "Salt Lake City ",
-      "client": "Protos Security",
-      "job": "Protos Petco ",
-      "city": "Salt Lake City"
-    },
-    {
       "rem": "Andy Sanders",
       "venue": "*New*",
       "client": "McK Group LLC",
@@ -946,13 +939,6 @@
       "client": "Amazon Studios",
       "job": "EMEA Amazon Embedded Mgr ",
       "city": "London"
-    },
-    {
-      "rem": "Patrick J McKillop",
-      "venue": "Lowe's Protos",
-      "client": "Protos Security",
-      "job": "Protos Lowes Ogden ",
-      "city": "Orem"
     },
     {
       "rem": "Jessica Hernandez",
@@ -1478,20 +1464,20 @@
       "name": "Chris Estrada",
       "office": "Los Angeles",
       "color": "#E8B44A",
-      "events30": 55,
+      "events30": 58,
       "career": 2607,
       "recent": [
         {
-          "name": "Amazon Al Michaels Documentary ",
-          "meta": "DEC 18"
+          "name": "Amazon All Guild Screening ",
+          "meta": "DEC 19"
         },
         {
           "name": "Disney on Ice LA Live",
-          "meta": "DEC 18"
+          "meta": "DEC 19"
         },
         {
-          "name": "Amazon YMx3 Screening and Dinner",
-          "meta": "DEC 18"
+          "name": "Disney on Ice",
+          "meta": "DEC 19"
         }
       ]
     },
@@ -1499,7 +1485,7 @@
       "name": "Tony D’Gracia",
       "office": "New York",
       "color": "#E8B44A",
-      "events30": 42,
+      "events30": 39,
       "career": 511,
       "recent": [
         {
@@ -1520,7 +1506,7 @@
       "name": "Mathias Gibson",
       "office": "Northern California",
       "color": "#E8B44A",
-      "events30": 25,
+      "events30": 24,
       "career": 382,
       "recent": [
         {
@@ -1541,7 +1527,7 @@
       "name": "Alejandra Ruezga",
       "office": "Los Angeles",
       "color": "#E8B44A",
-      "events30": 18,
+      "events30": 17,
       "career": 347,
       "recent": [
         {
@@ -1775,14 +1761,14 @@
     "<b>Private Event BH </b> · Beverly Hills Hotel",
     "<b>Amazon Project Hail Mary SAG Nom Com </b> · TBD",
     "<b>Amazon Project Hail Mary LACMA</b> · Culver Theater",
+    "<b>Amazon All Guild Screening </b> · Directors Guild of America [DGA]",
     "<b>Disney on Ice</b> · Crypto.com Arena",
     "<b>UFC 335</b> · T mobile Arena",
     "<b>A Current Affair</b> · 860 S Los Angeles St, 11th Floor, Los Angeles CA 90014",
     "<b>GG Golden Eve</b> · Beverly Hilton Hotel",
     "<b>Jack&#39;s</b> · Jack&#39;s Restaurant",
     "<b>Amazon Project Hail Mary FYC Screening Q&amp;A</b> · Riviera Theater",
-    "<b>Protos AZ Amazon guard 2</b> · Amazon Fulfillment Center SAZ1",
-    "<b>Amazon I Play Rocky Tastemaker</b> · The Ross House "
+    "<b>Protos AZ Amazon guard 2</b> · Amazon Fulfillment Center SAZ1"
   ],
   "linkedin": [
     {
