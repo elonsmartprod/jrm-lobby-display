@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-19T22:12:54.554Z",
-  "commit": "f00cac3",
+  "generatedAt": "2026-12-20T01:00:45.217Z",
+  "commit": "7b9c742",
   "callouts": [
     {
       "byline": "“If you’re the smartest person in the room, you are in the wrong room”",
@@ -199,19 +199,19 @@
     }
   ],
   "metrics": {
-    "eventsYTD": 2600,
-    "events30": 211,
-    "guards30": 1862,
+    "eventsYTD": 2606,
+    "events30": 208,
+    "guards30": 1838,
     "citiesYTD": 126,
-    "upcoming30": 42,
-    "perDay": 7.36543909348442
+    "upcoming30": 36,
+    "perDay": 7.38243626062323
   },
   "heatPoints": [
     {
       "name": "Los Angeles",
       "lon": -118.24,
       "lat": 34.05,
-      "ev": 1398,
+      "ev": 1402,
       "w": 1,
       "hq": true
     },
@@ -220,7 +220,7 @@
       "lon": -115.14,
       "lat": 36.17,
       "ev": 130,
-      "w": 0.09298998569384835,
+      "w": 0.09272467902995721,
       "hq": false
     },
     {
@@ -228,15 +228,15 @@
       "lon": -86.78,
       "lat": 36.16,
       "ev": 121,
-      "w": 0.08655221745350501,
+      "w": 0.08630527817403709,
       "hq": false
     },
     {
       "name": "New York",
       "lon": -74,
       "lat": 40.71,
-      "ev": 304,
-      "w": 0.21745350500715308,
+      "ev": 306,
+      "w": 0.21825962910128388,
       "hq": false
     },
     {
@@ -244,7 +244,7 @@
       "lon": -96.8,
       "lat": 32.78,
       "ev": 154,
-      "w": 0.11015736766809728,
+      "w": 0.10984308131241084,
       "hq": false
     },
     {
@@ -252,7 +252,7 @@
       "lon": -111.89,
       "lat": 40.76,
       "ev": 50,
-      "w": 0.0357653791130186,
+      "w": 0.03566333808844508,
       "hq": false
     },
     {
@@ -260,7 +260,7 @@
       "lon": -98.5,
       "lat": 39,
       "ev": 165,
-      "w": 0.11802575107296137,
+      "w": 0.11768901569186876,
       "hq": true
     }
   ],
@@ -269,7 +269,7 @@
       "name": "Los Angeles, CA",
       "lon": -118.11069842078884,
       "lat": 34.104931588361204,
-      "count": 674
+      "count": 676
     },
     {
       "name": "CA",
@@ -311,7 +311,7 @@
       "name": "Beverly Hills, CA",
       "lon": -118.39942955430068,
       "lat": 34.0690255723574,
-      "count": 68
+      "count": 69
     },
     {
       "name": "Hollywood, CA",
@@ -446,6 +446,12 @@
       "count": 6
     },
     {
+      "name": "Santa Barbara, CA",
+      "lon": -119.7067795,
+      "lat": 34.4389,
+      "count": 6
+    },
+    {
       "name": "TX",
       "lon": -99.81219499032966,
       "lat": 30.733153450250338,
@@ -461,12 +467,6 @@
       "name": "Malibu, CA",
       "lon": -118.81201097499999,
       "lat": 34.0479904,
-      "count": 5
-    },
-    {
-      "name": "Santa Barbara, CA",
-      "lon": -119.7067795,
-      "lat": 34.4389,
       "count": 5
     },
     {
@@ -1464,20 +1464,20 @@
       "name": "Chris Estrada",
       "office": "Los Angeles",
       "color": "#E8B44A",
-      "events30": 58,
+      "events30": 59,
       "career": 2607,
       "recent": [
         {
-          "name": "Amazon All Guild Screening ",
-          "meta": "DEC 19"
+          "name": "Disney on Ice",
+          "meta": "DEC 20"
         },
         {
           "name": "Disney on Ice LA Live",
-          "meta": "DEC 19"
+          "meta": "DEC 20"
         },
         {
-          "name": "Disney on Ice",
-          "meta": "DEC 19"
+          "name": "Amazon YMx3 Film Society Screening",
+          "meta": "DEC 20"
         }
       ]
     },
@@ -1485,20 +1485,20 @@
       "name": "Tony D’Gracia",
       "office": "New York",
       "color": "#E8B44A",
-      "events30": 39,
+      "events30": 40,
       "career": 511,
       "recent": [
         {
+          "name": "Goadome Kickback - 12.20 NYC",
+          "meta": "DEC 20"
+        },
+        {
+          "name": "12.20 - Plus 1 NYC",
+          "meta": "DEC 20"
+        },
+        {
           "name": "12.18 48 Wall St",
           "meta": "DEC 18"
-        },
-        {
-          "name": "12.17 48 Wall St",
-          "meta": "DEC 17"
-        },
-        {
-          "name": "12.17 25 Broad St NY",
-          "meta": "DEC 17"
         }
       ]
     },
@@ -1527,9 +1527,13 @@
       "name": "Alejandra Ruezga",
       "office": "Los Angeles",
       "color": "#E8B44A",
-      "events30": 17,
+      "events30": 18,
       "career": 347,
       "recent": [
+        {
+          "name": "Beverly Hilton ",
+          "meta": "DEC 20"
+        },
         {
           "name": "TVA Behemoth Screening",
           "meta": "DEC 13"
@@ -1537,31 +1541,27 @@
         {
           "name": "TVA I Play Rocky Screening",
           "meta": "DEC 12"
-        },
-        {
-          "name": "December Pickwick Vintage",
-          "meta": "DEC 12"
         }
       ]
     },
     {
-      "name": "Miguel Ruezga",
-      "office": "Los Angeles",
+      "name": "Jessica Hernandez",
+      "office": "JRM-Nevada",
       "color": "#E8B44A",
-      "events30": 14,
-      "career": 101,
+      "events30": 12,
+      "career": 353,
       "recent": [
         {
-          "name": "Candy Cane Lane 2026",
-          "meta": "DEC 12"
+          "name": "LFA @ Palms Hotel 12.26",
+          "meta": "DEC 18"
         },
         {
-          "name": "The Game Awards Guest Service ",
-          "meta": "DEC 10"
+          "name": "Adobe Dinner",
+          "meta": "DEC 15"
         },
         {
-          "name": "The Game Awards 2026",
-          "meta": "DEC 10"
+          "name": "UFC HQ Holiday 2026",
+          "meta": "DEC 14"
         }
       ]
     }
@@ -1757,7 +1757,6 @@
     "<b>Art of Elysium Heaven </b> · Chaplin Recording Studios ",
     "<b>Chatgpt for small business </b> · Give Hope Studios",
     "<b>12.10 48 Wall St Event 2</b> · 48 Wall Street",
-    "<b>11.20 I Play Rocky Philly</b> · AMC Fashion District Philadelphia",
     "<b>Private Event BH </b> · Beverly Hills Hotel",
     "<b>Amazon Project Hail Mary SAG Nom Com </b> · TBD",
     "<b>Amazon Project Hail Mary LACMA</b> · Culver Theater",
@@ -1768,7 +1767,8 @@
     "<b>GG Golden Eve</b> · Beverly Hilton Hotel",
     "<b>Jack&#39;s</b> · Jack&#39;s Restaurant",
     "<b>Amazon Project Hail Mary FYC Screening Q&amp;A</b> · Riviera Theater",
-    "<b>Protos AZ Amazon guard 2</b> · Amazon Fulfillment Center SAZ1"
+    "<b>Protos AZ Amazon guard 2</b> · Amazon Fulfillment Center SAZ1",
+    "<b>Amazon I Play Rocky Tastemaker</b> · The Ross House "
   ],
   "linkedin": [
     {
