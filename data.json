@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-20T22:26:54.822Z",
-  "commit": "2277470",
+  "generatedAt": "2026-12-21T02:09:56.528Z",
+  "commit": "b98ca29",
   "callouts": [
     {
       "byline": "“If you’re the smartest person in the room, you are in the wrong room”",
@@ -199,19 +199,19 @@
     }
   ],
   "metrics": {
-    "eventsYTD": 2606,
-    "events30": 208,
-    "guards30": 1838,
+    "eventsYTD": 2608,
+    "events30": 202,
+    "guards30": 954,
     "citiesYTD": 126,
-    "upcoming30": 36,
-    "perDay": 7.361581920903955
+    "upcoming30": 34,
+    "perDay": 7.367231638418079
   },
   "heatPoints": [
     {
       "name": "Los Angeles",
       "lon": -118.24,
       "lat": 34.05,
-      "ev": 1402,
+      "ev": 1404,
       "w": 1,
       "hq": true
     },
@@ -220,7 +220,7 @@
       "lon": -115.14,
       "lat": 36.17,
       "ev": 130,
-      "w": 0.09272467902995721,
+      "w": 0.09259259259259259,
       "hq": false
     },
     {
@@ -228,7 +228,7 @@
       "lon": -86.78,
       "lat": 36.16,
       "ev": 121,
-      "w": 0.08630527817403709,
+      "w": 0.08618233618233619,
       "hq": false
     },
     {
@@ -236,7 +236,7 @@
       "lon": -74,
       "lat": 40.71,
       "ev": 306,
-      "w": 0.21825962910128388,
+      "w": 0.21794871794871795,
       "hq": false
     },
     {
@@ -244,7 +244,7 @@
       "lon": -96.8,
       "lat": 32.78,
       "ev": 154,
-      "w": 0.10984308131241084,
+      "w": 0.10968660968660969,
       "hq": false
     },
     {
@@ -252,7 +252,7 @@
       "lon": -111.89,
       "lat": 40.76,
       "ev": 50,
-      "w": 0.03566333808844508,
+      "w": 0.03561253561253561,
       "hq": false
     },
     {
@@ -260,7 +260,7 @@
       "lon": -98.5,
       "lat": 39,
       "ev": 165,
-      "w": 0.11768901569186876,
+      "w": 0.11752136752136752,
       "hq": true
     }
   ],
@@ -269,7 +269,7 @@
       "name": "Los Angeles, CA",
       "lon": -118.11069842078884,
       "lat": 34.104931588361204,
-      "count": 676
+      "count": 678
     },
     {
       "name": "CA",
@@ -800,13 +800,6 @@
     }
   ],
   "todayPosts": [
-    {
-      "rem": "Mathias Gibson",
-      "venue": "Palace of Fine Arts San Francisco",
-      "client": "SE Productions",
-      "job": "Sumo & Sushi SF",
-      "city": "San Francisco"
-    },
     {
       "rem": "Mivonta Fulwood",
       "venue": "Warner Bros Studios",
@@ -1468,15 +1461,15 @@
       "career": 2607,
       "recent": [
         {
+          "name": "Los Angeles Lakers vs Indiana Pacers LA Live",
+          "meta": "DEC 21"
+        },
+        {
+          "name": "Los Angeles Lakers vs Indiana Pacers",
+          "meta": "DEC 21"
+        },
+        {
           "name": "Disney on Ice",
-          "meta": "DEC 20"
-        },
-        {
-          "name": "Disney on Ice LA Live",
-          "meta": "DEC 20"
-        },
-        {
-          "name": "Amazon YMx3 Film Society Screening",
           "meta": "DEC 20"
         }
       ]
@@ -1485,7 +1478,7 @@
       "name": "Tony D’Gracia",
       "office": "New York",
       "color": "#E8B44A",
-      "events30": 40,
+      "events30": 38,
       "career": 511,
       "recent": [
         {
@@ -1527,7 +1520,7 @@
       "name": "Alejandra Ruezga",
       "office": "Los Angeles",
       "color": "#E8B44A",
-      "events30": 18,
+      "events30": 15,
       "career": 347,
       "recent": [
         {
