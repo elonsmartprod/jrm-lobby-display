@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-22T16:49:59.262Z",
-  "commit": "b5c8ad2",
+  "generatedAt": "2026-12-22T22:00:09.595Z",
+  "commit": "51e9ab2",
   "callouts": [
     {
       "byline": "“If you’re the smartest person in the room, you are in the wrong room”",
@@ -199,12 +199,12 @@
     }
   ],
   "metrics": {
-    "eventsYTD": 2604,
-    "events30": 194,
+    "eventsYTD": 2605,
+    "events30": 195,
     "guards30": 887,
     "citiesYTD": 126,
-    "upcoming30": 37,
-    "perDay": 7.314606741573034
+    "upcoming30": 41,
+    "perDay": 7.317415730337078
   },
   "heatPoints": [
     {
@@ -219,8 +219,8 @@
       "name": "JRM-Nevada",
       "lon": -115.14,
       "lat": 36.17,
-      "ev": 130,
-      "w": 0.09298998569384835,
+      "ev": 131,
+      "w": 0.09370529327610873,
       "hq": false
     },
     {
@@ -363,9 +363,9 @@
     },
     {
       "name": "Salt Lake City, UT",
-      "lon": -111.89970169590491,
-      "lat": 40.75403498449291,
-      "count": 16
+      "lon": -111.8995628295795,
+      "lat": 40.7515582941185,
+      "count": 17
     },
     {
       "name": "AZ",
@@ -694,11 +694,6 @@
       "since": 2024
     },
     {
-      "name": "Evani 3223 Wilshire",
-      "office": "Los Angeles",
-      "since": 2025
-    },
-    {
       "name": "Fear of God Buildings",
       "office": "Los Angeles",
       "since": 2025
@@ -752,16 +747,6 @@
       "name": "Santa Monica Collection ",
       "office": "Los Angeles",
       "since": 2026
-    },
-    {
-      "name": "Santal Thousand Oaks",
-      "office": "Los Angeles",
-      "since": 2023
-    },
-    {
-      "name": "Sentral -Apartment",
-      "office": "Los Angeles",
-      "since": 2024
     },
     {
       "name": "St Regis Condominiums",
@@ -1151,20 +1136,6 @@
       "city": "New York"
     },
     {
-      "rem": "Dani Sanchez",
-      "venue": "Evani 3223 Wilshire",
-      "client": "Tyler Mc Crary",
-      "job": " EVANI 3223 ",
-      "city": "Santa Monica"
-    },
-    {
-      "rem": "Dani Sanchez",
-      "venue": "",
-      "client": "Tyler Mc Crary",
-      "job": "EVANI 3223 Wilshire ",
-      "city": ""
-    },
-    {
       "rem": "Sevan Ohanians",
       "venue": "Belles Beach House",
       "client": "Belles: 24 Windward LLC ",
@@ -1250,23 +1221,9 @@
     },
     {
       "rem": "Dani Sanchez",
-      "venue": "Sentral -Apartment",
-      "client": "Angeline Barragan",
-      "job": "Sentral- Extra Coverage ",
-      "city": "Los Angeles"
-    },
-    {
-      "rem": "Dani Sanchez",
       "venue": "La Plaza Village- China Town ",
       "client": "",
       "job": "La Plaza Village ",
-      "city": "Los Angeles"
-    },
-    {
-      "rem": "Dani Sanchez",
-      "venue": "Sentral -Apartment",
-      "client": "Angeline Barragan",
-      "job": "Sentral- Apts DTLA",
       "city": "Los Angeles"
     },
     {
@@ -1303,6 +1260,13 @@
       "client": "Greater Bethel AME Church",
       "job": "Greater Bethel AME Church",
       "city": "Nashville"
+    },
+    {
+      "rem": "Ryan McKillop",
+      "venue": "Little Elm Park",
+      "client": "Little Elm Police Department ",
+      "job": "Little Elm Park Patrol / Events",
+      "city": "Little Elm"
     },
     {
       "rem": "Dani Sanchez",
@@ -1366,13 +1330,6 @@
       "client": "Dennis Mukweso",
       "job": "Roosevelt Hotel Guard",
       "city": "Hollywood"
-    },
-    {
-      "rem": "Dani Sanchez",
-      "venue": "Santal Thousand Oaks",
-      "client": "",
-      "job": "Santal Thousand Oaks",
-      "city": "Thousand Oaks"
     },
     {
       "rem": "Dani Sanchez",
@@ -1458,7 +1415,7 @@
       "office": "Los Angeles",
       "color": "#E8B44A",
       "events30": 51,
-      "career": 2607,
+      "career": 2608,
       "recent": [
         {
           "name": "Los Angeles Lakers vs Indiana Pacers LA Live",
@@ -1541,9 +1498,13 @@
       "name": "Jessica Hernandez",
       "office": "JRM-Nevada",
       "color": "#E8B44A",
-      "events30": 12,
-      "career": 353,
+      "events30": 13,
+      "career": 355,
       "recent": [
+        {
+          "name": "Armed Protos Best Buy Charleston",
+          "meta": "DEC 22"
+        },
         {
           "name": "LFA @ Palms Hotel 12.26",
           "meta": "DEC 18"
@@ -1551,10 +1512,6 @@
         {
           "name": "Adobe Dinner",
           "meta": "DEC 15"
-        },
-        {
-          "name": "UFC HQ Holiday 2026",
-          "meta": "DEC 14"
         }
       ]
     }
@@ -1754,14 +1711,14 @@
     "<b>Amazon Project Hail Mary LACMA</b> · Culver Theater",
     "<b>Amazon All Guild Screening </b> · Directors Guild of America [DGA]",
     "<b>Disney on Ice</b> · Crypto.com Arena",
+    "<b>Armed Protos Best Buy Charleston</b> · Best Buy",
     "<b>UFC 335</b> · T mobile Arena",
     "<b>A Current Affair</b> · 860 S Los Angeles St, 11th Floor, Los Angeles CA 90014",
     "<b>GG Golden Eve</b> · Beverly Hilton Hotel",
     "<b>Jack&#39;s</b> · Jack&#39;s Restaurant",
     "<b>NPU-Sumo</b> · Palace of Fine Arts San Francisco",
     "<b>Amazon Project Hail Mary FYC Screening Q&amp;A</b> · Riviera Theater",
-    "<b>Protos AZ Amazon guard 2</b> · Amazon Fulfillment Center SAZ1",
-    "<b>Amazon I Play Rocky Tastemaker</b> · The Ross House "
+    "<b>Protos AZ Amazon guard 2</b> · Amazon Fulfillment Center SAZ1"
   ],
   "linkedin": [
     {
