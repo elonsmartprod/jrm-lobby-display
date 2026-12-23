@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-23T17:21:59.199Z",
-  "commit": "ef32448",
+  "generatedAt": "2026-12-23T23:00:11.716Z",
+  "commit": "50f36c8",
   "callouts": [
     {
       "byline": "“If you’re the smartest person in the room, you are in the wrong room”",
@@ -199,12 +199,12 @@
     }
   ],
   "metrics": {
-    "eventsYTD": 2608,
-    "events30": 191,
-    "guards30": 889,
+    "eventsYTD": 2609,
+    "events30": 192,
+    "guards30": 890,
     "citiesYTD": 126,
-    "upcoming30": 40,
-    "perDay": 7.30532212885154
+    "upcoming30": 41,
+    "perDay": 7.30812324929972
   },
   "heatPoints": [
     {
@@ -235,8 +235,8 @@
       "name": "New York",
       "lon": -74,
       "lat": 40.71,
-      "ev": 307,
-      "w": 0.21928571428571428,
+      "ev": 308,
+      "w": 0.22,
       "hq": false
     },
     {
@@ -281,7 +281,7 @@
       "name": "New York, NY",
       "lon": -73.96688935772339,
       "lat": 40.74572320768906,
-      "count": 183
+      "count": 184
     },
     {
       "name": "San Francisco, CA",
@@ -1442,19 +1442,19 @@
       "name": "Tony D’Gracia",
       "office": "New York",
       "color": "#E8B44A",
-      "events30": 39,
-      "career": 511,
+      "events30": 40,
+      "career": 512,
       "recent": [
         {
           "name": "Porters on the Lane NY x Ugly Sweater Night 2026",
           "meta": "DEC 23"
         },
         {
-          "name": "Goadome Kickback - 12.20 NYC",
-          "meta": "DEC 20"
+          "name": "12.23 48 Wall St",
+          "meta": "DEC 23"
         },
         {
-          "name": "12.20 - Plus 1 NYC",
+          "name": "Goadome Kickback - 12.20 NYC",
           "meta": "DEC 20"
         }
       ]
@@ -1579,6 +1579,15 @@
       "upcoming": false
     },
     {
+      "client": "Swiss Xmas INC",
+      "title": "Swiss Holiday Market-Santa Monica",
+      "venue": "Santa Monica Pier · Santa Monica",
+      "badges": [
+        "Holiday Event"
+      ],
+      "upcoming": false
+    },
+    {
       "client": "Stratoscope Consulting",
       "title": "Complexcon 2026",
       "venue": "Los Angeles Convention Center · Los Angeles",
@@ -1593,15 +1602,6 @@
       "venue": "Magic Box · Los Angeles",
       "badges": [
         "Product Activation"
-      ],
-      "upcoming": false
-    },
-    {
-      "client": "Swiss Xmas INC",
-      "title": "Swiss Holiday Market-Santa Monica",
-      "venue": "Santa Monica Pier · Santa Monica",
-      "badges": [
-        "Holiday Event"
       ],
       "upcoming": false
     },
@@ -1669,6 +1669,15 @@
       "upcoming": false
     },
     {
+      "client": "Swiss Xmas INC",
+      "title": "Swiss Holiday Market-SD",
+      "venue": "Liberty Station-SD",
+      "badges": [
+        "Holiday Event"
+      ],
+      "upcoming": false
+    },
+    {
       "client": "Dick Clark Productions",
       "title": "Golden Globes 2026",
       "venue": "Beverly Hilton Hotel · Beverly Hills",
@@ -1692,15 +1701,6 @@
       "venue": "Los Angeles Convention Center · Los Angeles",
       "badges": [
         "Convention"
-      ],
-      "upcoming": false
-    },
-    {
-      "client": "Delta Center",
-      "title": "Delta Center Renovations",
-      "venue": "Delta Center · Salt Lake City",
-      "badges": [
-        "Other"
       ],
       "upcoming": false
     }
