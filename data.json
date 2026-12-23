@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-22T22:00:09.595Z",
-  "commit": "51e9ab2",
+  "generatedAt": "2026-12-23T02:25:21.202Z",
+  "commit": "efec50c",
   "callouts": [
     {
       "byline": "“If you’re the smartest person in the room, you are in the wrong room”",
@@ -199,19 +199,19 @@
     }
   ],
   "metrics": {
-    "eventsYTD": 2605,
-    "events30": 195,
-    "guards30": 887,
+    "eventsYTD": 2608,
+    "events30": 191,
+    "guards30": 889,
     "citiesYTD": 126,
-    "upcoming30": 41,
-    "perDay": 7.317415730337078
+    "upcoming30": 40,
+    "perDay": 7.325842696629214
   },
   "heatPoints": [
     {
       "name": "Los Angeles",
       "lon": -118.24,
       "lat": 34.05,
-      "ev": 1398,
+      "ev": 1400,
       "w": 1,
       "hq": true
     },
@@ -220,7 +220,7 @@
       "lon": -115.14,
       "lat": 36.17,
       "ev": 131,
-      "w": 0.09370529327610873,
+      "w": 0.09357142857142857,
       "hq": false
     },
     {
@@ -228,15 +228,15 @@
       "lon": -86.78,
       "lat": 36.16,
       "ev": 121,
-      "w": 0.08655221745350501,
+      "w": 0.08642857142857142,
       "hq": false
     },
     {
       "name": "New York",
       "lon": -74,
       "lat": 40.71,
-      "ev": 306,
-      "w": 0.21888412017167383,
+      "ev": 307,
+      "w": 0.21928571428571428,
       "hq": false
     },
     {
@@ -244,7 +244,7 @@
       "lon": -96.8,
       "lat": 32.78,
       "ev": 155,
-      "w": 0.11087267525035766,
+      "w": 0.11071428571428571,
       "hq": false
     },
     {
@@ -252,7 +252,7 @@
       "lon": -111.89,
       "lat": 40.76,
       "ev": 50,
-      "w": 0.0357653791130186,
+      "w": 0.03571428571428571,
       "hq": false
     },
     {
@@ -260,7 +260,7 @@
       "lon": -98.5,
       "lat": 39,
       "ev": 165,
-      "w": 0.11802575107296137,
+      "w": 0.11785714285714285,
       "hq": true
     }
   ],
@@ -269,7 +269,7 @@
       "name": "Los Angeles, CA",
       "lon": -118.11069842078884,
       "lat": 34.104931588361204,
-      "count": 674
+      "count": 676
     },
     {
       "name": "CA",
@@ -279,9 +279,9 @@
     },
     {
       "name": "New York, NY",
-      "lon": -73.98876579512175,
-      "lat": 40.745483127001584,
-      "count": 182
+      "lon": -73.96688935772339,
+      "lat": 40.74572320768906,
+      "count": 183
     },
     {
       "name": "San Francisco, CA",
@@ -785,6 +785,13 @@
     }
   ],
   "todayPosts": [
+    {
+      "rem": "Jessica Hernandez",
+      "venue": "Best Buy",
+      "client": "Protos Security",
+      "job": "Armed Protos Best Buy Charleston",
+      "city": "Salt Lake City"
+    },
     {
       "rem": "Mivonta Fulwood",
       "venue": "Warner Bros Studios",
@@ -1414,20 +1421,20 @@
       "name": "Chris Estrada",
       "office": "Los Angeles",
       "color": "#E8B44A",
-      "events30": 51,
-      "career": 2608,
+      "events30": 52,
+      "career": 2610,
       "recent": [
+        {
+          "name": "Los Angeles Lakers vs Denver Nuggets LA Live",
+          "meta": "DEC 23"
+        },
+        {
+          "name": "Los Angeles Lakers vs Denver Nuggets",
+          "meta": "DEC 23"
+        },
         {
           "name": "Los Angeles Lakers vs Indiana Pacers LA Live",
           "meta": "DEC 21"
-        },
-        {
-          "name": "Los Angeles Lakers vs Indiana Pacers",
-          "meta": "DEC 21"
-        },
-        {
-          "name": "Disney on Ice",
-          "meta": "DEC 20"
         }
       ]
     },
@@ -1435,9 +1442,13 @@
       "name": "Tony D’Gracia",
       "office": "New York",
       "color": "#E8B44A",
-      "events30": 38,
+      "events30": 39,
       "career": 511,
       "recent": [
+        {
+          "name": "Porters on the Lane NY x Ugly Sweater Night 2026",
+          "meta": "DEC 23"
+        },
         {
           "name": "Goadome Kickback - 12.20 NYC",
           "meta": "DEC 20"
@@ -1445,10 +1456,6 @@
         {
           "name": "12.20 - Plus 1 NYC",
           "meta": "DEC 20"
-        },
-        {
-          "name": "12.18 48 Wall St",
-          "meta": "DEC 18"
         }
       ]
     },
@@ -1456,7 +1463,7 @@
       "name": "Mathias Gibson",
       "office": "Northern California",
       "color": "#E8B44A",
-      "events30": 25,
+      "events30": 23,
       "career": 383,
       "recent": [
         {
@@ -1498,7 +1505,7 @@
       "name": "Jessica Hernandez",
       "office": "JRM-Nevada",
       "color": "#E8B44A",
-      "events30": 13,
+      "events30": 12,
       "career": 355,
       "recent": [
         {
@@ -1714,11 +1721,11 @@
     "<b>Armed Protos Best Buy Charleston</b> · Best Buy",
     "<b>UFC 335</b> · T mobile Arena",
     "<b>A Current Affair</b> · 860 S Los Angeles St, 11th Floor, Los Angeles CA 90014",
+    "<b>Porters on the Lane NY x Ugly Sweater Night 2026</b> · Porters on the Lane",
     "<b>GG Golden Eve</b> · Beverly Hilton Hotel",
     "<b>Jack&#39;s</b> · Jack&#39;s Restaurant",
     "<b>NPU-Sumo</b> · Palace of Fine Arts San Francisco",
-    "<b>Amazon Project Hail Mary FYC Screening Q&amp;A</b> · Riviera Theater",
-    "<b>Protos AZ Amazon guard 2</b> · Amazon Fulfillment Center SAZ1"
+    "<b>Amazon Project Hail Mary FYC Screening Q&amp;A</b> · Riviera Theater"
   ],
   "linkedin": [
     {
