@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-23T23:00:11.716Z",
-  "commit": "50f36c8",
+  "generatedAt": "2026-12-24T03:18:49.985Z",
+  "commit": "47397a4",
   "callouts": [
     {
       "byline": "“If you’re the smartest person in the room, you are in the wrong room”",
@@ -203,7 +203,7 @@
     "events30": 192,
     "guards30": 890,
     "citiesYTD": 126,
-    "upcoming30": 41,
+    "upcoming30": 43,
     "perDay": 7.30812324929972
   },
   "heatPoints": [
@@ -800,13 +800,6 @@
       "city": "Burbank"
     },
     {
-      "rem": "Miguel Ruezga",
-      "venue": "El Segundo",
-      "client": "City of El Segundo",
-      "job": "Candy Cane Lane 2026",
-      "city": "El Segundo"
-    },
-    {
       "rem": "Kyle Crowther",
       "venue": "Amazon Fulfillment Center SAZ1",
       "client": "Protos Security",
@@ -874,13 +867,6 @@
       "venue": "Liberty Station-SD",
       "client": "Swiss Xmas INC",
       "job": "Swiss Holiday Market-SD",
-      "city": ""
-    },
-    {
-      "rem": "Sean McKillop",
-      "venue": "Pop up store ",
-      "client": "siegelmanstable",
-      "job": "Pop-Up Store ",
       "city": ""
     },
     {
