@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-25T13:52:27.436Z",
-  "commit": "bc65800",
+  "generatedAt": "2026-12-25T19:52:15.466Z",
+  "commit": "dd96411",
   "callouts": [
     {
       "byline": "“If you’re the smartest person in the room, you are in the wrong room”",
@@ -199,12 +199,12 @@
     }
   ],
   "metrics": {
-    "eventsYTD": 2611,
-    "events30": 190,
+    "eventsYTD": 2612,
+    "events30": 191,
     "guards30": 890,
     "citiesYTD": 126,
-    "upcoming30": 43,
-    "perDay": 7.272980501392758
+    "upcoming30": 44,
+    "perDay": 7.275766016713092
   },
   "heatPoints": [
     {
@@ -259,8 +259,8 @@
       "name": "National Ops",
       "lon": -98.5,
       "lat": 39,
-      "ev": 165,
-      "w": 0.11768901569186876,
+      "ev": 166,
+      "w": 0.11840228245363767,
       "hq": true
     }
   ],
@@ -631,7 +631,7 @@
       "name": "Western Europe",
       "lon": 5,
       "lat": 48,
-      "ev": 9
+      "ev": 10
     },
     {
       "name": "India",
@@ -832,6 +832,13 @@
       "venue": "Personal Residence",
       "client": "Blake Paris",
       "job": "Atherton RST Coverage",
+      "city": ""
+    },
+    {
+      "rem": "Sean McKillop",
+      "venue": "Barcelona, Spain",
+      "client": "Linux Foundation",
+      "job": "KubeCon + CNC EU 2027 (Consulting)",
       "city": ""
     },
     {
@@ -1471,7 +1478,7 @@
       "office": "Los Angeles",
       "color": "#E8B44A",
       "events30": 14,
-      "career": 350,
+      "career": 351,
       "recent": [
         {
           "name": "Beverly Hilton ",
