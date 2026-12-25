@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-24T23:29:03.128Z",
-  "commit": "dcc9bef",
+  "generatedAt": "2026-12-25T06:06:25.190Z",
+  "commit": "faf8eb8",
   "callouts": [
     {
       "byline": "“If you’re the smartest person in the room, you are in the wrong room”",
@@ -199,19 +199,19 @@
     }
   ],
   "metrics": {
-    "eventsYTD": 2609,
-    "events30": 192,
+    "eventsYTD": 2611,
+    "events30": 190,
     "guards30": 890,
     "citiesYTD": 126,
-    "upcoming30": 44,
-    "perDay": 7.287709497206704
+    "upcoming30": 43,
+    "perDay": 7.293296089385475
   },
   "heatPoints": [
     {
       "name": "Los Angeles",
       "lon": -118.24,
       "lat": 34.05,
-      "ev": 1400,
+      "ev": 1402,
       "w": 1,
       "hq": true
     },
@@ -220,7 +220,7 @@
       "lon": -115.14,
       "lat": 36.17,
       "ev": 131,
-      "w": 0.09357142857142857,
+      "w": 0.09343794579172611,
       "hq": false
     },
     {
@@ -228,7 +228,7 @@
       "lon": -86.78,
       "lat": 36.16,
       "ev": 121,
-      "w": 0.08642857142857142,
+      "w": 0.08630527817403709,
       "hq": false
     },
     {
@@ -236,7 +236,7 @@
       "lon": -74,
       "lat": 40.71,
       "ev": 308,
-      "w": 0.22,
+      "w": 0.21968616262482168,
       "hq": false
     },
     {
@@ -244,7 +244,7 @@
       "lon": -96.8,
       "lat": 32.78,
       "ev": 155,
-      "w": 0.11071428571428571,
+      "w": 0.11055634807417974,
       "hq": false
     },
     {
@@ -252,7 +252,7 @@
       "lon": -111.89,
       "lat": 40.76,
       "ev": 50,
-      "w": 0.03571428571428571,
+      "w": 0.03566333808844508,
       "hq": false
     },
     {
@@ -260,7 +260,7 @@
       "lon": -98.5,
       "lat": 39,
       "ev": 165,
-      "w": 0.11785714285714285,
+      "w": 0.11768901569186876,
       "hq": true
     }
   ],
@@ -269,7 +269,7 @@
       "name": "Los Angeles, CA",
       "lon": -118.11069842078884,
       "lat": 34.104931588361204,
-      "count": 676
+      "count": 678
     },
     {
       "name": "CA",
@@ -1407,20 +1407,20 @@
       "name": "Chris Estrada",
       "office": "Los Angeles",
       "color": "#E8B44A",
-      "events30": 52,
+      "events30": 54,
       "career": 2610,
       "recent": [
         {
+          "name": "Los Angeles Lakers vs Philidelphia 76ers",
+          "meta": "DEC 25"
+        },
+        {
+          "name": "Los Angeles Lakers vs Philidelphia 76ers LA Live",
+          "meta": "DEC 25"
+        },
+        {
           "name": "Los Angeles Lakers vs Denver Nuggets LA Live",
           "meta": "DEC 23"
-        },
-        {
-          "name": "Los Angeles Lakers vs Denver Nuggets",
-          "meta": "DEC 23"
-        },
-        {
-          "name": "Los Angeles Lakers vs Indiana Pacers LA Live",
-          "meta": "DEC 21"
         }
       ]
     },
@@ -1470,7 +1470,7 @@
       "name": "Alejandra Ruezga",
       "office": "Los Angeles",
       "color": "#E8B44A",
-      "events30": 15,
+      "events30": 14,
       "career": 350,
       "recent": [
         {
@@ -1700,7 +1700,6 @@
     "<b>Art of Elysium Heaven </b> · Chaplin Recording Studios ",
     "<b>Chatgpt for small business </b> · Give Hope Studios",
     "<b>12.10 48 Wall St Event 2</b> · 48 Wall Street",
-    "<b>Private Event BH </b> · Beverly Hills Hotel",
     "<b>Amazon Project Hail Mary LACMA</b> · Culver Theater",
     "<b>Amazon All Guild Screening </b> · Directors Guild of America [DGA]",
     "<b>Disney on Ice</b> · Crypto.com Arena",
@@ -1711,7 +1710,8 @@
     "<b>GG Golden Eve</b> · Beverly Hilton Hotel",
     "<b>Jack&#39;s</b> · Jack&#39;s Restaurant",
     "<b>NPU-Sumo</b> · Palace of Fine Arts San Francisco",
-    "<b>Amazon Project Hail Mary FYC Screening Q&amp;A</b> · Riviera Theater"
+    "<b>Amazon Project Hail Mary FYC Screening Q&amp;A</b> · Riviera Theater",
+    "<b>Protos AZ Amazon guard 2</b> · Amazon Fulfillment Center SAZ1"
   ],
   "linkedin": [
     {
