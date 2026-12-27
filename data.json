@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-26T21:53:50.217Z",
-  "commit": "46502d6",
+  "generatedAt": "2026-12-27T01:32:03.954Z",
+  "commit": "5d95dea",
   "callouts": [
     {
       "byline": "“If you’re the smartest person in the room, you are in the wrong room”",
@@ -199,19 +199,19 @@
     }
   ],
   "metrics": {
-    "eventsYTD": 2615,
-    "events30": 194,
-    "guards30": 1115,
+    "eventsYTD": 2618,
+    "events30": 196,
+    "guards30": 1144,
     "citiesYTD": 126,
-    "upcoming30": 41,
-    "perDay": 7.263888888888889
+    "upcoming30": 38,
+    "perDay": 7.272222222222222
   },
   "heatPoints": [
     {
       "name": "Los Angeles",
       "lon": -118.24,
       "lat": 34.05,
-      "ev": 1405,
+      "ev": 1408,
       "w": 1,
       "hq": true
     },
@@ -220,7 +220,7 @@
       "lon": -115.14,
       "lat": 36.17,
       "ev": 131,
-      "w": 0.09323843416370106,
+      "w": 0.09303977272727272,
       "hq": false
     },
     {
@@ -228,7 +228,7 @@
       "lon": -86.78,
       "lat": 36.16,
       "ev": 121,
-      "w": 0.08612099644128114,
+      "w": 0.0859375,
       "hq": false
     },
     {
@@ -236,7 +236,7 @@
       "lon": -74,
       "lat": 40.71,
       "ev": 308,
-      "w": 0.21921708185053382,
+      "w": 0.21875,
       "hq": false
     },
     {
@@ -244,7 +244,7 @@
       "lon": -96.8,
       "lat": 32.78,
       "ev": 155,
-      "w": 0.1103202846975089,
+      "w": 0.11008522727272728,
       "hq": false
     },
     {
@@ -252,7 +252,7 @@
       "lon": -111.89,
       "lat": 40.76,
       "ev": 50,
-      "w": 0.03558718861209965,
+      "w": 0.03551136363636364,
       "hq": false
     },
     {
@@ -260,7 +260,7 @@
       "lon": -98.5,
       "lat": 39,
       "ev": 166,
-      "w": 0.11814946619217082,
+      "w": 0.11789772727272728,
       "hq": true
     }
   ],
@@ -269,7 +269,7 @@
       "name": "Los Angeles, CA",
       "lon": -118.11069842078884,
       "lat": 34.104931588361204,
-      "count": 680
+      "count": 682
     },
     {
       "name": "CA",
@@ -311,7 +311,7 @@
       "name": "Beverly Hills, CA",
       "lon": -118.39942955430068,
       "lat": 34.0690255723574,
-      "count": 70
+      "count": 71
     },
     {
       "name": "Hollywood, CA",
@@ -785,6 +785,13 @@
     }
   ],
   "todayPosts": [
+    {
+      "rem": "Chris Estrada",
+      "venue": "Beverly Hilton Hotel",
+      "client": "Dick Clark Productions",
+      "job": "84th Golden Globes 2027",
+      "city": "Beverly Hills"
+    },
     {
       "rem": "Jessica Hernandez",
       "venue": "Best Buy",
@@ -1414,19 +1421,19 @@
       "name": "Chris Estrada",
       "office": "Los Angeles",
       "color": "#E8B44A",
-      "events30": 57,
+      "events30": 59,
       "career": 2610,
       "recent": [
         {
+          "name": "Los Angeles Lakers vs Memphis Grizzlies",
+          "meta": "DEC 27"
+        },
+        {
+          "name": "Los Angeles Lakers vs Memphis Grizzlies LA Live",
+          "meta": "DEC 27"
+        },
+        {
           "name": "Los Angeles Kings vs Utah Mammoth LA Live",
-          "meta": "DEC 26"
-        },
-        {
-          "name": "Los Angeles Kings vs Utah Mammoth",
-          "meta": "DEC 26"
-        },
-        {
-          "name": "84th Golden Globes 2027",
           "meta": "DEC 26"
         }
       ]
@@ -1435,7 +1442,7 @@
       "name": "Tony D’Gracia",
       "office": "New York",
       "color": "#E8B44A",
-      "events30": 40,
+      "events30": 39,
       "career": 512,
       "recent": [
         {
@@ -1477,9 +1484,13 @@
       "name": "Alejandra Ruezga",
       "office": "Los Angeles",
       "color": "#E8B44A",
-      "events30": 14,
+      "events30": 15,
       "career": 351,
       "recent": [
+        {
+          "name": "Beverly Hilton Valet Escort",
+          "meta": "DEC 27"
+        },
         {
           "name": "Beverly Hilton ",
           "meta": "DEC 20"
@@ -1487,10 +1498,6 @@
         {
           "name": "TVA Behemoth Screening",
           "meta": "DEC 13"
-        },
-        {
-          "name": "TVA I Play Rocky Screening",
-          "meta": "DEC 12"
         }
       ]
     },
