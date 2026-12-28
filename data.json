@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-28T08:11:13.115Z",
-  "commit": "a6ab4f0",
+  "generatedAt": "2026-12-28T19:05:48.309Z",
+  "commit": "90f9b2c",
   "callouts": [
     {
       "byline": "“If you’re the smartest person in the room, you are in the wrong room”",
@@ -203,8 +203,8 @@
     "events30": 193,
     "guards30": 1111,
     "citiesYTD": 126,
-    "upcoming30": 40,
-    "perDay": 7.254847645429363
+    "upcoming30": 41,
+    "perDay": 7.234806629834254
   },
   "heatPoints": [
     {
