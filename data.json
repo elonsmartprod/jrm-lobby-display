@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-27T20:43:00.529Z",
-  "commit": "e68909b",
+  "generatedAt": "2026-12-28T01:09:46.348Z",
+  "commit": "23028ab",
   "callouts": [
     {
       "byline": "“If you’re the smartest person in the room, you are in the wrong room”",
@@ -200,10 +200,10 @@
   ],
   "metrics": {
     "eventsYTD": 2618,
-    "events30": 196,
-    "guards30": 1144,
+    "events30": 193,
+    "guards30": 1111,
     "citiesYTD": 126,
-    "upcoming30": 38,
+    "upcoming30": 40,
     "perDay": 7.252077562326869
   },
   "heatPoints": [
@@ -786,6 +786,13 @@
   ],
   "todayPosts": [
     {
+      "rem": "Alejandra Ruezga",
+      "venue": "Beverly Hilton Hotel",
+      "client": "The Beverly Hilton",
+      "job": "Beverly Hilton Valet Escort",
+      "city": "Beverly Hills"
+    },
+    {
       "rem": "Chris Estrada",
       "venue": "Beverly Hilton Hotel",
       "client": "Dick Clark Productions",
@@ -854,13 +861,6 @@
       "client": "Mata Hari House",
       "job": "MHH December ",
       "city": "Dallas"
-    },
-    {
-      "rem": "Ryan McKillop",
-      "venue": "LA Live",
-      "client": "AEG",
-      "job": "La Live Events 11.23-11.29",
-      "city": "Los Angeles"
     },
     {
       "rem": "Andy Sanders",
@@ -1421,7 +1421,7 @@
       "name": "Chris Estrada",
       "office": "Los Angeles",
       "color": "#E8B44A",
-      "events30": 59,
+      "events30": 58,
       "career": 2610,
       "recent": [
         {
@@ -1484,7 +1484,7 @@
       "name": "Alejandra Ruezga",
       "office": "Los Angeles",
       "color": "#E8B44A",
-      "events30": 15,
+      "events30": 14,
       "career": 351,
       "recent": [
         {
@@ -1607,6 +1607,15 @@
     },
     {
       "client": "The Recording Academy",
+      "title": "69th Grammys 2027",
+      "venue": "Crypto.com Arena · Los Angeles",
+      "badges": [
+        "Awards Show"
+      ],
+      "upcoming": true
+    },
+    {
+      "client": "The Recording Academy",
       "title": "Grammys 2026",
       "venue": "Crypto.com Arena · Los Angeles",
       "badges": [
@@ -1692,15 +1701,6 @@
       "venue": "Los Angeles Convention Center · Los Angeles",
       "badges": [
         "Convention"
-      ],
-      "upcoming": false
-    },
-    {
-      "client": "Delta Center",
-      "title": "Delta Center Renovations",
-      "venue": "Delta Center · Salt Lake City",
-      "badges": [
-        "Other"
       ],
       "upcoming": false
     }
