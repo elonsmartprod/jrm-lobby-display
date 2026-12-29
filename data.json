@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-28T19:05:48.309Z",
-  "commit": "90f9b2c",
+  "generatedAt": "2026-12-29T02:26:34.026Z",
+  "commit": "064930a",
   "callouts": [
     {
       "byline": "“If you’re the smartest person in the room, you are in the wrong room”",
@@ -199,19 +199,19 @@
     }
   ],
   "metrics": {
-    "eventsYTD": 2619,
+    "eventsYTD": 2620,
     "events30": 193,
-    "guards30": 1111,
+    "guards30": 1138,
     "citiesYTD": 126,
     "upcoming30": 41,
-    "perDay": 7.234806629834254
+    "perDay": 7.237569060773481
   },
   "heatPoints": [
     {
       "name": "Los Angeles",
       "lon": -118.24,
       "lat": 34.05,
-      "ev": 1408,
+      "ev": 1409,
       "w": 1,
       "hq": true
     },
@@ -220,7 +220,7 @@
       "lon": -115.14,
       "lat": 36.17,
       "ev": 131,
-      "w": 0.09303977272727272,
+      "w": 0.09297374024130589,
       "hq": false
     },
     {
@@ -228,7 +228,7 @@
       "lon": -86.78,
       "lat": 36.16,
       "ev": 121,
-      "w": 0.0859375,
+      "w": 0.0858765081618169,
       "hq": false
     },
     {
@@ -236,7 +236,7 @@
       "lon": -74,
       "lat": 40.71,
       "ev": 309,
-      "w": 0.21946022727272727,
+      "w": 0.21930447125621008,
       "hq": false
     },
     {
@@ -244,7 +244,7 @@
       "lon": -96.8,
       "lat": 32.78,
       "ev": 155,
-      "w": 0.11008522727272728,
+      "w": 0.11000709723207949,
       "hq": false
     },
     {
@@ -252,7 +252,7 @@
       "lon": -111.89,
       "lat": 40.76,
       "ev": 50,
-      "w": 0.03551136363636364,
+      "w": 0.035486160397444996,
       "hq": false
     },
     {
@@ -260,7 +260,7 @@
       "lon": -98.5,
       "lat": 39,
       "ev": 166,
-      "w": 0.11789772727272728,
+      "w": 0.11781405251951739,
       "hq": true
     }
   ],
@@ -269,13 +269,13 @@
       "name": "Los Angeles, CA",
       "lon": -118.11069842078884,
       "lat": 34.104931588361204,
-      "count": 682
+      "count": 684
     },
     {
       "name": "CA",
-      "lon": -119.18561951024627,
-      "lat": 35.17904252250998,
-      "count": 227
+      "lon": -119.19171228882438,
+      "lat": 35.18634758024908,
+      "count": 226
     },
     {
       "name": "New York, NY",
@@ -786,13 +786,6 @@
   ],
   "todayPosts": [
     {
-      "rem": "Alejandra Ruezga",
-      "venue": "Beverly Hilton Hotel",
-      "client": "The Beverly Hilton",
-      "job": "Beverly Hilton Valet Escort",
-      "city": "Beverly Hills"
-    },
-    {
       "rem": "Chris Estrada",
       "venue": "Beverly Hilton Hotel",
       "client": "Dick Clark Productions",
@@ -1036,13 +1029,6 @@
       "client": "Fusion Homeschooling",
       "job": "Fusion Homeschooling",
       "city": "Murfreesboro"
-    },
-    {
-      "rem": "Sevan Ohanians",
-      "venue": "BOBO Thai",
-      "client": "TTFB CA LLC DBA: Yabi Kitchen",
-      "job": "BOBO Thai & Shann Shann - TTFB",
-      "city": ""
     },
     {
       "rem": "Dani Sanchez",
@@ -1421,20 +1407,20 @@
       "name": "Chris Estrada",
       "office": "Los Angeles",
       "color": "#E8B44A",
-      "events30": 58,
+      "events30": 60,
       "career": 2610,
       "recent": [
         {
+          "name": "Los Angeles Lakers vs Houston Rockets LA Live",
+          "meta": "DEC 29"
+        },
+        {
+          "name": "Los Angeles Lakers vs Houston Rockets",
+          "meta": "DEC 29"
+        },
+        {
           "name": "Los Angeles Lakers vs Memphis Grizzlies",
           "meta": "DEC 27"
-        },
-        {
-          "name": "Los Angeles Lakers vs Memphis Grizzlies LA Live",
-          "meta": "DEC 27"
-        },
-        {
-          "name": "Los Angeles Kings vs Utah Mammoth LA Live",
-          "meta": "DEC 26"
         }
       ]
     },
@@ -1463,7 +1449,7 @@
       "name": "Mathias Gibson",
       "office": "Northern California",
       "color": "#E8B44A",
-      "events30": 23,
+      "events30": 22,
       "career": 383,
       "recent": [
         {
@@ -1484,7 +1470,7 @@
       "name": "Alejandra Ruezga",
       "office": "Los Angeles",
       "color": "#E8B44A",
-      "events30": 14,
+      "events30": 13,
       "career": 351,
       "recent": [
         {
@@ -1706,6 +1692,7 @@
     }
   ],
   "ticker": [
+    "<b>Los Angeles Lakers vs Houston Rockets LA Live</b> · LA Live",
     "<b>12.11 48 Wall St</b> · 48 Wall Street",
     "<b>AEG Sam Barber</b> · Theater at Virgin Hotel-JRM NV",
     "<b>Amazon Carrie SAG Screening</b> · Meryl Streep Center for Performing Arts",
@@ -1724,8 +1711,7 @@
     "<b>GG Golden Eve</b> · Beverly Hilton Hotel",
     "<b>Jack&#39;s</b> · Jack&#39;s Restaurant",
     "<b>NPU-Sumo</b> · Palace of Fine Arts San Francisco",
-    "<b>Amazon Project Hail Mary FYC Screening Q&amp;A</b> · Riviera Theater",
-    "<b>Protos AZ Amazon guard 2</b> · Amazon Fulfillment Center SAZ1"
+    "<b>Amazon Project Hail Mary FYC Screening Q&amp;A</b> · Riviera Theater"
   ],
   "linkedin": [
     {
