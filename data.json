@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-29T11:03:50.299Z",
-  "commit": "80da60c",
+  "generatedAt": "2026-12-29T18:52:10.446Z",
+  "commit": "7cc3bc8",
   "callouts": [
     {
       "byline": "“If you’re the smartest person in the room, you are in the wrong room”",
@@ -203,8 +203,8 @@
     "events30": 193,
     "guards30": 1138,
     "citiesYTD": 126,
-    "upcoming30": 41,
-    "perDay": 7.237569060773481
+    "upcoming30": 40,
+    "perDay": 7.21763085399449
   },
   "heatPoints": [
     {
@@ -321,9 +321,9 @@
     },
     {
       "name": "NY",
-      "lon": -74.02412364930491,
-      "lat": 40.76235610293022,
-      "count": 48
+      "lon": -74.07225226779828,
+      "lat": 40.801339920257824,
+      "count": 49
     },
     {
       "name": "Culver City, CA",
@@ -1429,7 +1429,7 @@
       "office": "New York",
       "color": "#E8B44A",
       "events30": 39,
-      "career": 513,
+      "career": 514,
       "recent": [
         {
           "name": "Porters on the Lane NY x Ugly Sweater Night 2026",
