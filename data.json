@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-29T18:52:10.446Z",
-  "commit": "7cc3bc8",
+  "generatedAt": "2026-12-30T00:42:01.512Z",
+  "commit": "25d655c",
   "callouts": [
     {
       "byline": "“If you’re the smartest person in the room, you are in the wrong room”",
@@ -199,19 +199,19 @@
     }
   ],
   "metrics": {
-    "eventsYTD": 2620,
+    "eventsYTD": 2623,
     "events30": 193,
-    "guards30": 1138,
+    "guards30": 1164,
     "citiesYTD": 126,
-    "upcoming30": 40,
-    "perDay": 7.21763085399449
+    "upcoming30": 38,
+    "perDay": 7.225895316804408
   },
   "heatPoints": [
     {
       "name": "Los Angeles",
       "lon": -118.24,
       "lat": 34.05,
-      "ev": 1409,
+      "ev": 1411,
       "w": 1,
       "hq": true
     },
@@ -220,7 +220,7 @@
       "lon": -115.14,
       "lat": 36.17,
       "ev": 131,
-      "w": 0.09297374024130589,
+      "w": 0.09284195605953224,
       "hq": false
     },
     {
@@ -228,7 +228,7 @@
       "lon": -86.78,
       "lat": 36.16,
       "ev": 121,
-      "w": 0.0858765081618169,
+      "w": 0.08575478384124734,
       "hq": false
     },
     {
@@ -236,7 +236,7 @@
       "lon": -74,
       "lat": 40.71,
       "ev": 309,
-      "w": 0.21930447125621008,
+      "w": 0.21899362154500354,
       "hq": false
     },
     {
@@ -244,7 +244,7 @@
       "lon": -96.8,
       "lat": 32.78,
       "ev": 155,
-      "w": 0.11000709723207949,
+      "w": 0.10985116938341602,
       "hq": false
     },
     {
@@ -252,7 +252,7 @@
       "lon": -111.89,
       "lat": 40.76,
       "ev": 50,
-      "w": 0.035486160397444996,
+      "w": 0.03543586109142452,
       "hq": false
     },
     {
@@ -260,7 +260,7 @@
       "lon": -98.5,
       "lat": 39,
       "ev": 166,
-      "w": 0.11781405251951739,
+      "w": 0.11764705882352941,
       "hq": true
     }
   ],
@@ -269,7 +269,7 @@
       "name": "Los Angeles, CA",
       "lon": -118.11069842078884,
       "lat": 34.104931588361204,
-      "count": 684
+      "count": 686
     },
     {
       "name": "CA",
@@ -1407,20 +1407,20 @@
       "name": "Chris Estrada",
       "office": "Los Angeles",
       "color": "#E8B44A",
-      "events30": 60,
+      "events30": 62,
       "career": 2610,
       "recent": [
         {
+          "name": "Los Angeles Kings vs Toronto Maple Leafs",
+          "meta": "DEC 30"
+        },
+        {
+          "name": "Los Angeles Kings vs Toronto Maple Leafs LA Live",
+          "meta": "DEC 30"
+        },
+        {
           "name": "Los Angeles Lakers vs Houston Rockets LA Live",
           "meta": "DEC 29"
-        },
-        {
-          "name": "Los Angeles Lakers vs Houston Rockets",
-          "meta": "DEC 29"
-        },
-        {
-          "name": "Los Angeles Lakers vs Memphis Grizzlies",
-          "meta": "DEC 27"
         }
       ]
     },
@@ -1428,7 +1428,7 @@
       "name": "Tony D’Gracia",
       "office": "New York",
       "color": "#E8B44A",
-      "events30": 39,
+      "events30": 38,
       "career": 514,
       "recent": [
         {
@@ -1492,7 +1492,7 @@
       "office": "JRM-Nevada",
       "color": "#E8B44A",
       "events30": 12,
-      "career": 355,
+      "career": 356,
       "recent": [
         {
           "name": "Armed Protos Best Buy Charleston",
@@ -1593,15 +1593,6 @@
     },
     {
       "client": "The Recording Academy",
-      "title": "69th Grammys 2027",
-      "venue": "Crypto.com Arena · Los Angeles",
-      "badges": [
-        "Awards Show"
-      ],
-      "upcoming": true
-    },
-    {
-      "client": "The Recording Academy",
       "title": "Grammys 2026",
       "venue": "Crypto.com Arena · Los Angeles",
       "badges": [
@@ -1687,6 +1678,15 @@
       "venue": "Los Angeles Convention Center · Los Angeles",
       "badges": [
         "Convention"
+      ],
+      "upcoming": false
+    },
+    {
+      "client": "Delta Center",
+      "title": "Delta Center Renovations",
+      "venue": "Delta Center · Salt Lake City",
+      "badges": [
+        "Other"
       ],
       "upcoming": false
     }
