@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-30T00:42:01.512Z",
-  "commit": "25d655c",
+  "generatedAt": "2026-12-30T07:56:43.546Z",
+  "commit": "aec5470",
   "callouts": [
     {
       "byline": "“If you’re the smartest person in the room, you are in the wrong room”",
@@ -203,7 +203,7 @@
     "events30": 193,
     "guards30": 1164,
     "citiesYTD": 126,
-    "upcoming30": 38,
+    "upcoming30": 51,
     "perDay": 7.225895316804408
   },
   "heatPoints": [
@@ -1408,7 +1408,7 @@
       "office": "Los Angeles",
       "color": "#E8B44A",
       "events30": 62,
-      "career": 2610,
+      "career": 2622,
       "recent": [
         {
           "name": "Los Angeles Kings vs Toronto Maple Leafs",
