@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-30T22:08:31.297Z",
-  "commit": "24ca942",
+  "generatedAt": "2026-12-31T02:45:26.420Z",
+  "commit": "554dc57",
   "callouts": [
     {
       "byline": "“If you’re the smartest person in the room, you are in the wrong room”",
@@ -199,12 +199,12 @@
     }
   ],
   "metrics": {
-    "eventsYTD": 2622,
-    "events30": 193,
-    "guards30": 1164,
+    "eventsYTD": 2625,
+    "events30": 187,
+    "guards30": 1195,
     "citiesYTD": 126,
-    "upcoming30": 52,
-    "perDay": 7.2032967032967035
+    "upcoming30": 51,
+    "perDay": 7.211538461538462
   },
   "heatPoints": [
     {
@@ -235,8 +235,8 @@
       "name": "New York",
       "lon": -74,
       "lat": 40.71,
-      "ev": 309,
-      "w": 0.21899362154500354,
+      "ev": 310,
+      "w": 0.21970233876683204,
       "hq": false
     },
     {
@@ -251,8 +251,8 @@
       "name": "Utah",
       "lon": -111.89,
       "lat": 40.76,
-      "ev": 50,
-      "w": 0.03543586109142452,
+      "ev": 51,
+      "w": 0.03614457831325301,
       "hq": false
     },
     {
@@ -365,7 +365,7 @@
       "name": "Salt Lake City, UT",
       "lon": -111.8995628295795,
       "lat": 40.7515582941185,
-      "count": 17
+      "count": 18
     },
     {
       "name": "AZ",
@@ -785,6 +785,13 @@
     }
   ],
   "todayPosts": [
+    {
+      "rem": "Kyle Crowther",
+      "venue": "Phoenix Speedway",
+      "client": "Relentless Beats",
+      "job": "Decadence 2026",
+      "city": ""
+    },
     {
       "rem": "Chris Estrada",
       "venue": "Beverly Hilton Hotel",
@@ -1407,7 +1414,7 @@
       "name": "Chris Estrada",
       "office": "Los Angeles",
       "color": "#E8B44A",
-      "events30": 62,
+      "events30": 61,
       "career": 2622,
       "recent": [
         {
@@ -1432,16 +1439,16 @@
       "career": 515,
       "recent": [
         {
+          "name": "Stranger Than NYE 2026",
+          "meta": "DEC 31"
+        },
+        {
           "name": "Porters on the Lane NY x Ugly Sweater Night 2026",
           "meta": "DEC 23"
         },
         {
           "name": "12.23 48 Wall St",
           "meta": "DEC 23"
-        },
-        {
-          "name": "Goadome Kickback - 12.20 NYC",
-          "meta": "DEC 20"
         }
       ]
     },
@@ -1467,27 +1474,6 @@
       ]
     },
     {
-      "name": "Alejandra Ruezga",
-      "office": "Los Angeles",
-      "color": "#E8B44A",
-      "events30": 13,
-      "career": 351,
-      "recent": [
-        {
-          "name": "Beverly Hilton Valet Escort",
-          "meta": "DEC 27"
-        },
-        {
-          "name": "Beverly Hilton ",
-          "meta": "DEC 20"
-        },
-        {
-          "name": "TVA Behemoth Screening",
-          "meta": "DEC 13"
-        }
-      ]
-    },
-    {
       "name": "Jessica Hernandez",
       "office": "JRM-Nevada",
       "color": "#E8B44A",
@@ -1505,6 +1491,27 @@
         {
           "name": "Adobe Dinner",
           "meta": "DEC 15"
+        }
+      ]
+    },
+    {
+      "name": "Alejandra Ruezga",
+      "office": "Los Angeles",
+      "color": "#E8B44A",
+      "events30": 12,
+      "career": 353,
+      "recent": [
+        {
+          "name": "Beverly Hilton Valet Escort",
+          "meta": "DEC 27"
+        },
+        {
+          "name": "Beverly Hilton ",
+          "meta": "DEC 20"
+        },
+        {
+          "name": "TVA Behemoth Screening",
+          "meta": "DEC 13"
         }
       ]
     }
