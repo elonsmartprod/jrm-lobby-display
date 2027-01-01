@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-31T18:49:11.375Z",
-  "commit": "2d1a5cd",
+  "generatedAt": "2027-01-01T00:41:14.642Z",
+  "commit": "a838e7c",
   "callouts": [
     {
       "byline": "“If you’re the smartest person in the room, you are in the wrong room”",
@@ -199,459 +199,25 @@
     }
   ],
   "metrics": {
-    "eventsYTD": 2621,
-    "events30": 183,
-    "guards30": 1170,
-    "citiesYTD": 126,
-    "upcoming30": 51,
-    "perDay": 7.1808219178082195
+    "eventsYTD": 1,
+    "events30": 174,
+    "guards30": 1168,
+    "citiesYTD": 0,
+    "upcoming30": 50,
+    "perDay": 1
   },
   "heatPoints": [
-    {
-      "name": "Los Angeles",
-      "lon": -118.24,
-      "lat": 34.05,
-      "ev": 1406,
-      "w": 1,
-      "hq": true
-    },
-    {
-      "name": "JRM-Nevada",
-      "lon": -115.14,
-      "lat": 36.17,
-      "ev": 131,
-      "w": 0.09317211948790896,
-      "hq": false
-    },
-    {
-      "name": "Tennessee",
-      "lon": -86.78,
-      "lat": 36.16,
-      "ev": 121,
-      "w": 0.0860597439544808,
-      "hq": false
-    },
     {
       "name": "New York",
       "lon": -74,
       "lat": 40.71,
-      "ev": 310,
-      "w": 0.22048364153627312,
+      "ev": 1,
+      "w": 1,
       "hq": false
-    },
-    {
-      "name": "Texas",
-      "lon": -96.8,
-      "lat": 32.78,
-      "ev": 156,
-      "w": 0.11095305832147938,
-      "hq": false
-    },
-    {
-      "name": "Utah",
-      "lon": -111.89,
-      "lat": 40.76,
-      "ev": 51,
-      "w": 0.03627311522048364,
-      "hq": false
-    },
-    {
-      "name": "National Ops",
-      "lon": -98.5,
-      "lat": 39,
-      "ev": 165,
-      "w": 0.11735419630156473,
-      "hq": true
     }
   ],
-  "venuePoints": [
-    {
-      "name": "Los Angeles, CA",
-      "lon": -118.11069842078884,
-      "lat": 34.104931588361204,
-      "count": 682
-    },
-    {
-      "name": "CA",
-      "lon": -119.19171228882438,
-      "lat": 35.18634758024908,
-      "count": 226
-    },
-    {
-      "name": "New York, NY",
-      "lon": -73.96688935772339,
-      "lat": 40.74572320768906,
-      "count": 184
-    },
-    {
-      "name": "San Francisco, CA",
-      "lon": -122.42224125590009,
-      "lat": 37.785273194149944,
-      "count": 124
-    },
-    {
-      "name": "North Hollywood, CA",
-      "lon": -118.36944295148434,
-      "lat": 34.159013862523665,
-      "count": 118
-    },
-    {
-      "name": "West Hollywood, CA",
-      "lon": -118.37853106126049,
-      "lat": 34.09040786705444,
-      "count": 115
-    },
-    {
-      "name": "Las Vegas, NV",
-      "lon": -115.16222541517563,
-      "lat": 36.114472131987874,
-      "count": 107
-    },
-    {
-      "name": "Beverly Hills, CA",
-      "lon": -118.39942955430068,
-      "lat": 34.0690255723574,
-      "count": 71
-    },
-    {
-      "name": "Hollywood, CA",
-      "lon": -118.33211157488566,
-      "lat": 34.09791585225384,
-      "count": 63
-    },
-    {
-      "name": "NY",
-      "lon": -74.07369242408004,
-      "lat": 40.80299134367548,
-      "count": 48
-    },
-    {
-      "name": "Culver City, CA",
-      "lon": -118.39045209121825,
-      "lat": 34.0242194781745,
-      "count": 43
-    },
-    {
-      "name": "Hollywood Hills, CA",
-      "lon": -118.3377778,
-      "lat": 34.1077778,
-      "count": 31
-    },
-    {
-      "name": "NV",
-      "lon": -115.1758139913975,
-      "lat": 36.13707675234435,
-      "count": 25
-    },
-    {
-      "name": "Nashville, TN",
-      "lon": -86.74030137103777,
-      "lat": 36.111977533596374,
-      "count": 22
-    },
-    {
-      "name": "Dallas, TX",
-      "lon": -96.81287502993499,
-      "lat": 32.81022255984226,
-      "count": 21
-    },
-    {
-      "name": "Santa Monica, CA",
-      "lon": -118.4854448929786,
-      "lat": 34.01745831092539,
-      "count": 21
-    },
-    {
-      "name": "Salt Lake City, UT",
-      "lon": -111.8995628295795,
-      "lat": 40.7515582941185,
-      "count": 18
-    },
-    {
-      "name": "AZ",
-      "lon": -112.811312407034,
-      "lat": 33.586001029778004,
-      "count": 15
-    },
-    {
-      "name": "Century City, CA",
-      "lon": -118.41705353333333,
-      "lat": 34.0562655,
-      "count": 14
-    },
-    {
-      "name": "UT",
-      "lon": -111.8780083356106,
-      "lat": 40.67293991997084,
-      "count": 14
-    },
-    {
-      "name": "Brooklyn, NY",
-      "lon": -73.97333512,
-      "lat": 40.702581959999996,
-      "count": 13
-    },
-    {
-      "name": "Chicago, IL",
-      "lon": -87.65043818176079,
-      "lat": 41.8908769600975,
-      "count": 12
-    },
-    {
-      "name": "TN",
-      "lon": -86.80716488607754,
-      "lat": 36.080014204023364,
-      "count": 11
-    },
-    {
-      "name": "FL",
-      "lon": -80.87341999108062,
-      "lat": 26.47966823730246,
-      "count": 11
-    },
-    {
-      "name": "Houston, TX",
-      "lon": -95.36001309999999,
-      "lat": 29.751439433333335,
-      "count": 9
-    },
-    {
-      "name": "Miami, FL",
-      "lon": -80.15913806977244,
-      "lat": 25.800135794700115,
-      "count": 9
-    },
-    {
-      "name": "Seattle, WA",
-      "lon": -122.330826425,
-      "lat": 47.6140752375,
-      "count": 8
-    },
-    {
-      "name": "San Diego, CA",
-      "lon": -117.17105989752933,
-      "lat": 32.742518380958835,
-      "count": 7
-    },
-    {
-      "name": "Burbank, CA",
-      "lon": -118.32569805,
-      "lat": 34.166707849999995,
-      "count": 6
-    },
-    {
-      "name": "Long Beach, CA",
-      "lon": -118.19101813187,
-      "lat": 33.76556901741066,
-      "count": 6
-    },
-    {
-      "name": "Santa Barbara, CA",
-      "lon": -119.7067795,
-      "lat": 34.4389,
-      "count": 6
-    },
-    {
-      "name": "TX",
-      "lon": -99.81219499032966,
-      "lat": 30.733153450250338,
-      "count": 6
-    },
-    {
-      "name": "Thermal, CA",
-      "lon": -116.2023098,
-      "lat": 33.6485353,
-      "count": 5
-    },
-    {
-      "name": "Malibu, CA",
-      "lon": -118.81201097499999,
-      "lat": 34.0479904,
-      "count": 5
-    },
-    {
-      "name": "Atlanta, GA",
-      "lon": -84.36799646666667,
-      "lat": 33.79154066666666,
-      "count": 5
-    },
-    {
-      "name": "IL",
-      "lon": -87.69935947204,
-      "lat": 41.930248245970596,
-      "count": 5
-    },
-    {
-      "name": "Inglewood, CA",
-      "lon": -118.34024435,
-      "lat": 33.955612900000006,
-      "count": 4
-    },
-    {
-      "name": "Indio, CA",
-      "lon": -116.228001825,
-      "lat": 33.71127635,
-      "count": 4
-    },
-    {
-      "name": "Woodland Hills, CA",
-      "lon": -118.63578993594,
-      "lat": 34.158020018066,
-      "count": 4
-    },
-    {
-      "name": "Denver, CO",
-      "lon": -104.970397377045,
-      "lat": 39.708691521729,
-      "count": 3
-    },
-    {
-      "name": "WA",
-      "lon": -122.02643791509333,
-      "lat": 47.53468454939267,
-      "count": 3
-    },
-    {
-      "name": "DC",
-      "lon": -77.06325418489666,
-      "lat": 38.93279259175633,
-      "count": 3
-    },
-    {
-      "name": "Pasadena, CA",
-      "lon": -104.6818294011085,
-      "lat": 36.2730293705965,
-      "count": 3
-    },
-    {
-      "name": "Philadelphia, PA",
-      "lon": -75.16586395737566,
-      "lat": 39.977081246135,
-      "count": 3
-    },
-    {
-      "name": "Murfreesboro, TN",
-      "lon": -86.41499830000001,
-      "lat": 35.856430450000005,
-      "count": 3
-    },
-    {
-      "name": "Universal City, CA",
-      "lon": -118.352547,
-      "lat": 34.1371163,
-      "count": 3
-    },
-    {
-      "name": "Anaheim, CA",
-      "lon": -117.9196541,
-      "lat": 33.8001266,
-      "count": 3
-    },
-    {
-      "name": "NJ",
-      "lon": -74.52150423538266,
-      "lat": 40.45425749458334,
-      "count": 3
-    },
-    {
-      "name": "VA",
-      "lon": -77.91118441348333,
-      "lat": 38.40360231315133,
-      "count": 3
-    },
-    {
-      "name": "Washington DC, DC",
-      "lon": -77.04713597427,
-      "lat": 38.927391158228,
-      "count": 3
-    },
-    {
-      "name": "MO",
-      "lon": -91.73057834389833,
-      "lat": 38.79731819694734,
-      "count": 3
-    },
-    {
-      "name": "Costa Mesa, CA",
-      "lon": -117.9026252,
-      "lat": 33.6662566,
-      "count": 3
-    },
-    {
-      "name": "Park City, UT",
-      "lon": -111.496941233666,
-      "lat": 40.656708990783,
-      "count": 2
-    },
-    {
-      "name": "Glendale, CA",
-      "lon": -118.28054805,
-      "lat": 34.1530789,
-      "count": 2
-    },
-    {
-      "name": "Baltimore, MD",
-      "lon": -76.62387985000001,
-      "lat": 39.3050409,
-      "count": 2
-    },
-    {
-      "name": "Oakland, CA",
-      "lon": -122.2674687924605,
-      "lat": 37.800773221927,
-      "count": 2
-    },
-    {
-      "name": "SC",
-      "lon": -80.54829694674899,
-      "lat": 33.428787808144506,
-      "count": 2
-    },
-    {
-      "name": "Boston, MA",
-      "lon": -71.07852689999999,
-      "lat": 42.3494563,
-      "count": 2
-    },
-    {
-      "name": "MA",
-      "lon": -71.1149614505275,
-      "lat": 42.359147313630004,
-      "count": 2
-    },
-    {
-      "name": "Henderson, NV",
-      "lon": -115.08555035,
-      "lat": 36.04779575,
-      "count": 2
-    }
-  ],
-  "intlPoints": [
-    {
-      "name": "Western Europe",
-      "lon": 5,
-      "lat": 48,
-      "ev": 10
-    },
-    {
-      "name": "India",
-      "lon": 78,
-      "lat": 22,
-      "ev": 1
-    },
-    {
-      "name": "Canada",
-      "lon": -95,
-      "lat": 56,
-      "ev": 1
-    },
-    {
-      "name": "Caribbean",
-      "lon": -66,
-      "lat": 18,
-      "ev": 1
-    }
-  ],
+  "venuePoints": [],
+  "intlPoints": [],
   "fixedAccounts": [
     {
       "name": "Amazon Fulfillment Center SAZ1",
@@ -787,6 +353,27 @@
   "todayPosts": [
     {
       "rem": "Kyle Crowther",
+      "venue": "Category 10",
+      "client": "Fidelis Academy and Protection Services",
+      "job": "NYE Cat 10",
+      "city": ""
+    },
+    {
+      "rem": "Tony D’Gracia",
+      "venue": "Naval Yards (Brooklyn)",
+      "client": "Stranger Than LLC",
+      "job": "Stranger Than NYE 2026",
+      "city": "Brooklyn"
+    },
+    {
+      "rem": "Patrick J McKillop",
+      "venue": "The Gateway",
+      "client": "Jake Jensen",
+      "job": "The Last Hurrah 2026 NYE",
+      "city": "Salt Lake City"
+    },
+    {
+      "rem": "Kyle Crowther",
       "venue": "Phoenix Speedway",
       "client": "Relentless Beats",
       "job": "Decadence 2026",
@@ -814,59 +401,10 @@
       "city": "Burbank"
     },
     {
-      "rem": "Kyle Crowther",
-      "venue": "Amazon Fulfillment Center SAZ1",
-      "client": "Protos Security",
-      "job": "Protos AZ Amazon Lead ",
-      "city": ""
-    },
-    {
-      "rem": "Kyle Crowther",
-      "venue": "Amazon Fulfillment Center SAZ1",
-      "client": "Protos Security",
-      "job": "Protos AZ Amazon guard 2",
-      "city": ""
-    },
-    {
-      "rem": "Kyle Crowther",
-      "venue": "Amazon Fulfillment Center SAZ1",
-      "client": "Protos Security",
-      "job": "Protos AZ Amazon guard 3 ",
-      "city": ""
-    },
-    {
-      "rem": "Kyle Crowther",
-      "venue": "Amazon Fulfillment Center SAZ1",
-      "client": "Protos Security",
-      "job": "Protos AZ Amazon guard 4",
-      "city": ""
-    },
-    {
-      "rem": "Mathias Gibson",
-      "venue": "Personal Residence",
-      "client": "Blake Paris",
-      "job": "Atherton RST Coverage",
-      "city": ""
-    },
-    {
       "rem": "Sean McKillop",
       "venue": "Barcelona, Spain",
       "client": "Linux Foundation",
       "job": "KubeCon + CNC EU 2027 (Consulting)",
-      "city": ""
-    },
-    {
-      "rem": "Ryan McKillop",
-      "venue": "Mata Hari House ",
-      "client": "Mata Hari House",
-      "job": "MHH December ",
-      "city": "Dallas"
-    },
-    {
-      "rem": "Andy Sanders",
-      "venue": "*New*",
-      "client": "McK Group LLC",
-      "job": "Consulting Services",
       "city": ""
     },
     {
@@ -917,13 +455,6 @@
       "client": "Catamount Constructors",
       "job": "Carvana ",
       "city": ""
-    },
-    {
-      "rem": "Sean McKillop",
-      "venue": "London, UK",
-      "client": "Amazon Studios",
-      "job": "EMEA Amazon Embedded Mgr ",
-      "city": "London"
     },
     {
       "rem": "Jessica Hernandez",
@@ -1045,39 +576,11 @@
       "city": "Santa Monica"
     },
     {
-      "rem": "Chris Estrada",
-      "venue": "The Aster",
-      "client": "The Aster LA",
-      "job": "The Aster LA  Hotel",
-      "city": "Hollywood"
-    },
-    {
       "rem": "Mathias Gibson",
       "venue": "San Francisco",
       "client": "Doyle Security Services Inc.",
       "job": "Doyle x LinkedIn San Francisco",
       "city": "San Francisco"
-    },
-    {
-      "rem": "Chris Estrada",
-      "venue": "Crypto.com Arena",
-      "client": "Crypto.com Arena",
-      "job": "Lakers Tunnel Suites",
-      "city": "Los Angeles"
-    },
-    {
-      "rem": "Chris Estrada",
-      "venue": "Crypto.com Arena",
-      "client": "Crypto.com Arena",
-      "job": "Kings Tunnel Suites",
-      "city": "Los Angeles"
-    },
-    {
-      "rem": "Chris Estrada",
-      "venue": "Crypto.com Arena",
-      "client": "Crypto.com Arena",
-      "job": "Sparks Tunnel Suites",
-      "city": "Los Angeles"
     },
     {
       "rem": "Dani Sanchez",
@@ -1101,13 +604,6 @@
       "city": "Los Angeles"
     },
     {
-      "rem": "Sevan Ohanians",
-      "venue": "Toms Watch Bar",
-      "client": "Tom's Watch Bar Sofi",
-      "job": "Toms Watch Bar SoFi",
-      "city": "Inglewood"
-    },
-    {
       "rem": "Kyle Crowther",
       "venue": "Arizona State Fairgrounds",
       "client": "Crossroads Gun Shows",
@@ -1127,20 +623,6 @@
       "client": "Fashion Nova",
       "job": "Fashion Nova",
       "city": "Beverly Hills"
-    },
-    {
-      "rem": "Tony D’Gracia",
-      "venue": "NYLUX Events",
-      "client": "Libertas Protection Group",
-      "job": "Sabrina Carpenter Residental NY",
-      "city": "New York"
-    },
-    {
-      "rem": "Sevan Ohanians",
-      "venue": "Belles Beach House",
-      "client": "Belles: 24 Windward LLC ",
-      "job": "Belles Beach House",
-      "city": "Los Angeles"
     },
     {
       "rem": "Sevan Ohanians",
@@ -1227,13 +709,6 @@
       "city": "Los Angeles"
     },
     {
-      "rem": "Justin McKillop",
-      "venue": "Greater Bethel AME Church",
-      "client": "Dr. Arie Nettles",
-      "job": "Deltas Meeting - AME Church",
-      "city": "Nashville"
-    },
-    {
       "rem": "Jessica Hernandez",
       "venue": "Salt Church ",
       "client": "Salt Church International",
@@ -1267,13 +742,6 @@
       "client": "Little Elm Police Department ",
       "job": "Little Elm Park Patrol / Events",
       "city": "Little Elm"
-    },
-    {
-      "rem": "Dani Sanchez",
-      "venue": "Catherine Apartments",
-      "client": "",
-      "job": "Catherine-1",
-      "city": "Santa Monica"
     },
     {
       "rem": "Dani Sanchez",
@@ -1389,13 +857,6 @@
     },
     {
       "rem": "Dani Sanchez",
-      "venue": "Columbia Square Apartments",
-      "client": "Residences at Columbia Square",
-      "job": "Columbia Square  (900892)",
-      "city": "Los Angeles"
-    },
-    {
-      "rem": "Dani Sanchez",
       "venue": "Sway Apartments",
       "client": "Sway Apartments",
       "job": "Sway Apts (900901)",
@@ -1442,19 +903,19 @@
       "name": "Tony D’Gracia",
       "office": "New York",
       "color": "#E8B44A",
-      "events30": 38,
+      "events30": 34,
       "career": 515,
       "recent": [
+        {
+          "name": "NY Islanders Hockey Club - Consulting",
+          "meta": "JAN 01"
+        },
         {
           "name": "Stranger Than NYE 2026",
           "meta": "DEC 31"
         },
         {
           "name": "Porters on the Lane NY x Ugly Sweater Night 2026",
-          "meta": "DEC 23"
-        },
-        {
-          "name": "12.23 48 Wall St",
           "meta": "DEC 23"
         }
       ]
@@ -1463,7 +924,7 @@
       "name": "Mathias Gibson",
       "office": "Northern California",
       "color": "#E8B44A",
-      "events30": 22,
+      "events30": 21,
       "career": 383,
       "recent": [
         {
@@ -1484,7 +945,7 @@
       "name": "Jessica Hernandez",
       "office": "JRM-Nevada",
       "color": "#E8B44A",
-      "events30": 12,
+      "events30": 11,
       "career": 356,
       "recent": [
         {
@@ -1505,7 +966,7 @@
       "name": "Alejandra Ruezga",
       "office": "Los Angeles",
       "color": "#E8B44A",
-      "events30": 12,
+      "events30": 11,
       "career": 353,
       "recent": [
         {
@@ -1711,7 +1172,6 @@
     "<b>AEG Sam Barber</b> · Theater at Virgin Hotel-JRM NV",
     "<b>Amazon Carrie SAG Screening</b> · Meryl Streep Center for Performing Arts",
     "<b>Armed Protos Rainbow</b> · Best Buy Rainbow",
-    "<b>12.2 48 Wall St</b> · 48 Wall Street",
     "<b>Art of Elysium Heaven </b> · Chaplin Recording Studios ",
     "<b>Chatgpt for small business </b> · Give Hope Studios",
     "<b>12.10 48 Wall St Event 2</b> · 48 Wall Street",
@@ -1725,7 +1185,8 @@
     "<b>GG Golden Eve</b> · Beverly Hilton Hotel",
     "<b>Jack&#39;s</b> · Jack&#39;s Restaurant",
     "<b>NPU-Sumo</b> · Palace of Fine Arts San Francisco",
-    "<b>Amazon Project Hail Mary FYC Screening Q&amp;A</b> · Riviera Theater"
+    "<b>Amazon Project Hail Mary FYC Screening Q&amp;A</b> · Riviera Theater",
+    "<b>Los Angeles Kings vs Toronto Maple Leafs</b> · Crypto.com Arena"
   ],
   "linkedin": [
     {
