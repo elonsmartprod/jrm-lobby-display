@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2027-01-02T14:32:06.698Z",
-  "commit": "7463894",
+  "generatedAt": "2027-01-02T20:02:52.791Z",
+  "commit": "0ee00b0",
   "callouts": [
     {
       "byline": "“If you’re the smartest person in the room, you are in the wrong room”",
@@ -241,6 +241,11 @@
   "intlPoints": [],
   "fixedAccounts": [
     {
+      "name": "Amazon Fulfillment Center SAZ1",
+      "office": "Arizona",
+      "since": 2026
+    },
+    {
       "name": "Aston at Gateway",
       "office": "Los Angeles",
       "since": 2023
@@ -394,6 +399,20 @@
       "client": "Warner Bros Discovery",
       "job": "Warner Brothers GGH",
       "city": "Burbank"
+    },
+    {
+      "rem": "Kyle Crowther",
+      "venue": "Amazon Fulfillment Center SAZ1",
+      "client": "Protos Security",
+      "job": "Protos AZ Amazon Lead ",
+      "city": ""
+    },
+    {
+      "rem": "Kyle Crowther",
+      "venue": "Amazon Fulfillment Center SAZ1",
+      "client": "Protos Security",
+      "job": "Protos AZ Amazon guard 2",
+      "city": ""
     },
     {
       "rem": "Sean McKillop",
