@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2027-01-01T23:42:14.953Z",
-  "commit": "c56dc68",
+  "generatedAt": "2027-01-02T06:25:51.110Z",
+  "commit": "d2469a0",
   "callouts": [
     {
       "byline": "“If you’re the smartest person in the room, you are in the wrong room”",
@@ -199,24 +199,45 @@
     }
   ],
   "metrics": {
-    "eventsYTD": 1,
-    "events30": 174,
-    "guards30": 1168,
-    "citiesYTD": 0,
-    "upcoming30": 64,
-    "perDay": 1
+    "eventsYTD": 4,
+    "events30": 163,
+    "guards30": 1160,
+    "citiesYTD": 2,
+    "upcoming30": 68,
+    "perDay": 4
   },
   "heatPoints": [
+    {
+      "name": "Los Angeles",
+      "lon": -118.24,
+      "lat": 34.05,
+      "ev": 3,
+      "w": 1,
+      "hq": true
+    },
     {
       "name": "New York",
       "lon": -74,
       "lat": 40.71,
       "ev": 1,
-      "w": 1,
+      "w": 0.3333333333333333,
       "hq": false
     }
   ],
-  "venuePoints": [],
+  "venuePoints": [
+    {
+      "name": "Los Angeles, CA",
+      "lon": -118.2673,
+      "lat": 34.043,
+      "count": 2
+    },
+    {
+      "name": "Pasadena, CA",
+      "lon": -118.1602877,
+      "lat": 34.1390688,
+      "count": 1
+    }
+  ],
   "intlPoints": [],
   "fixedAccounts": [
     {
@@ -347,31 +368,10 @@
   ],
   "todayPosts": [
     {
-      "rem": "Kyle Crowther",
-      "venue": "Category 10",
-      "client": "Fidelis Academy and Protection Services",
-      "job": "NYE Cat 10",
-      "city": ""
-    },
-    {
       "rem": "Tony D’Gracia",
-      "venue": "Naval Yards (Brooklyn)",
-      "client": "Stranger Than LLC",
-      "job": "Stranger Than NYE 2026",
-      "city": "Brooklyn"
-    },
-    {
-      "rem": "Patrick J McKillop",
-      "venue": "The Gateway",
-      "client": "Jake Jensen",
-      "job": "The Last Hurrah 2026 NYE",
-      "city": "Salt Lake City"
-    },
-    {
-      "rem": "Kyle Crowther",
-      "venue": "Phoenix Speedway",
-      "client": "Relentless Beats",
-      "job": "Decadence 2026",
+      "venue": "NY Islanders Hockey Club",
+      "client": "New York Islanders Hockey Club",
+      "job": "NY Islanders Hockey Club - Consulting",
       "city": ""
     },
     {
@@ -781,13 +781,6 @@
       "city": "Los Angeles"
     },
     {
-      "rem": "Sevan Ohanians",
-      "venue": "1430",
-      "client": "1430 N Cahuenga Partners LP",
-      "job": " 1430 North Cahuenga",
-      "city": "Hollywood"
-    },
-    {
       "rem": "Dani Sanchez",
       "venue": "Residence at West Edge",
       "client": "",
@@ -877,20 +870,20 @@
       "name": "Chris Estrada",
       "office": "Los Angeles",
       "color": "#E8B44A",
-      "events30": 56,
-      "career": 2636,
+      "events30": 57,
+      "career": 2642,
       "recent": [
+        {
+          "name": "Los Angeles Kings vs New Jersey Devils LA Live",
+          "meta": "JAN 02"
+        },
+        {
+          "name": "Los Angeles Kings vs New Jersey Devils",
+          "meta": "JAN 02"
+        },
         {
           "name": "Los Angeles Kings vs Toronto Maple Leafs",
           "meta": "DEC 30"
-        },
-        {
-          "name": "Los Angeles Kings vs Toronto Maple Leafs LA Live",
-          "meta": "DEC 30"
-        },
-        {
-          "name": "Los Angeles Lakers vs Houston Rockets LA Live",
-          "meta": "DEC 29"
         }
       ]
     },
@@ -898,7 +891,7 @@
       "name": "Tony D’Gracia",
       "office": "New York",
       "color": "#E8B44A",
-      "events30": 34,
+      "events30": 29,
       "career": 515,
       "recent": [
         {
@@ -919,7 +912,7 @@
       "name": "Mathias Gibson",
       "office": "Northern California",
       "color": "#E8B44A",
-      "events30": 21,
+      "events30": 19,
       "career": 383,
       "recent": [
         {
@@ -940,7 +933,7 @@
       "name": "Jessica Hernandez",
       "office": "JRM-Nevada",
       "color": "#E8B44A",
-      "events30": 11,
+      "events30": 10,
       "career": 356,
       "recent": [
         {
@@ -961,7 +954,7 @@
       "name": "Alejandra Ruezga",
       "office": "Los Angeles",
       "color": "#E8B44A",
-      "events30": 11,
+      "events30": 10,
       "career": 353,
       "recent": [
         {
@@ -1178,10 +1171,10 @@
     "<b>A Current Affair</b> · 860 S Los Angeles St, 11th Floor, Los Angeles CA 90014",
     "<b>Porters on the Lane NY x Ugly Sweater Night 2026</b> · Porters on the Lane",
     "<b>GG Golden Eve</b> · Beverly Hilton Hotel",
-    "<b>Jack&#39;s</b> · Jack&#39;s Restaurant",
     "<b>NPU-Sumo</b> · Palace of Fine Arts San Francisco",
     "<b>Amazon Project Hail Mary FYC Screening Q&amp;A</b> · Riviera Theater",
-    "<b>Los Angeles Kings vs Toronto Maple Leafs</b> · Crypto.com Arena"
+    "<b>Los Angeles Kings vs Toronto Maple Leafs</b> · Crypto.com Arena",
+    "<b>Protos AZ Amazon guard 2</b> · Amazon Fulfillment Center SAZ1"
   ],
   "linkedin": [
     {
